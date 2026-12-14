@@ -25,5 +25,8 @@ Plekken uit deze bronnen hebben in `data/plekken.json` het veld `bron` = `gemeen
 | 18 | Borsbeek | 2026-12-14 | open data geodata.antwerpen.be | sinds 2025 een district van Antwerpen; borsbeek.be stuurt door naar antwerpen.be |
 | 19 | Mortsel | 2026-12-14 | mortsel.be | 20 speelterreinen met adres; 5 stonden al in de open data |
 | 20 | Edegem | 2026-12-14 | edegem.be | speelterreinen staan enkel in een geo-it stratenplan (niet bereikbaar); speelbos Fort 5 van Antwerpen naar Edegem gezet |
+| 21 | Boechout | 2026-12-14 | boechout.be | speelpleintjes op straatniveau; Jan Coxplein niet gelokaliseerd |
+| 22 | Hove | 2026-12-14 | hove.be | speelterreinen op straatniveau |
+| 23 | Kontich | 2026-12-14 | uitinkontich.be | Sint-Rita en Reep/J.B. Reyckerslaan niet gelokaliseerd |
 
-Volgende kandidaten (buurgemeenten): Boechout, Hove, Kontich, Lier, Lint, Hemiksem, Aartselaar, Zwijndrecht.
+Volgende kandidaten (buurgemeenten): Lint, Lier, Aartselaar, Hemiksem, Schelle, Niel, Rumst, Duffel.
