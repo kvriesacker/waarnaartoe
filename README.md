@@ -19,7 +19,7 @@ Alle plekken staan in [`data/plekken.json`](data/plekken.json). Elke plek heeft:
 | veld | betekenis |
 |---|---|
 | `naam` | naam van de plek |
-| `categorie` | bv. `pretpark` (zie `CATEGORIEEN` in `app.js`) |
+| `categorie` | bv. `pretpark` of `vakantiepark` (zie `CATEGORIEEN` in `app.js`) |
 | `plaats`, `land` | gemeente en land |
 | `lat`, `lng` | coördinaten |
 | `website` | officiële website |

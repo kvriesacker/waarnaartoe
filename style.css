@@ -61,3 +61,18 @@ button:hover { background: #f0f4f8; }
   .zijbalk { width: 100%; border-right: 0; height: 55%; }
   #kaart { height: 45%; }
 }
+
+.pin span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  font-size: 18px;
+  background: #fff;
+  border: 2px solid #ff6b35;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .3);
+}
+.pin i { font-style: normal; transform: rotate(45deg); }

@@ -4,7 +4,13 @@
 
 const CATEGORIEEN = {
   pretpark: { label: "Pretparken", icoon: "🎢" },
+  vakantiepark: { label: "Vakantieparken", icoon: "🏡" },
 };
+
+function kaartIcoon(categorie) {
+  const icoon = CATEGORIEEN[categorie]?.icoon || "📍";
+  return L.divIcon({ className: "pin", html: `<span><i>${icoon}</i></span>`, iconSize: [34, 34], iconAnchor: [17, 34], popupAnchor: [0, -30] });
+}
 
 const el = (id) => document.getElementById(id);
 const kaart = L.map("kaart").setView([50.8, 4.5], 7);
@@ -70,7 +76,7 @@ function toon() {
     const li = document.createElement("li");
     const afstand = mijnPositie ? `<span class="afstand">${Math.round(afstandKm(mijnPositie, p))} km</span>` : "";
     li.innerHTML = `${afstand}<h2>${escape(p.naam)}</h2>
-      <div class="meta">${escape(p.plaats)}, ${escape(p.land)}</div>
+      <div class="meta">${CATEGORIEEN[p.categorie]?.icoon || ""} ${escape(p.plaats)}, ${escape(p.land)}</div>
       <p>${escape(p.beschrijving || "")}</p>`;
     li.addEventListener("click", () => {
       document.querySelectorAll(".lijst li.actief").forEach((x) => x.classList.remove("actief"));
@@ -87,7 +93,7 @@ function toon() {
 async function start() {
   plekken = await (await fetch("data/plekken.json")).json();
   for (const p of plekken) {
-    markers.set(p, L.marker([p.lat, p.lng], { title: p.naam }).bindPopup(popupHtml(p)));
+    markers.set(p, L.marker([p.lat, p.lng], { title: p.naam, icon: kaartIcoon(p.categorie) }).bindPopup(popupHtml(p)));
   }
   const cats = [...new Set(plekken.map((p) => p.categorie))];
   vulKeuze(el("categorie"), "Alle categorieën", cats, (c) => CATEGORIEEN[c]?.label || c);
