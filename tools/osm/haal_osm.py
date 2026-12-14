@@ -68,7 +68,9 @@ with open("tools/osm/filtered.geojsonseq") as f:
                 sleutel = (t["name"], round(lat, 3), round(lng, 3))
                 uit[cat][sleutel] = {"naam": t["name"], "lat": round(lat, 5), "lng": round(lng, 5), "adres": adres(t),
                                      "website": t.get("website") or t.get("contact:website") or "",
-                                     "wikidata": t.get("wikidata", ""), "osm": t.get("@type", "") + "/" + str(t.get("@id", ""))}
+                                     "wikidata": t.get("wikidata", ""),
+                                     **{k: t[k] for k in ("wikimedia_commons", "image") if t.get(k)},
+                                     "osm": t.get("@type", "") + "/" + str(t.get("@id", ""))}
 os.makedirs("tools/osm/output", exist_ok=True)
 for cat, rijen in uit.items():
     json.dump(list(rijen.values()), open(f"tools/osm/output/{cat}.json", "w"), ensure_ascii=False, indent=0)

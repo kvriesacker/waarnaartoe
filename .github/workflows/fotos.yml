@@ -1,0 +1,34 @@
+name: Foto's ophalen
+# Zoekt vrije foto's (Wikidata / Wikimedia Commons) voor de plekken en de categorieën,
+# schrijft data/fotos.json en bouwt daarna de vindbare pagina's opnieuw (og:image).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 1 * *"   # maandelijks: licenties en nieuwe foto's bijwerken
+  push:
+    branches: ["master", "claude/**"]
+    paths: ["data/plekken.json", "tools/fotos/**", ".github/workflows/fotos.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: fotos-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  ophalen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - name: Kandidaat-sfeerbeelden per categorie (enkel op werkbranches)
+        if: startsWith(github.ref, 'refs/heads/claude/') && hashFiles('tools/fotos/kandidaten/overzicht.json') == ''
+        run: python3 tools/fotos/haal_fotos.py --kandidaten
+      - run: python3 tools/fotos/haal_fotos.py
+      - run: python3 tools/seo/bouw.py
+      - name: Resultaat committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/fotos.json img/categorie tools/fotos/kandidaten data/plekken.json index.html plek categorie gemeente sitemap.xml robots.txt llms.txt
+          if git diff --cached --quiet; then echo "geen wijzigingen"; exit 0; fi
+          git commit -m "Foto's bijgewerkt"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
