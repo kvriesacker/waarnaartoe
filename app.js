@@ -5,6 +5,7 @@
 const CATEGORIEEN = {
   pretpark: { label: "Pretparken", icoon: "🎢" },
   vakantiepark: { label: "Vakantieparken", icoon: "🏡" },
+  museum: { label: "Musea", icoon: "🏛️" },
 };
 
 function kaartIcoon(categorie) {
@@ -13,13 +14,23 @@ function kaartIcoon(categorie) {
 }
 
 const el = (id) => document.getElementById(id);
-const kaart = L.map("kaart").setView([50.8, 4.5], 7);
+const kaart = L.map("kaart", { zoomSnap: 0.5 }).setView([50.8, 4.5], 7);
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers',
 }).addTo(kaart);
 
 let plekken = [];
+let huidigeLijst = [];
+let gekozen = null; // aangeklikte plek blijft altijd zichtbaar
+
+// Maximaal aantal punten op de kaart hangt af van de kaartgrootte:
+// ongeveer één punt per 120x120 pixels, met een onder- en bovengrens.
+const PIXELS_PER_PUNT = 120 * 120;
+const MIN_PUNTEN = 8;
+const MAX_PUNTEN = 60;
+// Punten die op het scherm dichter dan dit bij een belangrijker punt liggen, worden verborgen.
+const MIN_AFSTAND_PX = 36;
 let mijnPositie = null;
 const markers = new Map();
 
@@ -58,7 +69,7 @@ function gefilterd() {
     (!q || `${p.naam} ${p.plaats}`.toLowerCase().includes(q))
   );
   if (mijnPositie) lijst.sort((a, b) => afstandKm(mijnPositie, a) - afstandKm(mijnPositie, b));
-  else lijst.sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
+  else lijst.sort((a, b) => (b.bezoekers || 0) - (a.bezoekers || 0));
   return lijst;
 }
 
@@ -66,11 +77,7 @@ function toon() {
   const lijst = gefilterd();
   el("aantal").textContent = `${lijst.length} ${lijst.length === 1 ? "plek" : "plekken"} gevonden`;
   el("lijst").innerHTML = "";
-  const zichtbaar = new Set(lijst);
-
-  for (const [p, m] of markers) {
-    if (zichtbaar.has(p)) m.addTo(kaart); else m.remove();
-  }
+  huidigeLijst = lijst;
 
   for (const p of lijst) {
     const li = document.createElement("li");
@@ -81,13 +88,49 @@ function toon() {
     li.addEventListener("click", () => {
       document.querySelectorAll(".lijst li.actief").forEach((x) => x.classList.remove("actief"));
       li.classList.add("actief");
+      gekozen = p;
       kaart.flyTo([p.lat, p.lng], 12);
-      markers.get(p).openPopup();
+      kaart.once("moveend", () => markers.get(p).openPopup());
     });
     el("lijst").appendChild(li);
   }
 
   if (lijst.length) kaart.fitBounds(L.latLngBounds(lijst.map((p) => [p.lat, p.lng])), { padding: [30, 30], maxZoom: 12 });
+  toonPunten();
+}
+
+// Kies welke punten op de kaart komen: enkel plekken in het zichtbare gebied,
+// de populairste (meeste bezoekers) eerst, tot het maximum voor deze kaartgrootte,
+// en zonder punten die over een belangrijker punt heen zouden vallen.
+function toonPunten() {
+  const grootte = kaart.getSize();
+  const max = Math.max(MIN_PUNTEN, Math.min(MAX_PUNTEN, Math.round((grootte.x * grootte.y) / PIXELS_PER_PUNT)));
+  const gebied = kaart.getBounds();
+  const kandidaten = huidigeLijst
+    .filter((p) => gebied.contains([p.lat, p.lng]))
+    .sort((a, b) => (b.bezoekers || 0) - (a.bezoekers || 0));
+  if (gekozen && kandidaten.includes(gekozen)) kandidaten.unshift(kandidaten.splice(kandidaten.indexOf(gekozen), 1)[0]);
+
+  const gekozenPunten = [];
+  const posities = [];
+  for (const p of kandidaten) {
+    if (gekozenPunten.length >= max) break;
+    const pt = kaart.latLngToContainerPoint([p.lat, p.lng]);
+    if (posities.some((q) => q.distanceTo(pt) < MIN_AFSTAND_PX)) continue;
+    gekozenPunten.push(p);
+    posities.push(pt);
+  }
+
+  const zichtbaar = new Set(gekozenPunten);
+  for (const [p, m] of markers) {
+    if (zichtbaar.has(p)) { if (!kaart.hasLayer(m)) m.addTo(kaart); }
+    else if (kaart.hasLayer(m)) m.remove();
+  }
+  const verborgen = kandidaten.length - gekozenPunten.length;
+  el("kaartinfo").textContent = verborgen > 0
+    ? `${gekozenPunten.length} populairste plekken getoond, zoom in voor ${verborgen} meer`
+    : "";
+  el("kaartinfo").hidden = verborgen <= 0;
 }
 
 async function start() {
@@ -99,7 +142,8 @@ async function start() {
   vulKeuze(el("categorie"), "Alle categorieën", cats, (c) => CATEGORIEEN[c]?.label || c);
   vulKeuze(el("land"), "Alle landen", [...new Set(plekken.map((p) => p.land))].sort((a, b) => a.localeCompare(b, "nl")));
 
-  ["zoek", "categorie", "land"].forEach((id) => el(id).addEventListener("input", toon));
+  ["zoek", "categorie", "land"].forEach((id) => el(id).addEventListener("input", () => { gekozen = null; toon(); }));
+  kaart.on("moveend zoomend resize", toonPunten);
   el("dichtbij").addEventListener("click", () => {
     if (!navigator.geolocation) return alert("Je browser kan je locatie niet bepalen.");
     navigator.geolocation.getCurrentPosition(
