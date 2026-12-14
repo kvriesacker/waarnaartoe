@@ -79,6 +79,21 @@ def lees_categorieen():
 
 CATS = lees_categorieen()
 
+# Foto's (zie tools/fotos/haal_fotos.py): eigen foto van de plek, anders sfeerbeeld van de categorie.
+_fotopad = ROOT / "data/fotos.json"
+FOTOS = json.loads(_fotopad.read_text()) if _fotopad.exists() else {}
+
+
+def foto(p):
+    """(foto, absolute url voor og:image) of (None, None)."""
+    f = FOTOS.get("plekken", {}).get(p.get("slug"))
+    if f:
+        return f, f.get("groot") or f["src"]
+    f = FOTOS.get("categorieen", {}).get(p.get("categorie"))
+    if f:
+        return f, f"{SITE}/{f['src']}"
+    return None, None
+
 
 def slugify(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
@@ -179,7 +194,7 @@ cats_volgorde = [c for c in CATS if per_cat.get(c)]
 
 # ---------- Paginasjabloon ----------
 
-def pagina(pad, titel, beschrijving, inhoud, kruimels, schema=()):
+def pagina(pad, titel, beschrijving, inhoud, kruimels, schema=(), og_beeld=None):
     """pad: map relatief aan de root, bv. 'plek/walibi-belgium-waver'."""
     diepte = pad.count("/") + 1
     terug = "../" * diepte
@@ -209,7 +224,7 @@ def pagina(pad, titel, beschrijving, inhoud, kruimels, schema=()):
   <meta property="og:title" content="{e(titel)}">
   <meta property="og:description" content="{e(beschrijving)}">
   <meta property="og:url" content="{e(url)}">
-  <meta property="og:image" content="{SITE}/icons/og.png">
+  <meta property="og:image" content="{e(og_beeld or SITE + '/icons/og.png')}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0b6e6e">
   <link rel="manifest" href="{terug}manifest.webmanifest">
@@ -354,8 +369,20 @@ for p in plekken:
     if p.get("website"):
         plaats_ld["url"] = p["website"]
         plaats_ld["sameAs"] = [p["website"]]
+    f, og_beeld = foto(p)
     if p.get("beeld"):
         plaats_ld["image"] = p["beeld"]
+    elif f and f is FOTOS.get("plekken", {}).get(p["slug"]):
+        plaats_ld["image"] = og_beeld
+    foto_html = ""
+    if f:
+        src = f["src"] if f["src"].startswith("http") else terug + f["src"]
+        licentie = e(f["licentie"])
+        if f.get("licentieUrl"):
+            licentie = f'<a href="{e(f["licentieUrl"])}" target="_blank" rel="noopener license">{licentie}</a>'
+        bron = f'<figcaption><a href="{e(f["bron"])}" target="_blank" rel="noopener">📷 {e(f["maker"])}</a> · {licentie} · Wikimedia Commons</figcaption>'
+        foto_html = (f'<figure class="detail-foto"><img src="{e(src)}" alt="{e(p["naam"]) if f is FOTOS.get("plekken", {}).get(p["slug"]) else ""}" '
+                     f'referrerpolicy="no-referrer">{bron}</figure>')
 
     inhoud = f"""    <article class="detail">
       <div class="detail-kop">
@@ -363,6 +390,7 @@ for p in plekken:
         <h1>{e(p['naam'])}</h1>
         <p class="plaats">📍 {e(adres_tekst(p))}</p>
       </div>
+      {foto_html}
       <p class="lead">{e(intro)} {e(beschr)}</p>
       <div class="acties">{''.join(knoppen)}</div>
       <div class="detail-raster">
@@ -378,7 +406,7 @@ for p in plekken:
         kruimels.append((f"{label(c)} in {plaats}", f"categorie/{c}/{gemeente_slug[plaats]}"))
     kruimels.append((p["naam"], f"plek/{p['slug']}"))
     titel = f"{p['naam']} – {soort} in {plaats} | {MERK}" if plaats else f"{p['naam']} – {soort} | {MERK}"
-    pagina(f"plek/{p['slug']}", titel, meta, inhoud, kruimels, [plaats_ld, faq_ld(vragen)])
+    pagina(f"plek/{p['slug']}", titel, meta, inhoud, kruimels, [plaats_ld, faq_ld(vragen)], og_beeld)
 
 
 def itemlist_ld(lijst, naam):

@@ -100,15 +100,28 @@ function gefilterd() {
   return lijst;
 }
 
+// Foto in de hoofding: eigen foto van de plek (Wikimedia Commons), anders een sfeerbeeld
+// van de categorie, anders de kleurverloop met icoon. Vrije foto's tonen altijd maker en licentie.
+let fotos = { plekken: {}, categorieen: {} };
+const fotoVan = (p) => (p.slug && fotos.plekken[p.slug]) || (p.beeld ? { src: p.beeld } : fotos.categorieen[p.categorie]) || null;
+
+function fotobronHtml(f) {
+  if (!f || !f.licentie) return "";
+  const tekst = `📷 ${f.maker} · ${f.licentie}`;
+  return `<a class="fotobron" href="${escape(f.bron)}" target="_blank" rel="noopener" title="${escape(tekst)}">${escape(tekst)}</a>`;
+}
+
 function kaartjeHtml(p, i) {
   const k = cat(p.categorie);
   const afstand = mijnPositie && heeftLocatie(p) ? `<span class="afstand">${Math.round(afstandKm(mijnPositie, p))} km</span>` : "";
   const achtergrond = `linear-gradient(135deg,${k.kleur[0]},${k.kleur[1]})`;
-  const beeld = p.beeld ? `url("${escape(encodeURI(p.beeld))}") center/cover, ${achtergrond}` : achtergrond;
+  const f = fotoVan(p);
   return `<article class="kaartje">
-    <div class="beeld" style="background:${beeld}">
+    <div class="beeld" style="background:${achtergrond}">
+      <span class="beeld-icoon" aria-hidden="true">${k.icoon}</span>
+      ${f ? `<img src="${escape(f.src)}" alt="" loading="lazy" decoding="async" crossorigin="anonymous" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
       <span class="badge">${k.icoon} ${escape(k.label)}</span>${afstand}
-      ${p.beeld ? "" : `<span aria-hidden="true">${k.icoon}</span>`}
+      ${fotobronHtml(f)}
     </div>
     <div class="inhoud">
       <h2>${p.slug ? `<a href="plek/${escape(p.slug)}/">${escape(p.naam)}</a>` : escape(p.naam)}</h2>
@@ -305,7 +318,9 @@ function vulKeuze(select, alleLabel, waarden, labelVan = (w) => w) {
 }
 
 async function start() {
+  const fotoVraag = fetch("data/fotos.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
   plekken = await (await fetch("data/plekken.json")).json();
+  fotos = Object.assign(fotos, await fotoVraag);
   const cats = Object.keys(CATEGORIEEN).filter((c) => plekken.some((p) => p.categorie === c));
   if (evenementenActief()) cats.unshift("evenement");
   vulKeuze(el("wanneer"), WANNEER[""], Object.keys(WANNEER).filter(Boolean), (w) => WANNEER[w]);

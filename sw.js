@@ -1,9 +1,11 @@
 // Service worker van waar.naartoe.be: maakt de site sneller en offline bruikbaar.
 // Verhoog VERSIE als je de lijst met vaste bestanden (SCHIL) wijzigt.
-const VERSIE = "v2";
+const VERSIE = "v3";
 const SCHIL_CACHE = `schil-${VERSIE}`;
 const TEGEL_CACHE = "kaarttegels";
 const API_CACHE = "evenementen";
+const FOTO_CACHE = "fotos";
+const MAX_FOTOS = 400;
 const MAX_TEGELS = 2000;
 
 const SCHIL = [
@@ -13,6 +15,7 @@ const SCHIL = [
   "app.js",
   "evenementen.js",
   "data/plekken.json",
+  "data/fotos.json",
   "manifest.webmanifest",
   "icons/icoon.svg",
   "icons/icoon-192.png",
@@ -51,6 +54,9 @@ self.addEventListener("fetch", (e) => {
   } else if (url.hostname.endsWith("tile.openstreetmap.org")) {
     // Kaarttegels die je al bekeken hebt, blijven offline beschikbaar.
     e.respondWith(cacheEerst(TEGEL_CACHE, req, MAX_TEGELS));
+  } else if (url.hostname === "upload.wikimedia.org") {
+    // Foto's van Wikimedia Commons: bekeken foto's blijven offline beschikbaar.
+    e.respondWith(cacheEerst(FOTO_CACHE, req, MAX_FOTOS));
   } else if (url.hostname.endsWith("uitdatabank.be")) {
     // Evenementen: liefst vers, offline de laatst gekende resultaten.
     e.respondWith(netwerkEerst(API_CACHE, req));
