@@ -1,69 +1,75 @@
-"""Haalt vrijetijdsplekken in België op uit OpenStreetMap via Overpass.
+"""Haalt vrijetijdsplekken in België op uit OpenStreetMap.
 
-Draait in GitHub Actions (zie .github/workflows/osm.yml) en schrijft
-tools/osm/output/<categorie>.json met naam, coördinaten, adres en website.
+Draait in GitHub Actions (zie .github/workflows/osm.yml): de workflow downloadt
+de Belgische OSM-extract van Geofabrik, filtert ze met osmium naar
+tools/osm/filtered.geojsonseq, en dit script deelt de plekken op per categorie
+in tools/osm/output/<categorie>.json (naam, coördinaten, adres, website).
 """
-import json, os, time, urllib.parse, urllib.request
+import json, os, re
 
-SERVERS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
-           "https://overpass.private.coffee/api/interpreter"]
+# categorie -> lijst van voorwaarden; elke voorwaarde is {tag: regex}
 CATEGORIEEN = {
-    "minigolf": ['nwr[leisure=miniature_golf]'],
-    "bowling": ['nwr[leisure=bowling_alley]'],
-    "escaperoom": ['nwr[leisure=escape_game]'],
-    "lasergame": ['nwr[sport=laser_tag]', 'nwr[leisure=laser_tag]'],
-    "trampolinepark": ['nwr[leisure=trampoline_park]', 'nwr[sport=trampoline][leisure=sports_centre]'],
-    "klimhal": ['nwr[sport~"climbing|bouldering"][leisure=sports_centre]'],
-    "sauna": ['nwr[leisure=sauna]', 'nwr[amenity=public_bath]'],
-    "ijsbaan": ['nwr[leisure=ice_rink]'],
-    "golf": ['nwr[leisure=golf_course]'],
-    "theater": ['nwr[amenity=theatre]'],
-    "cinema": ['nwr[amenity=cinema]'],
-    "dierentuin": ['nwr[tourism=zoo]'],
-    "zwemparadijs": ['nwr[leisure=water_park]'],
-    "pretpark": ['nwr[tourism=theme_park]'],
-    "museum": ['nwr[tourism=museum]'],
-    "karting": ['nwr[sport=karting]'],
-    "paintball": ['nwr[sport=paintball]'],
-    "speeltuin": ['nwr[leisure=indoor_play]', 'nwr[leisure=playground][indoor=yes]'],
-    "kinderboerderij": ['nwr[zoo=petting_zoo]'],
-    "kasteel": ['nwr[historic=castle][tourism]'],
-    "uitkijkpunt": ['nwr[tourism=viewpoint][wikidata]'],
-    "avonturenpark": ['nwr[leisure=high_ropes_course]', 'nwr[sport=high_ropes]'],
-    "manege": ['nwr[leisure=horse_riding][name]'],
+    "minigolf": [{"leisure": "miniature_golf"}],
+    "bowling": [{"leisure": "bowling_alley"}],
+    "escaperoom": [{"leisure": "escape_game"}],
+    "lasergame": [{"sport": "laser_tag"}, {"leisure": "laser_tag"}],
+    "trampolinepark": [{"leisure": "trampoline_park"}, {"sport": "trampoline", "leisure": "sports_centre"}],
+    "klimhal": [{"sport": "climbing|bouldering", "leisure": "sports_centre"}],
+    "sauna": [{"leisure": "sauna"}, {"amenity": "public_bath"}],
+    "ijsbaan": [{"leisure": "ice_rink"}],
+    "golf": [{"leisure": "golf_course"}],
+    "theater": [{"amenity": "theatre"}],
+    "cinema": [{"amenity": "cinema"}],
+    "dierentuin": [{"tourism": "zoo"}],
+    "zwemparadijs": [{"leisure": "water_park"}],
+    "pretpark": [{"tourism": "theme_park"}],
+    "museum": [{"tourism": "museum"}],
+    "karting": [{"sport": "karting"}],
+    "paintball": [{"sport": "paintball"}],
+    "speeltuin": [{"leisure": "indoor_play"}, {"leisure": "playground", "indoor": "yes"}],
+    "kinderboerderij": [{"zoo": "petting_zoo"}],
+    "kasteel": [{"historic": "castle", "tourism": ".+"}],
+    "avonturenpark": [{"leisure": "high_ropes_course"}, {"sport": "high_ropes"}],
+    "manege": [{"leisure": "horse_riding"}],
 }
 
-def overpass(query):
-    data = urllib.parse.urlencode({"data": query}).encode()
-    for poging in range(6):
-        url = SERVERS[poging % len(SERVERS)]
-        try:
-            req = urllib.request.Request(url, data=data, headers={"User-Agent": "waarnaartoe/1.0 (github.com/kvriesacker/waarnaartoe)"})
-            return json.load(urllib.request.urlopen(req, timeout=300))["elements"]
-        except Exception as e:
-            print("  fout bij", url, e)
-            time.sleep(20)
-    raise RuntimeError("Overpass niet bereikbaar")
+def past(tags, voorwaarde):
+    return all(re.fullmatch(v, tags.get(k, "")) for k, v in voorwaarde.items())
+
+def midden(geom):
+    t = geom["type"]
+    c = geom["coordinates"]
+    if t == "Point":
+        return c
+    pts = []
+    def verzamel(x):
+        if isinstance(x[0], (int, float)): pts.append(x)
+        else:
+            for y in x: verzamel(y)
+    verzamel(c)
+    return [sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)]
 
 def adres(t):
     straat = " ".join(x for x in [t.get("addr:street"), t.get("addr:housenumber")] if x)
     gemeente = " ".join(x for x in [t.get("addr:postcode"), t.get("addr:city")] if x)
     return ", ".join(x for x in [straat, gemeente] if x)
 
+uit = {c: {} for c in CATEGORIEEN}
+with open("tools/osm/filtered.geojsonseq") as f:
+    for lijn in f:
+        lijn = lijn.strip().lstrip("\x1e")
+        if not lijn: continue
+        ft = json.loads(lijn)
+        t = ft.get("properties", {})
+        if not t.get("name") or not ft.get("geometry"): continue
+        for cat, vw in CATEGORIEEN.items():
+            if any(past(t, v) for v in vw):
+                lng, lat = midden(ft["geometry"])
+                sleutel = (t["name"], round(lat, 3), round(lng, 3))
+                uit[cat][sleutel] = {"naam": t["name"], "lat": round(lat, 5), "lng": round(lng, 5), "adres": adres(t),
+                                     "website": t.get("website") or t.get("contact:website") or "",
+                                     "wikidata": t.get("wikidata", ""), "osm": t.get("@type", "") + "/" + str(t.get("@id", ""))}
 os.makedirs("tools/osm/output", exist_ok=True)
-for cat, filters in CATEGORIEEN.items():
-    q = '[out:json][timeout:240];area["ISO3166-1"="BE"][admin_level=2]->.be;(' + "".join(f"{f}[name](area.be);" for f in filters) + ");out center tags;"
-    print(cat)
-    els = overpass(q)
-    rijen = []
-    for e in els:
-        t = e.get("tags", {})
-        lat = e.get("lat") or e.get("center", {}).get("lat")
-        lng = e.get("lon") or e.get("center", {}).get("lon")
-        if lat is None: continue
-        rijen.append({"naam": t["name"], "lat": round(lat, 5), "lng": round(lng, 5), "adres": adres(t),
-                      "website": t.get("website") or t.get("contact:website") or "", "wikidata": t.get("wikidata", ""),
-                      "osm": f"{e['type']}/{e['id']}"})
-    json.dump(rijen, open(f"tools/osm/output/{cat}.json", "w"), ensure_ascii=False, indent=0)
-    print(" ", len(rijen))
-    time.sleep(5)
+for cat, rijen in uit.items():
+    json.dump(list(rijen.values()), open(f"tools/osm/output/{cat}.json", "w"), ensure_ascii=False, indent=0)
+    print(cat, len(rijen))

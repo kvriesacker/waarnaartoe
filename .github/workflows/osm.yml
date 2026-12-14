@@ -11,6 +11,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: osmium installeren
+        run: sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
+      - name: Belgische OSM-extract downloaden (Geofabrik)
+        run: curl -sSfL -o be.osm.pbf https://download.geofabrik.de/europe/belgium-latest.osm.pbf
+      - name: Filteren
+        run: |
+          osmium tags-filter be.osm.pbf \
+            nwr/leisure=miniature_golf,bowling_alley,escape_game,laser_tag,trampoline_park,sauna,ice_rink,golf_course,water_park,indoor_play,high_ropes_course,horse_riding,playground,sports_centre \
+            nwr/sport=laser_tag,climbing,bouldering,karting,paintball,high_ropes,trampoline \
+            nwr/amenity=public_bath,theatre,cinema \
+            nwr/tourism=zoo,theme_park,museum \
+            nwr/zoo=petting_zoo nwr/historic=castle \
+            -o filtered.osm.pbf --overwrite
+          osmium export filtered.osm.pbf -f geojsonseq -o tools/osm/filtered.geojsonseq --overwrite -a type,id
       - run: python3 tools/osm/haal_osm.py
       - name: Resultaat committen
         run: |
