@@ -40,3 +40,13 @@ De kaart toont alleen plekken in het zichtbare gebied, de populairste eerst (vel
 ## Bronnen
 
 Coördinaten zijn nagekeken met [Nominatim](https://nominatim.openstreetmap.org). Bowlings, sauna's, klimhallen, escape rooms, lasergames, schaatsbanen, minigolf, golf en theaters in België komen uit OpenStreetMap (© OpenStreetMap-bijdragers, ODbL).
+
+## Evenementen (UiTdatabank)
+
+Tijdsgebonden dingen zoals kerstmarkten, festivals en concerten komen live uit de [UiTdatabank Search API](https://docs.publiq.be/docs/uitdatabank/search-api/introduction) van publiq (zie `evenementen.js`). De browser vraagt ze rechtstreeks op met een publieke *client id*; er is geen server of geheime sleutel nodig.
+
+- Vraag een client id aan op [platform.publiq.be](https://platform.publiq.be) (integratie voor de Search API). Je krijgt meteen een id voor de testomgeving; voor echte evenementen moet de integratie op productie geactiveerd worden.
+- Zet de id in `UITDATABANK.clientId` in `evenementen.js` (en `server` op `https://search-test.uitdatabank.be` als je met de test-id werkt).
+- Zolang `clientId` leeg is, verschijnt de categorie "Evenementen" niet op de site.
+
+Bij evenementen filter je op periode (vandaag, morgen, dit weekend, 7 of 30 dagen, of een gekozen datum), zoek je op tekst (met snelknoppen zoals "Kerstmarkt") en kan je sorteren op "binnenkort" of afstand.

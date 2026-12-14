@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>waar.naartoe.be – leuke dingen om te doen</title>
-  <meta name="description" content="Zoek eenvoudig waar je leuke dingen kan gaan doen: pretparken, musea, dierentuinen en meer.">
+  <meta name="description" content="Zoek eenvoudig waar je leuke dingen kan gaan doen: pretparken, musea, dierentuinen, evenementen en meer.">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="style.css">
@@ -30,16 +30,22 @@
           <span>Categorie</span>
           <select id="categorie"></select>
         </label>
-        <label class="veld">
+        <label class="veld" id="veld-land">
           <span>Land</span>
           <select id="land"></select>
         </label>
+        <div class="veld" id="veld-wanneer" hidden>
+          <label for="wanneer"><span>Wanneer</span></label>
+          <select id="wanneer"></select>
+          <input id="datum" type="date" aria-label="Datum" hidden>
+        </div>
         <button id="kaartknop" class="knop knop-primair" type="button">🗺️ Toon op kaart</button>
       </form>
     </div>
   </section>
 
   <nav class="chips wrap" id="chips" aria-label="Categorieën"></nav>
+  <nav class="suggesties wrap" id="suggesties" aria-label="Populaire evenementen" hidden></nav>
 
   <main class="wrap">
     <div class="resultaatbalk">
@@ -58,7 +64,7 @@
   </main>
 
   <footer class="voet">
-    <div class="wrap">waar.naartoe.be · kaartgegevens © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers</div>
+    <div class="wrap">waar.naartoe.be · kaartgegevens © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers · evenementen via <a href="https://www.uitinvlaanderen.be">UiTdatabank</a></div>
   </footer>
 
   <div id="kaartvenster" class="kaartvenster" hidden role="dialog" aria-modal="true" aria-label="Kaart">
@@ -76,6 +82,7 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="evenementen.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
