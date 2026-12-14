@@ -11,10 +11,25 @@ const CATEGORIEEN = {
   indoorski: { label: "Indoor skiën", icoon: "⛷️", kleur: ["#e0f2fe", "#93c5fd"] },
   karting: { label: "Karting", icoon: "🏎️", kleur: ["#fca5a5", "#dc2626"] },
   cinema: { label: "Cinema's", icoon: "🎬", kleur: ["#94a3b8", "#334155"] },
-  indoorfun: { label: "Indoor fun & bowling", icoon: "🎳", kleur: ["#f0abfc", "#c026d3"] },
+  indoorfun: { label: "Sparkx & indoor fun", icoon: "🎯", kleur: ["#f0abfc", "#c026d3"] },
+  bowling: { label: "Bowling", icoon: "🎳", kleur: ["#fbcfe8", "#db2777"] },
+  lasergame: { label: "Lasergame", icoon: "🔫", kleur: ["#a5b4fc", "#4338ca"] },
+  escaperoom: { label: "Escape rooms", icoon: "🔐", kleur: ["#fde68a", "#b45309"] },
+  trampolinepark: { label: "Trampolineparken", icoon: "🤸", kleur: ["#bbf7d0", "#16a34a"] },
+  klimhal: { label: "Klimhallen", icoon: "🧗", kleur: ["#fed7aa", "#c2410c"] },
+  minigolf: { label: "Minigolf", icoon: "⛳", kleur: ["#d9f99d", "#65a30d"] },
+  golf: { label: "Golf", icoon: "🏌️", kleur: ["#bbf7d0", "#15803d"] },
+  sauna: { label: "Sauna & wellness", icoon: "🧖", kleur: ["#fecdd3", "#be123c"] },
+  ijsbaan: { label: "Schaatsbanen", icoon: "⛸️", kleur: ["#e0f2fe", "#0284c7"] },
+  kasteel: { label: "Kastelen", icoon: "🏰", kleur: ["#e7e5e4", "#78716c"] },
+  theater: { label: "Theaters", icoon: "🎭", kleur: ["#fecaca", "#991b1b"] },
+  natuur: { label: "Natuur", icoon: "🌳", kleur: ["#bbf7d0", "#166534"] },
+  domein: { label: "Recreatiedomeinen", icoon: "🏞️", kleur: ["#a7f3d0", "#0f766e"] },
 };
 const STANDAARD = { label: "Andere", icoon: "📍", kleur: ["#cbd5e1", "#64748b"] };
 const cat = (c) => CATEGORIEEN[c] || STANDAARD;
+// Populariteit: geschat aantal bezoekers, of anders een score uit OpenStreetMap/Wikipedia.
+const gewicht = (p) => p.bezoekers || p.populariteit || 0;
 
 // Kaart: maximaal aantal punten hangt af van de kaartgrootte (± één punt per 120x120 px),
 // populairste plekken in het zichtbare gebied eerst, zonder overlappende punten.
@@ -64,7 +79,7 @@ function gefilterd() {
   const sorteer = el("sorteer").value;
   if (sorteer === "afstand" && mijnPositie) lijst.sort((a, b) => afstandKm(mijnPositie, a) - afstandKm(mijnPositie, b));
   else if (sorteer === "naam") lijst.sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
-  else lijst.sort((a, b) => (b.bezoekers || 0) - (a.bezoekers || 0));
+  else lijst.sort((a, b) => gewicht(b) - gewicht(a));
   return lijst;
 }
 
@@ -135,7 +150,7 @@ function toonPunten() {
   const gebied = kaart.getBounds();
   const kandidaten = huidigeLijst
     .filter((p) => gebied.contains([p.lat, p.lng]))
-    .sort((a, b) => (b.bezoekers || 0) - (a.bezoekers || 0));
+    .sort((a, b) => gewicht(b) - gewicht(a));
   if (gekozen && kandidaten.includes(gekozen)) kandidaten.unshift(kandidaten.splice(kandidaten.indexOf(gekozen), 1)[0]);
 
   const getoond = [], posities = [];
