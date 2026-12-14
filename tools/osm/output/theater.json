@@ -132,6 +132,7 @@
 "adres": "",
 "website": "https://theatreduvaudeville.be/",
 "wikidata": "Q3527824",
+"wikimedia_commons": "Category:Théatre du Vaudeville, Brussels",
 "osm": "node/601632870"
 },
 {
@@ -222,6 +223,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q3078602",
+"wikimedia_commons": "Category:Le Forum",
 "osm": "node/997899023"
 },
 {
@@ -267,6 +269,7 @@
 "adres": "Arenbergstraat 28",
 "website": "https://www.arenbergschouwburg.be/",
 "wikidata": "Q26257439",
+"wikimedia_commons": "Category:Arenbergschouwburg",
 "osm": "node/1121941451"
 },
 {
@@ -276,6 +279,7 @@
 "adres": "Boulevard Joseph Tirou 53, 6000 Charleroi",
 "website": "https://www.theatremarignan.be/",
 "wikidata": "",
+"wikimedia_commons": "File:Charleroi_-_Théâtre_Marignan_-_01.jpg",
 "osm": "node/1129264025"
 },
 {
@@ -609,6 +613,7 @@
 "adres": "",
 "website": "https://www.osamoelle.be/",
 "wikidata": "Q3204725",
+"wikimedia_commons": "Category:L'Os à Moelle, Brussels",
 "osm": "node/2338172003"
 },
 {
@@ -672,6 +677,7 @@
 "adres": "Blekerijstraat 50",
 "website": "http://www.kopergietery.be/",
 "wikidata": "Q4832513",
+"wikimedia_commons": "Category:KOPERGIETERY",
 "osm": "node/2545624182"
 },
 {
@@ -726,6 +732,7 @@
 "adres": "Schouwburgstraat 3;5",
 "website": "https://operaballet.be/",
 "wikidata": "Q1881411",
+"wikimedia_commons": "Category:Opera house of Ghent",
 "osm": "node/2626418258"
 },
 {
@@ -933,6 +940,7 @@
 "adres": "Maarschalk Gérardstraat 4, 2000",
 "website": "https://www.destudio.com/",
 "wikidata": "Q26972754",
+"wikimedia_commons": "Category:DE Studio",
 "osm": "node/4809730099"
 },
 {
@@ -1491,6 +1499,7 @@
 "adres": "",
 "website": "http://www.toone.be",
 "wikidata": "Q1903553",
+"wikimedia_commons": "Category:Royal Toone Theatre",
 "osm": "node/11123876657"
 },
 {
@@ -1653,6 +1662,7 @@
 "adres": "",
 "website": "",
 "wikidata": "",
+"image": "File:EMJ 2023 - Hubertstheater.jpg",
 "osm": "node/12365935550"
 },
 {
@@ -1716,6 +1726,7 @@
 "adres": "",
 "website": "https://www.la-madeleine.be/",
 "wikidata": "Q30239174",
+"wikimedia_commons": "Category:La Madeleine/Magdalenazaal",
 "osm": "node/13094240808"
 },
 {
@@ -1896,6 +1907,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q3527925",
+"wikimedia_commons": "Category:Théâtre royal du Parc",
 "osm": "way/23216348"
 },
 {
@@ -1932,6 +1944,7 @@
 "adres": "Komedieplaats 18",
 "website": "https://www.bourlaschouwburg.nu",
 "wikidata": "Q2154112",
+"wikimedia_commons": "Category:Bourla Theatre",
 "osm": "way/25047062"
 },
 {
@@ -1959,6 +1972,7 @@
 "adres": "Place du Théâtre 2, 5000 Namur",
 "website": "https://www.theatredenamur.be/",
 "wikidata": "Q24929435",
+"image": "https://photos.app.goo.gl/NpVnixKJJmLKMGzE9",
 "osm": "way/33040241"
 },
 {
@@ -1995,6 +2009,8 @@
 "adres": "Frankrijklei 3, 2000 Antwerpen",
 "website": "",
 "wikidata": "Q3282616",
+"wikimedia_commons": "Category:Vlaamse Opera Antwerpen",
+"image": "https://photos.app.goo.gl/WPovyYbTt2LAWSrD9",
 "osm": "way/40101547"
 },
 {
@@ -2022,6 +2038,7 @@
 "adres": "Place de l'Opéra, 4000 Liège",
 "website": "https://www.operaliege.be/",
 "wikidata": "Q64649",
+"wikimedia_commons": "Category:Opéra Royal de Wallonie",
 "osm": "way/55801871"
 },
 {
@@ -2031,6 +2048,7 @@
 "adres": "Toekomstlaan 5B, 3910",
 "website": "",
 "wikidata": "",
+"image": "File:Dommelhof Neerpelt Pelt.jpg",
 "osm": "way/62000827"
 },
 {
@@ -2085,6 +2103,7 @@
 "adres": "Vlamingstraat 29",
 "website": "",
 "wikidata": "Q2090920",
+"wikimedia_commons": "Category:Stadsschouwburg (Brugge)",
 "osm": "way/93386780"
 },
 {
@@ -2184,6 +2203,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q3527925",
+"wikimedia_commons": "Category:Théâtre royal du Parc",
 "osm": "way/23216348"
 },
 {
@@ -2274,6 +2294,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q3527511",
+"wikimedia_commons": "Category:Théâtre Mercelis",
 "osm": "way/158659287"
 },
 {
@@ -2328,6 +2349,7 @@
 "adres": "Rue Lulay des Fèbvres 6A, 4000 Liège",
 "website": "",
 "wikidata": "",
+"image": "File:Trocadéro Liège 03.JPG",
 "osm": "way/190583673"
 },
 {
@@ -2400,6 +2422,8 @@
 "adres": "Boulevard Piercot 25-29, 4000 Liège",
 "website": "",
 "wikidata": "Q3469939",
+"wikimedia_commons": "Category:Salle philharmonique de Liège",
+"image": "https://en.wikipedia.org/wiki/File:Conservatoire_royal_de_musique.jpg",
 "osm": "way/207629478"
 },
 {
@@ -2436,6 +2460,7 @@
 "adres": "",
 "website": "https://www.koninklijk-circus-brussel.be/",
 "wikidata": "Q2870444",
+"wikimedia_commons": "Category:Cirque Royal",
 "osm": "way/225176615"
 },
 {
@@ -2445,6 +2470,7 @@
 "adres": "",
 "website": "https://www.le140.be",
 "wikidata": "Q3527415",
+"wikimedia_commons": "Category:Théâtre 140, Brussels",
 "osm": "way/227046739"
 },
 {
@@ -2454,6 +2480,7 @@
 "adres": "",
 "website": "https://www.balsamine.be",
 "wikidata": "Q3527630",
+"wikimedia_commons": "Category:Théâtre de La Balsamine",
 "osm": "way/227192122"
 },
 {
@@ -2526,6 +2553,7 @@
 "adres": "",
 "website": "https://www.beursschouwburg.be",
 "wikidata": "Q1854756",
+"wikimedia_commons": "Category:Beursschouwburg",
 "osm": "way/244955711"
 },
 {
@@ -2544,6 +2572,7 @@
 "adres": "Rue Hocheporte 3, 4000 Liège",
 "website": "",
 "wikidata": "",
+"image": "https://en.wikipedia.org/wiki/File:Li%C3%A8ge-Hocheporte_3_(2).jpg",
 "osm": "way/247013096"
 },
 {
@@ -2562,6 +2591,7 @@
 "adres": "",
 "website": "https://www.theatrenational.be/",
 "wikidata": "Q3527882",
+"wikimedia_commons": "Category:Théâtre national de la Communauté française, Brussels",
 "osm": "way/256394182"
 },
 {
@@ -2589,6 +2619,8 @@
 "adres": "",
 "website": "",
 "wikidata": "Q3527729",
+"wikimedia_commons": "Category:Théâtre de verdure de Namur",
+"image": "File:Théâtre en plein air de la Citadelle, 15 août 2023.jpg",
 "osm": "way/277462895"
 },
 {
@@ -2661,6 +2693,7 @@
 "adres": "Sint-Pietersnieuwstraat 23, 9000 Gent",
 "website": "https://www.viernulvier.gent/",
 "wikidata": "Q907677",
+"wikimedia_commons": "Category:Feestlokaal Vooruit",
 "osm": "way/313299804"
 },
 {
@@ -3012,6 +3045,7 @@
 "adres": "Korianderstraat 13",
 "website": "https://minard.be/",
 "wikidata": "Q2003846",
+"wikimedia_commons": "Category:Minardschouwburg",
 "osm": "way/500790440"
 },
 {
@@ -3021,6 +3055,8 @@
 "adres": "Sint-Baafsplein 17, 9000 Gent",
 "website": "https://www.ntgent.be/",
 "wikidata": "Q2071468",
+"wikimedia_commons": "Category:Koninklijke Nederlandse Schouwburg, Gent",
+"image": "https://commons.wikimedia.org/wiki/File:Koninklijke_Nederlandse_Schouwburg.001_-_Gent.jpg",
 "osm": "way/501469575"
 },
 {
@@ -3399,6 +3435,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q126727496",
+"wikimedia_commons": "Category:Studio 4",
 "osm": "way/1059808746"
 },
 {
@@ -3417,6 +3454,7 @@
 "adres": "",
 "website": "https://www.trg.be",
 "wikidata": "Q3527923",
+"wikimedia_commons": "Category:Théâtre Royal des Galeries",
 "osm": "way/1070060454"
 },
 {
@@ -3570,6 +3608,7 @@
 "adres": "",
 "website": "https://ing.arena.brussels/",
 "wikidata": "Q16668670",
+"wikimedia_commons": "Category:ING Arena",
 "osm": "relation/13731331"
 },
 {

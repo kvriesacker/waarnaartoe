@@ -1,0 +1,28 @@
+name: Foto's ophalen
+# Zoekt vrije foto's (Wikidata / Wikimedia Commons) voor de plekken en de categorieën,
+# schrijft data/fotos.json en bouwt daarna de vindbare pagina's opnieuw (og:image).
+# Voorlopig enkel handmatig: Wikimedia weigert bots zonder contactgegevens in de User-Agent (zie tools/fotos/nog-te-doen.md).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fotos-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  ophalen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: python3 tools/fotos/haal_fotos.py --minuten=40
+      - run: python3 tools/seo/bouw.py
+      - name: Resultaat committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/fotos.json img/categorie tools/fotos/koppelingen.json tools/fotos/nog-op-te-zoeken.md data/plekken.json index.html plek categorie gemeente sitemap.xml robots.txt llms.txt
+          if git diff --cached --quiet; then echo "geen wijzigingen"; exit 0; fi
+          git commit -m "Foto's bijgewerkt"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

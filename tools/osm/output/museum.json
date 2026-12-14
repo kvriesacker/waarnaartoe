@@ -6,6 +6,7 @@
 "adres": "Jozef Guislainstraat 43, 9000",
 "website": "https://www.museumdrguislain.be/",
 "wikidata": "Q2934898",
+"wikimedia_commons": "Category:Museum_Dr_Guislain",
 "osm": "node/204761338"
 },
 {
@@ -24,6 +25,7 @@
 "adres": "",
 "website": "https://www.autoworld.be",
 "wikidata": "Q2277238",
+"wikimedia_commons": "Category:Autoworld",
 "osm": "node/251316200"
 },
 {
@@ -177,6 +179,7 @@
 "adres": "",
 "website": "",
 "wikidata": "",
+"wikimedia_commons": "Category:Archéoforum",
 "osm": "node/461151921"
 },
 {
@@ -249,6 +252,7 @@
 "adres": "Maastrichterstraat 85, Hasselt",
 "website": "",
 "wikidata": "",
+"wikimedia_commons": "File:Hasselt_-_Het_Stadsmus.jpg",
 "osm": "way/197979088"
 },
 {
@@ -447,6 +451,7 @@
 "adres": "Kapitteldreef 45, 9830 Sint-Martens-Latem",
 "website": "https://www.sint-martens-latem.be/gemeentelijk-museum-gevaert-minne",
 "wikidata": "Q13866173",
+"wikimedia_commons": "Category:Museum Gevaert-Minne",
 "osm": "node/1169756382"
 },
 {
@@ -681,6 +686,7 @@
 "adres": "Waalsekaai 47, 2000 Antwerpen",
 "website": "",
 "wikidata": "Q2635059",
+"wikimedia_commons": "Category:Fotomuseum Antwerpen",
 "osm": "node/1629898273"
 },
 {
@@ -717,6 +723,7 @@
 "adres": "",
 "website": "https://visiting.europarl.europa.eu/en/visitor-offer/brussels/parlamentarium",
 "wikidata": "Q8062880",
+"wikimedia_commons": "Category:Parlamentarium",
 "osm": "node/1755861324"
 },
 {
@@ -726,6 +733,7 @@
 "adres": "Nationalestraat 28, 2000 Antwerpen",
 "website": "https://www.momu.be/",
 "wikidata": "Q2799943",
+"wikimedia_commons": "Category:MoMu - Fashion Museum Province of Antwerp",
 "osm": "node/1782364853"
 },
 {
@@ -843,6 +851,7 @@
 "adres": "Kerkstraat 41-45, 2970 's-Gravenwezel",
 "website": "https://www.dedrierozen.be/",
 "wikidata": "Q106557364",
+"wikimedia_commons": "File:'s-Gravenwezel (B) - Kerkstraat 41 Dorpswoningen.jpg",
 "osm": "node/1995904724"
 },
 {
@@ -978,6 +987,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q2887964",
+"image": "http://commons.wikimedia.org/wiki/File:Doornzelemolen.jpg",
 "osm": "node/2289940348"
 },
 {
@@ -1050,6 +1060,7 @@
 "adres": "Minderbroedersstraat 22, 2000 Antwerpen",
 "website": "https://www.letterenhuis.be/",
 "wikidata": "Q3813695",
+"wikimedia_commons": "Category:Letterenhuis",
 "osm": "node/2413530067"
 },
 {
@@ -1059,6 +1070,7 @@
 "adres": "",
 "website": "https://www.snijdersrockoxhuis.be",
 "wikidata": "Q2662909",
+"wikimedia_commons": "Category:Rockox House, Antwerp",
 "osm": "node/2413530148"
 },
 {
@@ -1104,6 +1116,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q67203750",
+"wikimedia_commons": "Category:Maison Camille Lemonnier",
 "osm": "node/2441937655"
 },
 {
@@ -1176,6 +1189,7 @@
 "adres": "",
 "website": "https://belvue.be/",
 "wikidata": "Q728437",
+"wikimedia_commons": "Category:BELvue Museum",
 "osm": "node/2514258897"
 },
 {
@@ -1212,6 +1226,7 @@
 "adres": "",
 "website": "http://www.charliermuseum.be",
 "wikidata": "Q256200",
+"wikimedia_commons": "Category:Charlier Museum",
 "osm": "node/2583649779"
 },
 {
@@ -1230,6 +1245,7 @@
 "adres": "Vrouwebroersstraat",
 "website": "",
 "wikidata": "Q1858032",
+"wikimedia_commons": "File:Klooster_Geschoeide_Karmelieten.jpg",
 "osm": "node/2627642121"
 },
 {
@@ -1248,6 +1264,7 @@
 "adres": "",
 "website": "https://cpas-ocmwmuseum.be/",
 "wikidata": "Q23893733",
+"wikimedia_commons": "Category:CPAS-OCMW Museum",
 "osm": "node/2659563272"
 },
 {
@@ -1473,6 +1490,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q2032657",
+"wikimedia_commons": "Category:Riekend Rustpunt",
 "osm": "node/3154092673"
 },
 {
@@ -1482,6 +1500,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q2611559",
+"wikimedia_commons": "File:Menen - Schippershof 1.jpg",
 "osm": "node/3168152521"
 },
 {
@@ -1554,6 +1573,7 @@
 "adres": "",
 "website": "https://www.nbbmuseum.be",
 "wikidata": "Q19974092",
+"wikimedia_commons": "Category:Belgian National Bank Museum",
 "osm": "node/3506769937"
 },
 {
@@ -1590,6 +1610,7 @@
 "adres": "",
 "website": "",
 "wikidata": "",
+"image": "https://sonnige-pfade.de/wp-content/uploads/2020/06/018_Vennbahn_Bhf_StVith_Museum.jpg",
 "osm": "node/3614290866"
 },
 {
@@ -1626,6 +1647,7 @@
 "adres": "",
 "website": "https://www.naturalsciences.be",
 "wikidata": "Q222297",
+"wikimedia_commons": "Category:Muséum des sciences naturelles de Belgique",
 "osm": "node/3824736478"
 },
 {
@@ -1662,6 +1684,7 @@
 "adres": "",
 "website": "https://www.brussels-comics-figurines-museum.be/",
 "wikidata": "Q3328436",
+"wikimedia_commons": "Category:Museum of original figurines",
 "osm": "node/3859757967"
 },
 {
@@ -1680,6 +1703,7 @@
 "adres": "",
 "website": "https://www.fine-arts-museum.be/en/museums/musee-fin-de-siecle-museum",
 "wikidata": "Q17354571",
+"wikimedia_commons": "Category:Fin de Siècle Museum",
 "osm": "node/3859789657"
 },
 {
@@ -1707,6 +1731,7 @@
 "adres": "",
 "website": "https://cinematek.be",
 "wikidata": "Q2419294",
+"wikimedia_commons": "Category:CINEMATEK",
 "osm": "node/3860518453"
 },
 {
@@ -1743,6 +1768,7 @@
 "adres": "",
 "website": "https://www.marcsleen.be/",
 "wikidata": "Q1846894",
+"wikimedia_commons": "Category:Marc Sleen Museum",
 "osm": "node/3862188901"
 },
 {
@@ -1770,6 +1796,7 @@
 "adres": "",
 "website": "https://www.sewermuseum.brussels",
 "wikidata": "Q23893729",
+"wikimedia_commons": "Category:Brussels Sewer Museum",
 "osm": "node/3862380057"
 },
 {
@@ -1878,6 +1905,7 @@
 "adres": "Voie Habotte",
 "website": "",
 "wikidata": "",
+"wikimedia_commons": "File:Grandménil-Musée 40 - 45.jpg",
 "osm": "node/4535458720"
 },
 {
@@ -1959,6 +1987,7 @@
 "adres": "",
 "website": "https://www.mannekenpis.brussels/",
 "wikidata": "Q107293126",
+"wikimedia_commons": "Category:GardeRobe MannekenPis",
 "osm": "node/4895319021"
 },
 {
@@ -2004,6 +2033,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q2478313",
+"wikimedia_commons": "Category:Musée d'Ansembourg",
 "osm": "node/5030612115"
 },
 {
@@ -2040,6 +2070,7 @@
 "adres": "Ernest Van Dijckkaai 9, 2000",
 "website": "https://www.vanmieghemmuseum.com/",
 "wikidata": "Q32845567",
+"wikimedia_commons": "Category:Van Mieghem Museum",
 "osm": "node/5076293608"
 },
 {
@@ -2049,6 +2080,7 @@
 "adres": "Ernest Van Dijckkaai 7, 2000",
 "website": "https://museum-dereede.com/",
 "wikidata": "Q24471974",
+"wikimedia_commons": "Category:Museum De Reede",
 "osm": "node/5076293609"
 },
 {
@@ -2058,6 +2090,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q3329180",
+"wikimedia_commons": "Category:Musée Grétry (Liège)",
 "osm": "node/5102700283"
 },
 {
@@ -2094,6 +2127,7 @@
 "adres": "",
 "website": "https://lomak-expo.be/",
 "wikidata": "Q47488197",
+"wikimedia_commons": "File:LOMAK Loois Museum voor Aktuele Kunst Tessenderlo-Ham.jpg",
 "osm": "node/5198440501"
 },
 {
@@ -2103,6 +2137,7 @@
 "adres": "Lange Gasthuisstraat 33, 2000",
 "website": "https://www.maagdenhuis.be/",
 "wikidata": "Q2491109",
+"wikimedia_commons": "Category:Maagdenhuis (Antwerpen)",
 "osm": "node/5226910595"
 },
 {
@@ -2202,6 +2237,7 @@
 "adres": "Suikerrui 17-19",
 "website": "https://www.divaantwerp.be",
 "wikidata": "Q51885460",
+"wikimedia_commons": "Category:DIVA (museum)",
 "osm": "node/5584340700"
 },
 {
@@ -2679,6 +2715,7 @@
 "adres": "Karel Lodewijk Ledeganckstraat 35",
 "website": "https://www.gum.gent",
 "wikidata": "Q100263681",
+"wikimedia_commons": "Category:Gents Universiteitsmuseum",
 "osm": "node/7637345774"
 },
 {
@@ -2805,6 +2842,7 @@
 "adres": "",
 "website": "https://www.kbr.be/museum/",
 "wikidata": "Q99521191",
+"wikimedia_commons": "Category:KBR Museum",
 "osm": "node/8391808859"
 },
 {
@@ -2922,6 +2960,7 @@
 "adres": "",
 "website": "https://www.musee-magritte-museum.be/",
 "wikidata": "Q943581",
+"wikimedia_commons": "Category:Musée Magritte Museum",
 "osm": "node/9026522736"
 },
 {
@@ -2931,6 +2970,7 @@
 "adres": "",
 "website": "https://www.coudenberg.com",
 "wikidata": "Q1131821",
+"wikimedia_commons": "Category:Palace of Coudenberg",
 "osm": "node/9026522738"
 },
 {
@@ -3012,6 +3052,7 @@
 "adres": "",
 "website": "https://www.brusselsmuseums.be/en/museums/bruxella-1238",
 "wikidata": "Q1937507",
+"wikimedia_commons": "Category:Bruxella 1238",
 "osm": "node/9315005837"
 },
 {
@@ -3048,6 +3089,7 @@
 "adres": "",
 "website": "https://www.hallegatemuseum.be",
 "wikidata": "Q2988142",
+"wikimedia_commons": "Category:Porte de Hal/Hallepoort",
 "osm": "node/9385524853"
 },
 {
@@ -3057,6 +3099,7 @@
 "adres": "",
 "website": "https://www.clockarium.com/",
 "wikidata": "Q3330338",
+"wikimedia_commons": "Category:Clockarium Museum",
 "osm": "node/9416641594"
 },
 {
@@ -3102,6 +3145,7 @@
 "adres": "",
 "website": "https://www.brusselscitymuseum.brussels/",
 "wikidata": "Q968055",
+"wikimedia_commons": "Category:Museum of the City of Brussels",
 "osm": "node/9704161376"
 },
 {
@@ -3192,6 +3236,7 @@
 "adres": "",
 "website": "https://www.arbaletriers-saintgeorges.be/le-musee",
 "wikidata": "Q83811593",
+"wikimedia_commons": "Category:Grand Serment Royal et de Saint-Georges des Arbalétriers de Bruxelles",
 "osm": "node/9930114873"
 },
 {
@@ -3471,6 +3516,7 @@
 "adres": "",
 "website": "https://www.childrenmuseum.be/",
 "wikidata": "Q106517846",
+"wikimedia_commons": "Category:The Children's Museum",
 "osm": "node/11112672276"
 },
 {
@@ -3498,6 +3544,7 @@
 "adres": "",
 "website": "https://www.caclb.be",
 "wikidata": "Q106454332",
+"wikimedia_commons": "File:20170701_47_etalle.jpg",
 "osm": "node/11186120804"
 },
 {
@@ -3579,6 +3626,7 @@
 "adres": "Quai Édouard Van Beneden 22, 4020 Liège",
 "website": "https://www.aquarium-museum.uliege.be/",
 "wikidata": "Q40680",
+"wikimedia_commons": "Category:Aquarium Museum (Liège)",
 "osm": "node/11335718430"
 },
 {
@@ -3696,6 +3744,7 @@
 "adres": "",
 "website": "https://historia.europa.eu/en",
 "wikidata": "Q46012",
+"wikimedia_commons": "Category:House of European History",
 "osm": "node/11532100448"
 },
 {
@@ -3741,6 +3790,7 @@
 "adres": "",
 "website": "https://www.magrittemuseum.be",
 "wikidata": "Q90038965",
+"wikimedia_commons": "Category:Museum René Magritte Musée",
 "osm": "node/11998761938"
 },
 {
@@ -3777,6 +3827,7 @@
 "adres": "",
 "website": "http://www.mauricecareme.be/",
 "wikidata": "Q29533887",
+"wikimedia_commons": "Category:Musée Maurice Carême",
 "osm": "node/12034823137"
 },
 {
@@ -3912,6 +3963,7 @@
 "adres": "",
 "website": "https://www.arlon.be/loisirs/culture/musees/infantry-museum",
 "wikidata": "",
+"image": "https://www.arlon.be/loisirs/culture/musees/infantry-museum/musee-militaire-31.jpg/@@images/9e24a9ed-ca87-4123-baf1-548eab4a21e1.jpeg",
 "osm": "node/12347856158"
 },
 {
@@ -3930,6 +3982,7 @@
 "adres": "",
 "website": "http://www.museumresistance.be/",
 "wikidata": "Q6974517",
+"wikimedia_commons": "Category:National Museum of the Resistance (Anderlecht)",
 "osm": "node/12448693822"
 },
 {
@@ -4128,6 +4181,7 @@
 "adres": "",
 "website": "https://wittockiana.org/",
 "wikidata": "Q130680689",
+"wikimedia_commons": "Category:Wittockiana",
 "osm": "node/13057192716"
 },
 {
@@ -4200,6 +4254,7 @@
 "adres": "Leopold de Waelplaats 1",
 "website": "https://www.kmska.be/",
 "wikidata": "Q1471477",
+"wikimedia_commons": "Category:Royal Museum of Fine Arts Antwerp",
 "osm": "node/13242992274"
 },
 {
@@ -4209,6 +4264,7 @@
 "adres": "Rue Saint-Martin 47, 7500 Tournai",
 "website": "https://www.maisondelamarionnette.be",
 "wikidata": "",
+"image": "https://commons.wikimedia.org/wiki/File:TOURNAI_(Doornik)_%E2%80%94_H%C3%B4tel_Peeters_sis_rue_Saint_Martin,_N%C2%B047.jpg?uselang=fr",
 "osm": "node/13244914606"
 },
 {
@@ -4335,6 +4391,7 @@
 "adres": "",
 "website": "https://www.musee-transports.be/",
 "wikidata": "Q839424",
+"wikimedia_commons": "Category:Musée des transports en commun de Wallonie",
 "osm": "node/14098783126"
 },
 {
@@ -4362,6 +4419,7 @@
 "adres": "Godshuizenlaan 2",
 "website": "https://stamgent.be/",
 "wikidata": "Q980285",
+"wikimedia_commons": "Category:STAM",
 "osm": "node/14263938254"
 },
 {
@@ -4407,6 +4465,7 @@
 "adres": "Parc de la Boverie 3, Liège",
 "website": "https://www.laboverie.com/",
 "wikidata": "Q21511875",
+"wikimedia_commons": "Category:La Boverie",
 "osm": "way/8113202"
 },
 {
@@ -4425,6 +4484,8 @@
 "adres": "",
 "website": "",
 "wikidata": "Q7698728",
+"wikimedia_commons": "Category:Temple of Human Passions",
+"image": "File:Les passions humaines, de Jef Lambeaux.jpg",
 "osm": "way/23216225"
 },
 {
@@ -4443,6 +4504,7 @@
 "adres": "Diksmuidelaan 42;44, Berchem",
 "website": "https://www.vlatam.be/",
 "wikidata": "Q2149205",
+"wikimedia_commons": "Category:Vlaams Tram- en Autobusmuseum",
 "osm": "way/23861736"
 },
 {
@@ -4452,6 +4514,8 @@
 "adres": "Hanzestedenplaats 1,3,5, 2000 Antwerpen",
 "website": "https://www.mas.be/",
 "wikidata": "Q104723730",
+"wikimedia_commons": "Category:MAS Museum aan de stroom",
+"image": "https://photos.app.goo.gl/wf2CsTe8CT7JJvx19",
 "osm": "way/25364883"
 },
 {
@@ -4461,6 +4525,8 @@
 "adres": "Technologielaan 1, 2800 Mechelen",
 "website": "https://www.technopolis.be/",
 "wikidata": "Q7692645",
+"wikimedia_commons": "Category:Technopolis (Mechelen)",
+"image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Technopolis_%28Mechelen%29_11.jpg",
 "osm": "way/28401751"
 },
 {
@@ -4497,6 +4563,7 @@
 "adres": "",
 "website": "https://www.mim.be",
 "wikidata": "Q1131318",
+"wikimedia_commons": "Category:Musical Instrument Museum, Brussels",
 "osm": "way/31500439"
 },
 {
@@ -4569,6 +4636,7 @@
 "adres": "Leuvenstraat 32, Antwerpen",
 "website": "https://www.muhka.be/",
 "wikidata": "Q1573755",
+"wikimedia_commons": "Category:Museum van Hedendaagse Kunst Antwerpen",
 "osm": "way/47359481"
 },
 {
@@ -4587,6 +4655,7 @@
 "adres": "",
 "website": "",
 "wikidata": "",
+"wikimedia_commons": "File:Schepdaal_museum_ingang.JPG",
 "osm": "way/59263441"
 },
 {
@@ -4623,6 +4692,7 @@
 "adres": "Rue Fond des Vaux 339D",
 "website": "",
 "wikidata": "",
+"image": "File:Scladina01.jpg",
 "osm": "way/75238589"
 },
 {
@@ -4704,6 +4774,8 @@
 "adres": "Nederrij 135",
 "website": "",
 "wikidata": "Q22342892",
+"wikimedia_commons": "Category:Kasteel Le Paige",
+"image": "https://commons.wikimedia.org/wiki/File:Hof_Le_Paige_in_Herentals_02.jpg",
 "osm": "way/88800717"
 },
 {
@@ -4722,6 +4794,7 @@
 "adres": "Ringstraße 4, 52156 Monschau",
 "website": "",
 "wikidata": "Q76634951",
+"image": "File:Muetzenich - Ringstrasse 4.jpg",
 "osm": "way/91594999"
 },
 {
@@ -4812,6 +4885,7 @@
 "adres": "Gentpoortstraat, Brugge",
 "website": "https://www.museabrugge.be/",
 "wikidata": "Q2105764",
+"image": "https://photos.app.goo.gl/2i23E2UuGDnhmAGW6",
 "osm": "way/100855928"
 },
 {
@@ -4821,6 +4895,7 @@
 "adres": "",
 "website": "https://cauchie.be/",
 "wikidata": "Q2869992",
+"wikimedia_commons": "Category:Maison Cauchie",
 "osm": "way/103220472"
 },
 {
@@ -4848,6 +4923,7 @@
 "adres": "Colline du Mardasson 5",
 "website": "https://www.bastognewarmuseum.be",
 "wikidata": "Q2302321",
+"wikimedia_commons": "Category:Bastogne War Museum",
 "osm": "way/106637818"
 },
 {
@@ -4866,6 +4942,8 @@
 "adres": "Fernand Scribedreef 1, 9000 Gent",
 "website": "https://www.mskgent.be/",
 "wikidata": "Q2365880",
+"wikimedia_commons": "Category:Museum of Fine Arts, Ghent",
+"image": "File:MSK19122008.JPG",
 "osm": "way/108043033"
 },
 {
@@ -4875,6 +4953,7 @@
 "adres": "",
 "website": "",
 "wikidata": "",
+"image": "https://photos.app.goo.gl/CKN9JQ9vk3Z35tVA7",
 "osm": "way/110672549"
 },
 {
@@ -4974,6 +5053,7 @@
 "adres": "",
 "website": "",
 "wikidata": "",
+"image": "https://photos.app.goo.gl/CKN9JQ9vk3Z35tVA7",
 "osm": "way/110672549"
 },
 {
@@ -5019,6 +5099,7 @@
 "adres": "Fortbaan 2, 2870 Puurs-Sint-Amands",
 "website": "https://www.fortliezele.be/",
 "wikidata": "Q2439899",
+"wikimedia_commons": "File:Fort_van_Liezele_-_Ingang_rechts.jpg",
 "osm": "way/118268207"
 },
 {
@@ -5037,6 +5118,7 @@
 "adres": "Rue du Labrador 26",
 "website": "https://www.museeherge.com/",
 "wikidata": "Q1547331",
+"wikimedia_commons": "File:Louvain-la-Neuve-Musée Hergé (4).jpg",
 "osm": "way/121896622"
 },
 {
@@ -5163,6 +5245,7 @@
 "adres": "Ruisbroek-Dorp 51A",
 "website": "",
 "wikidata": "",
+"image": "https://commons.wikimedia.org/wiki/File:Ruisbroek-Dorp_49,_Ruisbroek.jpg",
 "osm": "way/134387796"
 },
 {
@@ -5172,6 +5255,8 @@
 "adres": "",
 "website": "",
 "wikidata": "",
+"wikimedia_commons": "File:Beaumont - Tour Salamandre - JPG3.jpg",
+"image": "File:Beaumont - Tour Salamandre - JPG3.jpg",
 "osm": "way/134394788"
 },
 {
@@ -5235,6 +5320,7 @@
 "adres": "Florent Van Cauwenberghstraat 14",
 "website": "https://www.stadsmuseumlier.be",
 "wikidata": "Q1836295",
+"image": "http://commons.wikimedia.org/wiki/File:Stedelijk_museum_Wuyts-Van_Campen_Lier.JPG",
 "osm": "way/140152639"
 },
 {
@@ -5262,6 +5348,7 @@
 "adres": "Canadalaan 26, 8902 Ieper",
 "website": "https://inventaris.onroerenderfgoed.be/woi/relict/771",
 "wikidata": "Q1871680",
+"wikimedia_commons": "File:Canadian Memorial Hill 62 - Inscription Side - Redvers.jpg",
 "osm": "way/143178308"
 },
 {
@@ -5316,6 +5403,7 @@
 "adres": "Les Béolles 4, 4890 Thimister-Clermont",
 "website": "https://www.remembermuseum.be",
 "wikidata": "",
+"image": "File:Thimister-Clermont - Remember Museum 3.jpg",
 "osm": "way/152664842"
 },
 {
@@ -5325,6 +5413,7 @@
 "adres": "Vlamingstraat 33, 8000 Brugge",
 "website": "",
 "wikidata": "Q2487207",
+"wikimedia_commons": "File:Saaihalle_Brugge.jpg",
 "osm": "way/155769314"
 },
 {
@@ -5343,6 +5432,8 @@
 "adres": "Rue du Chemin de Fer 25, 4850 Plombières",
 "website": "https://www.paysdeherve.be/attractions-musees/ALD-0E-000A35&type=11",
 "wikidata": "",
+"wikimedia_commons": "Category:Plombières-rue du Chemin de fer 25",
+"image": "File:Plombières-rue du Chemin de fer 25 (2).JPG",
 "osm": "way/160485219"
 },
 {
@@ -5352,6 +5443,7 @@
 "adres": "Tolhuisstraat 10-16, 2040 Berendrecht-Zandvliet-Lillo",
 "website": "https://www.poldermuseum-lillo.be",
 "wikidata": "",
+"wikimedia_commons": "File:Lillo_ID10880.jpg",
 "osm": "way/161180638"
 },
 {
@@ -5370,6 +5462,7 @@
 "adres": "Grote Markt 4",
 "website": "https://toerisme.tienen.be/museum-het-toreke",
 "wikidata": "Q2186095",
+"image": "https://inventaris.onroerenderfgoed.be/afbeeldingen/263602?size=full",
 "osm": "way/165622383"
 },
 {
@@ -5415,6 +5508,7 @@
 "adres": "",
 "website": "",
 "wikidata": "",
+"wikimedia_commons": "File:Blegny- Mine Puits Marie 2.jpg",
 "osm": "way/174647053"
 },
 {
@@ -5442,6 +5536,7 @@
 "adres": "Vleeshouwersstraat 38, 2000 Antwerpen",
 "website": "https://www.museumvleeshuis.be/",
 "wikidata": "Q2801959",
+"wikimedia_commons": "File:0_Antwerp_-_Butcher's_Hall_(1).JPG",
 "osm": "way/179882624"
 },
 {
@@ -5577,6 +5672,8 @@
 "adres": "Wolfgang d'Urselstraat 9, 2880 Hingene",
 "website": "",
 "wikidata": "Q18654901",
+"wikimedia_commons": "Category:D'Ursel castle",
+"image": "http://commons.wikimedia.org/wiki/File:Kasteel_d_Ursel_Hingene.jpg",
 "osm": "way/190900891"
 },
 {
@@ -5586,6 +5683,8 @@
 "adres": "Generaal Dempseylaan 1, 3930 Hamont-Achel",
 "website": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/80083",
 "wikidata": "",
+"wikimedia_commons": "Category:Simonshuis",
+"image": "File:Simonshuis Grevenbroekmmuseum Achel.jpg",
 "osm": "way/191053832"
 },
 {
@@ -5604,6 +5703,7 @@
 "adres": "Place Saint-Christophe 1",
 "website": "https://terres-de-meuse.be/decouvrir/il-etait-une-fois/visite-musee-vie-autrefois/",
 "wikidata": "",
+"image": "File:Musee Salle Ancienne Maison Communale Racour Lincent.jpg",
 "osm": "way/191629464"
 },
 {
@@ -5631,6 +5731,7 @@
 "adres": "Bampslaan 35, 3500 Hasselt",
 "website": "https://www.villaverbeelding.be/",
 "wikidata": "Q20512720",
+"wikimedia_commons": "Category:Literair Museum (Hasselt)",
 "osm": "way/196610050"
 },
 {
@@ -5658,6 +5759,7 @@
 "adres": "Rue Saint-Quentin 11, 6767 Montquintin",
 "website": "",
 "wikidata": "",
+"image": "File:Ferme de la dîme Montquintin.jpg",
 "osm": "way/201653492"
 },
 {
@@ -5712,6 +5814,7 @@
 "adres": "Abdijstraat 8;20",
 "website": "",
 "wikidata": "",
+"image": "https://photos.app.goo.gl/wgaFhwiuovzmtDGs8",
 "osm": "way/205826146"
 },
 {
@@ -5784,6 +5887,7 @@
 "adres": "Markt 1, 8000 Brugge",
 "website": "",
 "wikidata": "Q18574189",
+"image": "https://photos.app.goo.gl/jK4ChJgmjSTEZah76",
 "osm": "way/221397597"
 },
 {
@@ -5802,6 +5906,8 @@
 "adres": "Dijver 17C, 8000 Brugge",
 "website": "https://www.museabrugge.be/bezoek-onze-musea/onze-musea-en-monumenten/gruuthusemuseum",
 "wikidata": "Q1108949",
+"wikimedia_commons": "Category:Gruuthuse Museum",
+"image": "https://commons.wikimedia.org/wiki/File:Gruuthuuse.jpg",
 "osm": "way/221477841"
 },
 {
@@ -5865,6 +5971,7 @@
 "adres": "Jan Hoetplein 1",
 "website": "https://smak.be/",
 "wikidata": "Q1540707",
+"wikimedia_commons": "Category:S.M.A.K.",
 "osm": "way/227926229"
 },
 {
@@ -5928,6 +6035,7 @@
 "adres": "",
 "website": "https://www.fine-arts-museum.be/en/museums/musee-wiertz-museum",
 "wikidata": "Q488688",
+"wikimedia_commons": "Category:Wiertz Museum",
 "osm": "way/236193520"
 },
 {
@@ -5946,6 +6054,7 @@
 "adres": "",
 "website": "http://www.museedixelles.irisnet.be/",
 "wikidata": "Q2007959",
+"wikimedia_commons": "Category:Museum of Ixelles",
 "osm": "way/238061548"
 },
 {
@@ -5982,6 +6091,7 @@
 "adres": "Markt 29",
 "website": "",
 "wikidata": "",
+"wikimedia_commons": "File:Gemeentehuis_van_Vorst_(Laakdak).JPG",
 "osm": "way/242202093"
 },
 {
@@ -6009,6 +6119,7 @@
 "adres": "Begijnhof 56",
 "website": "https://www.begijnhofmuseum.be",
 "wikidata": "Q63123707",
+"wikimedia_commons": "File:Begijnhof_Turnhout,_Nummer_56.jpg",
 "osm": "way/245538122"
 },
 {
@@ -6018,6 +6129,7 @@
 "adres": "Begijnenstraat 28",
 "website": "",
 "wikidata": "Q2088205",
+"wikimedia_commons": "File:Turnhout_007.jpg",
 "osm": "way/245696743"
 },
 {
@@ -6027,6 +6139,7 @@
 "adres": "Chaussée de Ramioul 19",
 "website": "https://www.cwac.be",
 "wikidata": "",
+"image": "File:Centre wallon d Art contemporain la Chataigneraie Ivoz-Ramet Flemalle.jpg",
 "osm": "way/249265082"
 },
 {
@@ -6072,6 +6185,7 @@
 "adres": "Witte Nonnenstraat 19, 3500 Hasselt",
 "website": "https://www.jenevermuseum.be",
 "wikidata": "Q2613770",
+"wikimedia_commons": "File:Jenevermuseum.jpg",
 "osm": "way/263449633"
 },
 {
@@ -6108,6 +6222,7 @@
 "adres": "Gasthuisstraat 11, 3500 Hasselt",
 "website": "https://www.modemuseumhasselt.be/",
 "wikidata": "Q2515989",
+"wikimedia_commons": "Category:Modemuseum Hasselt",
 "osm": "way/267198183"
 },
 {
@@ -6135,6 +6250,7 @@
 "adres": "Rue du Pont 21;25, 5000 Namur",
 "website": "",
 "wikidata": "Q3126073",
+"image": "https://photos.app.goo.gl/Q7bKeFA127Zj99pb6",
 "osm": "way/279472376"
 },
 {
@@ -6153,6 +6269,7 @@
 "adres": "Amandinaweg 140, 3540 Herk-de-Stad",
 "website": "",
 "wikidata": "Q106556765",
+"wikimedia_commons": "File:Herk-de-Stad - Amandinamuseum.jpg",
 "osm": "way/284609013"
 },
 {
@@ -6171,6 +6288,7 @@
 "adres": "Rue des Martyrs 13, 6700 Arlon",
 "website": "https://www.museearcheologiquearlon.be/",
 "wikidata": "Q3329423",
+"wikimedia_commons": "Category:Musée archéologique d'Arlon",
 "osm": "way/294923659"
 },
 {
@@ -6180,6 +6298,7 @@
 "adres": "Rue des Martyrs 16, 6700 Arlon",
 "website": "https://www.museegaspar.be/",
 "wikidata": "Q3329169",
+"wikimedia_commons": "Category:Musée Gaspar",
 "osm": "way/294923660"
 },
 {
@@ -6216,6 +6335,8 @@
 "adres": "Vrijdagmarkt 22, 2000 Antwerpen",
 "website": "https://www.museumplantinmoretus.be/",
 "wikidata": "Q595802",
+"wikimedia_commons": "Category:Museum Plantin-Moretus",
+"image": "https://commons.wikimedia.org/wiki/File:Museum_Plantin-Moretus_17.jpg",
 "osm": "relation/3428464"
 },
 {
@@ -6225,6 +6346,7 @@
 "adres": "Ijzerdijk 65, 8600 Diksmuide",
 "website": "https://dodengang.be/",
 "wikidata": "Q2232109",
+"wikimedia_commons": "Category:Dodengang",
 "osm": "way/298214152"
 },
 {
@@ -6252,6 +6374,8 @@
 "adres": "Kerkstraat 24",
 "website": "https://www.kapelle-op-den-bos.be/gemeenschapscentrum-de-oude-pastorie",
 "wikidata": "Q2372469",
+"wikimedia_commons": "Category:Oude Pastorie (Nieuwenrode)",
+"image": "https://commons.wikimedia.org/wiki/File:Oude_Pastorie,_Kerkstraat_24,_Nieuwenrode_(4).jpg",
 "osm": "way/302927116"
 },
 {
@@ -6297,6 +6421,7 @@
 "adres": "",
 "website": "https://middelheimmuseum.be/nl/content/collectiepaviljoen",
 "wikidata": "",
+"image": "https://photos.app.goo.gl/FTYCVrPTYDciFWA37",
 "osm": "way/309800550"
 },
 {
@@ -6306,6 +6431,7 @@
 "adres": "",
 "website": "",
 "wikidata": "Q27681013",
+"image": "https://images.mapillary.com/vWGk760MTvnfIFMZPg2HUn/thumb-2048.jpg",
 "osm": "way/311605500"
 },
 {
@@ -6324,6 +6450,7 @@
 "adres": "Laan op Vurten 81",
 "website": "",
 "wikidata": "",
+"wikimedia_commons": "File:Barak 15 krijgsgevangenkamp Beringen-Mijn.jpg",
 "osm": "way/313664344"
 },
 {
@@ -6369,6 +6496,7 @@
 "adres": "Bruul 56",
 "website": "https://toerisme.mechelen.be/nl/onze-lieve-vrouw-van-leliendaalkerk",
 "wikidata": "Q2259324",
+"image": "http://commons.wikimedia.org/wiki/File:Leliendaal-Priorij.jpg",
 "osm": "way/322955955"
 },
 {
@@ -6378,6 +6506,8 @@
 "adres": "Frederik de Merodestraat 65, 2800 Mechelen",
 "website": "https://www.hofvanbusleyden.be/",
 "wikidata": "Q55712714",
+"wikimedia_commons": "Category:Hof van Busleyden",
+"image": "https://commons.wikimedia.org/wiki/File:Museum_Hof_van_Busleyden_Mechelen_6-07-2018_11-52-38.jpg",
 "osm": "way/323237340"
 },
 {
@@ -6414,6 +6544,7 @@
 "adres": "Am-Eck 26, 6700 Arlon",
 "website": "https://www.autelbas.be",
 "wikidata": "",
+"wikimedia_commons": "Category:Musée d'Autelbas",
 "osm": "way/332004205"
 },
 {
@@ -6468,6 +6599,7 @@
 "adres": "",
 "website": "https://museegaumais.be/le-musee/montauban-et-son-musee-lapidaire/",
 "wikidata": "Q106454751",
+"wikimedia_commons": "Category:Musée lapidaire de Montauban",
 "osm": "way/339015170"
 },
 {
@@ -6612,6 +6744,8 @@
 "adres": "Waterstraat 54",
 "website": "https://www.visitlanaken.be/waterburcht",
 "wikidata": "Q56642190",
+"wikimedia_commons": "Category:Waterburcht Pietersheim",
+"image": "File:Waterburcht Pietersheim Lanaken.jpg",
 "osm": "way/384769713"
 },
 {
@@ -6621,6 +6755,7 @@
 "adres": "Kolonie 77, 3920 Lommel",
 "website": "",
 "wikidata": "Q63123553",
+"wikimedia_commons": "File:Museum De Kolonie Hoeve Corens.jpg",
 "osm": "way/384878703"
 },
 {
@@ -6630,6 +6765,7 @@
 "adres": "Zavelberg 10, 3980 Tessenderlo",
 "website": "http://wet.gerhagen.be/",
 "wikidata": "Q106557787",
+"image": "http://www.omgevingsboekdemerode.com/uploads/2/6/3/0/26303344/7054685_orig.jpg",
 "osm": "way/389984397"
 },
 {
@@ -6657,6 +6793,7 @@
 "adres": "Place Licourt 25, 4040 Herstal",
 "website": "",
 "wikidata": "",
+"wikimedia_commons": "File:Herstal Musée communal w.jpg",
 "osm": "way/395978467"
 },
 {
@@ -6693,6 +6830,7 @@
 "adres": "Molenhoekstraat 12, 2400 Mol",
 "website": "https://www.molenechos.org/molen.php?AdvSearch=1454",
 "wikidata": "Q2354559",
+"image": "https://inventaris.onroerenderfgoed.be/afbeeldingen/180590?size=medium",
 "osm": "way/428863242"
 },
 {
@@ -6711,6 +6849,8 @@
 "adres": "Markt 46, 3680 Maaseik",
 "website": "https://www.museamaaseik.be/nl/musea/apotheekmuseum",
 "wikidata": "",
+"wikimedia_commons": "Category:Apotheekmuseum (Maaseik)",
+"image": "File:Maaseik, Markt05.jpg",
 "osm": "way/430204184"
 },
 {
@@ -6792,6 +6932,8 @@
 "adres": "Kerkstraat 24",
 "website": "https://www.kapelle-op-den-bos.be/gemeenschapscentrum-de-oude-pastorie",
 "wikidata": "Q2372469",
+"wikimedia_commons": "Category:Oude Pastorie (Nieuwenrode)",
+"image": "https://commons.wikimedia.org/wiki/File:Oude_Pastorie,_Kerkstraat_24,_Nieuwenrode_(4).jpg",
 "osm": "way/302927116"
 },
 {
@@ -6918,6 +7060,7 @@
 "adres": "Suikerrui 21",
 "website": "https://www.deruien.be",
 "wikidata": "",
+"image": "https://photos.app.goo.gl/yhGhBPhY9UMPWBE49",
 "osm": "way/496711282"
 },
 {
@@ -6927,6 +7070,7 @@
 "adres": "Botermarkt, 9000 Gent",
 "website": "",
 "wikidata": "Q55453597",
+"wikimedia_commons": "File:Belfort_Gent.jpg",
 "osm": "way/501469592"
 },
 {
@@ -6936,6 +7080,8 @@
 "adres": "Botermarkt 17, 9000 Gent",
 "website": "",
 "wikidata": "Q815443",
+"wikimedia_commons": "Category:Belfry of Ghent",
+"image": "File:Gent_Belfort_R03.jpg",
 "osm": "way/501472628"
 },
 {
@@ -6954,6 +7100,8 @@
 "adres": "Minnemeers 10, 9000 Gent",
 "website": "https://www.industriemuseum.be/",
 "wikidata": "Q2245203",
+"wikimedia_commons": "Category:Industriemuseum Gent",
+"image": "https://images.mapillary.com/Bm7rBKouwMRs1M80zrJTFB/thumb-2048.jpg",
 "osm": "way/502977224"
 },
 {
@@ -7179,6 +7327,7 @@
 "adres": "Marie Joséestraat 3",
 "website": "",
 "wikidata": "Q14644905",
+"wikimedia_commons": "File:Eisden Tuinwijk museum1.jpg",
 "osm": "way/622138598"
 },
 {
@@ -7251,6 +7400,7 @@
 "adres": "",
 "website": "https://astropolis.be/",
 "wikidata": "",
+"wikimedia_commons": "File:Astropolis Oostende.jpg",
 "osm": "way/689887043"
 },
 {
@@ -7278,6 +7428,7 @@
 "adres": "Kraanlei 65",
 "website": "https://huisvanalijn.be/",
 "wikidata": "Q2358158",
+"wikimedia_commons": "Category:Huis van Alijn",
 "osm": "relation/7245169"
 },
 {
@@ -7314,6 +7465,7 @@
 "adres": "",
 "website": "https://www.stoomtreinmaldegem.be/",
 "wikidata": "Q1852715",
+"image": "https://commons.wikimedia.org/wiki/File:Stoomcentrum_Maldegem_75196_WD.jpg",
 "osm": "way/700721888"
 },
 {
@@ -7323,6 +7475,7 @@
 "adres": "Gustaaf De Smetlaan 1, 9831 Deurle",
 "website": "https://www.sint-martens-latem.be/gemeentelijk-museum-gust-de-smet",
 "wikidata": "Q41793461",
+"wikimedia_commons": "Category:Museum Gust De Smet",
 "osm": "way/700725714"
 },
 {
@@ -7422,6 +7575,8 @@
 "adres": "",
 "website": "",
 "wikidata": "",
+"wikimedia_commons": "Category:Drukkerij Steenkoolmijn Houthalen",
+"image": "File:Voormalige drukkerij Houthalen.jpg",
 "osm": "way/850650810"
 },
 {
@@ -7539,6 +7694,7 @@
 "adres": "Bokrijklaan 1, 3600 Genk",
 "website": "https://www.bokrijk.be/",
 "wikidata": "Q2336455",
+"wikimedia_commons": "Category:Bokrijk open-air museum",
 "osm": "way/956297744"
 },
 {
@@ -7575,6 +7731,7 @@
 "adres": "Bokrijklaan 1, 3600 Genk",
 "website": "https://www.bokrijk.be/",
 "wikidata": "Q2336455",
+"wikimedia_commons": "Category:Bokrijk open-air museum",
 "osm": "way/956297744"
 },
 {
@@ -7629,6 +7786,7 @@
 "adres": "Brandstraat 57, 2830 Willebroek",
 "website": "https://www.fortbreendonk.be/",
 "wikidata": "Q110589679",
+"image": "https://commons.wikimedia.org/wiki/File:Fort_van_Breendonk.jpg",
 "osm": "way/1021771707"
 },
 {
@@ -7665,6 +7823,7 @@
 "adres": "",
 "website": "https://www.lafonderie.be/",
 "wikidata": "Q20706201",
+"wikimedia_commons": "Category:La Fonderie, Brussels Museum of Industry and Labour",
 "osm": "way/1054279810"
 },
 {
@@ -7692,6 +7851,7 @@
 "adres": "Museumlaan 14, 9831 Deurle",
 "website": "https://museumdd.be/",
 "wikidata": "Q1954425",
+"wikimedia_commons": "Category:Museum Dhondt-Dhaenens",
 "osm": "way/1059023499"
 },
 {
@@ -7710,6 +7870,7 @@
 "adres": "",
 "website": "https://www.museumvanbuuren.be/",
 "wikidata": "Q126810860",
+"wikimedia_commons": "Category:Musée et Jardins van Buuren",
 "osm": "way/1065461158"
 },
 {
@@ -7746,6 +7907,7 @@
 "adres": "",
 "website": "https://choco-story-brussels.be/",
 "wikidata": "Q11775274",
+"wikimedia_commons": "Category:Museum of Cocoa and Chocolate, Brussels",
 "osm": "way/1078916006"
 },
 {
@@ -7809,6 +7971,7 @@
 "adres": "Jan Breydelstraat 5, 9000 Gent",
 "website": "",
 "wikidata": "Q1809071",
+"wikimedia_commons": "Category:Design Museum Gent",
 "osm": "way/1111992419"
 },
 {
@@ -7827,6 +7990,8 @@
 "adres": "Gospertstraße 52, 4700 Eupen",
 "website": "https://www.stadtmuseum-eupen.be",
 "wikidata": "Q60726976",
+"wikimedia_commons": "Category:Stadtmuseum_Eupen",
+"image": "https://commons.wikimedia.org/wiki/File:EUPEN_Gospertstrasse_52_(Stadtmuseum)_(2).JPG",
 "osm": "way/1127805855"
 },
 {
@@ -7836,6 +8001,7 @@
 "adres": "",
 "website": "https://www.kasteelvangaasbeek.be/",
 "wikidata": "Q287806",
+"wikimedia_commons": "Category:Castle of Gaasbeek",
 "osm": "way/1160005917"
 },
 {
@@ -7881,6 +8047,7 @@
 "adres": "Rue des Amours 10, 7100 La Louvière",
 "website": "https://www.centredelagravure.be/",
 "wikidata": "Q28466318",
+"image": "https://www.centredelagravure.be/wp-content/uploads/2026/08/©-Laetitia-Descartes.-Vue-Vue-de-lexpo-Nos-geantes-1.jpg",
 "osm": "way/1189855529"
 },
 {
@@ -7971,6 +8138,7 @@
 "adres": "",
 "website": "https://www.erasmushouse.museum/",
 "wikidata": "Q2055890",
+"wikimedia_commons": "Category:Beguinage of Anderlecht",
 "osm": "way/1289033565"
 },
 {
@@ -8106,6 +8274,7 @@
 "adres": "Hopland 13",
 "website": "https://www.rubenshuis.be/",
 "wikidata": "Q775644",
+"wikimedia_commons": "File:Anvers_Maison_Rubens.JPG",
 "osm": "way/1411265135"
 },
 {
@@ -8142,6 +8311,7 @@
 "adres": "Place de l'Evêché, 7500 Tournai",
 "website": "",
 "wikidata": "",
+"image": "https://commons.wikimedia.org/wiki/File:Tournai_-_H%C3%B4tel_des_Anciens_Pr%C3%AAtres_(1).JPG?uselang=fr",
 "osm": "way/1444379978"
 },
 {
