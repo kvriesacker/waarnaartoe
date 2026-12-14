@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1f2933;
+  background: #f5f7fa;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  background: #ff6b35;
+  color: #fff;
+  padding: .75rem 1.25rem;
+}
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 span { opacity: .8; }
+header p { margin: .2rem 0 0; }
+
+main { flex: 1; display: flex; min-height: 0; }
+.zijbalk {
+  width: 380px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-right: 1px solid #e4e7eb;
+}
+#kaart { flex: 1; min-height: 300px; }
+
+.filters { padding: 1rem; display: grid; gap: .5rem; border-bottom: 1px solid #e4e7eb; }
+.filters .rij { display: flex; gap: .5rem; }
+.filters select { flex: 1; }
+input, select, button {
+  font: inherit;
+  padding: .5rem .6rem;
+  border: 1px solid #cbd2d9;
+  border-radius: 6px;
+  background: #fff;
+}
+button { cursor: pointer; }
+button:hover { background: #f0f4f8; }
+
+.aantal { margin: .5rem 1rem; color: #616e7c; font-size: .9rem; }
+.lijst { list-style: none; margin: 0; padding: 0; overflow-y: auto; flex: 1; }
+.lijst li {
+  padding: .75rem 1rem;
+  border-bottom: 1px solid #f0f4f8;
+  cursor: pointer;
+}
+.lijst li:hover, .lijst li.actief { background: #fff4ef; }
+.lijst h2 { margin: 0; font-size: 1rem; }
+.lijst .meta { color: #616e7c; font-size: .85rem; }
+.lijst p { margin: .25rem 0 0; font-size: .9rem; }
+.afstand { float: right; font-size: .85rem; color: #ff6b35; font-weight: 600; }
+
+.leaflet-popup-content h3 { margin: 0 0 .25rem; }
+.leaflet-popup-content p { margin: .25rem 0; }
+
+@media (max-width: 760px) {
+  main { flex-direction: column-reverse; }
+  .zijbalk { width: 100%; border-right: 0; height: 55%; }
+  #kaart { height: 45%; }
+}
