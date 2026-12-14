@@ -1,0 +1,758 @@
+[
+{
+"naam": "Kakelend Kippenmuseum",
+"lat": 51.08343,
+"lng": 2.89074,
+"adres": "",
+"website": "https://www.kakelendkippenmuseum.be/",
+"wikidata": "",
+"osm": "node/747720074"
+},
+{
+"naam": "Kinderboerderij De Lenspolder",
+"lat": 51.13442,
+"lng": 2.74098,
+"adres": "",
+"website": "https://www.nieuwpoort.be/nieuwpoort/view/nl/nieuwpoort/toerisme/ontspannen/kinderen/kinderboerderijde_lenspolder",
+"wikidata": "",
+"osm": "node/1541474029"
+},
+{
+"naam": "Diggiehoeve",
+"lat": 50.80038,
+"lng": 3.7468,
+"adres": "Diggieweg 14, 9660 Brakel",
+"website": "https://www.diggie.be/",
+"wikidata": "",
+"osm": "node/3161507938"
+},
+{
+"naam": "Kinderboerderij",
+"lat": 50.98624,
+"lng": 5.27093,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6579937838"
+},
+{
+"naam": "kinderboerderij Den Binnenhof",
+"lat": 51.20326,
+"lng": 4.17095,
+"adres": "Ekelstraat 2b, Nieuwkerken-Waas",
+"website": "https://den-binnenhof.be/",
+"wikidata": "",
+"osm": "node/9007506202"
+},
+{
+"naam": "'t Zwaenenhof",
+"lat": 51.15515,
+"lng": 4.01606,
+"adres": "Hellestraat 37, 9112 Sinaai",
+"website": "",
+"wikidata": "",
+"osm": "node/9321844349"
+},
+{
+"naam": "Verts de Terre ASBL",
+"lat": 50.80795,
+"lng": 4.56348,
+"adres": "Aardeweg, 3080 Tervuren",
+"website": "http://www.vertsdeterre.be",
+"wikidata": "",
+"osm": "node/10060282753"
+},
+{
+"naam": "Dorpsboerderij Nest",
+"lat": 51.0274,
+"lng": 3.33117,
+"adres": "",
+"website": "https://www.dorpsboerderijnest.be/",
+"wikidata": "",
+"osm": "node/11128504876"
+},
+{
+"naam": "Alpaca Adventure",
+"lat": 50.86754,
+"lng": 2.95467,
+"adres": "Ieperstraat 199",
+"website": "https://alpaca-adventure.be",
+"wikidata": "",
+"osm": "node/12291453423"
+},
+{
+"naam": "Kinderboerderij",
+"lat": 50.84083,
+"lng": 3.36082,
+"adres": "",
+"website": "https://www.bokkeslot.be/",
+"wikidata": "",
+"osm": "node/12857167257"
+},
+{
+"naam": "Het Doederijtje",
+"lat": 51.13571,
+"lng": 4.7334,
+"adres": "Bevelse Steenweg 21",
+"website": "https://www.hetdoederijtje.be/",
+"wikidata": "",
+"osm": "node/13094221537"
+},
+{
+"naam": "Asinerie de l'O",
+"lat": 49.72399,
+"lng": 5.60716,
+"adres": "",
+"website": "https://www.asinerie.be/",
+"wikidata": "",
+"osm": "node/14096221219"
+},
+{
+"naam": "Kinderboerderij en bijenhal",
+"lat": 50.96098,
+"lng": 5.37753,
+"adres": "",
+"website": "https://domeinkiewit.hasselt.be/nl/kinderboerderij-en-bijenhal-op-domein-kiewit",
+"wikidata": "",
+"osm": "node/14273184681"
+},
+{
+"naam": "Zoo Antwerpen",
+"lat": 51.21682,
+"lng": 4.42293,
+"adres": "Koningin Astridplein 26",
+"website": "https://www.zooantwerpen.be/",
+"wikidata": "Q220003",
+"osm": "way/5088713"
+},
+{
+"naam": "Ferme du Planois",
+"lat": 50.63015,
+"lng": 4.1805,
+"adres": "",
+"website": "https://www.lafermeduplanois.be/",
+"wikidata": "",
+"osm": "way/30116744"
+},
+{
+"naam": "Kinderboerderij \"De Lange Schuur\"",
+"lat": 51.19972,
+"lng": 2.92862,
+"adres": "Stuiverstraat 599",
+"website": "https://www.delangeschuur.be/",
+"wikidata": "",
+"osm": "way/91391749"
+},
+{
+"naam": "’t Ooievaarsnest",
+"lat": 51.06814,
+"lng": 4.95664,
+"adres": "Herseltseweg 24",
+"website": "",
+"wikidata": "",
+"osm": "way/115880892"
+},
+{
+"naam": "’t Ooievaarsnest",
+"lat": 51.06826,
+"lng": 4.95645,
+"adres": "Herseltseweg 24",
+"website": "",
+"wikidata": "",
+"osm": "way/115880892"
+},
+{
+"naam": "Stadsboerderij",
+"lat": 51.33368,
+"lng": 4.93554,
+"adres": "",
+"website": "https://www.stadsboerderijturnhout.be/",
+"wikidata": "",
+"osm": "way/128936552"
+},
+{
+"naam": "Pakawi Park",
+"lat": 51.12736,
+"lng": 5.14602,
+"adres": "Bukenberg 45, 2491 Olmen",
+"website": "https://www.pakawipark.be",
+"wikidata": "",
+"osm": "way/136394403"
+},
+{
+"naam": "Schoolhoeve De Campagne",
+"lat": 51.06711,
+"lng": 3.62947,
+"adres": "",
+"website": "https://stad.gent/schoolhoeve",
+"wikidata": "",
+"osm": "way/178006538"
+},
+{
+"naam": "Bakkershof",
+"lat": 50.94112,
+"lng": 3.71745,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/200984768"
+},
+{
+"naam": "Stadsboerderij",
+"lat": 51.33373,
+"lng": 4.93543,
+"adres": "",
+"website": "https://www.stadsboerderijturnhout.be/",
+"wikidata": "",
+"osm": "way/128936552"
+},
+{
+"naam": "Dierenparkje",
+"lat": 50.85953,
+"lng": 5.5113,
+"adres": "",
+"website": "https://www.visitbilzenhoeselt.be/zien-doen/kids/dierenparkje",
+"wikidata": "",
+"osm": "way/214218877"
+},
+{
+"naam": "Kinderboerderij Juffertje in't Groen",
+"lat": 51.07706,
+"lng": 5.0937,
+"adres": "Groenstraat 1, 3980 Tessenderlo",
+"website": "https://www.juffertjeintgroen.be/",
+"wikidata": "",
+"osm": "way/220734603"
+},
+{
+"naam": "Pairi Daiza",
+"lat": 50.58565,
+"lng": 3.88716,
+"adres": "",
+"website": "https://www.pairidaiza.eu",
+"wikidata": "Q2154395",
+"osm": "way/251508700"
+},
+{
+"naam": "Kinderboerderij",
+"lat": 51.27187,
+"lng": 3.03044,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/281516068"
+},
+{
+"naam": "Dierenpark De Zonnegloed",
+"lat": 50.94115,
+"lng": 2.75177,
+"adres": "",
+"website": "https://www.dezonnegloed.be/",
+"wikidata": "Q26233829",
+"osm": "way/304648762"
+},
+{
+"naam": "Domaine des Grottes de Han",
+"lat": 50.11866,
+"lng": 5.20274,
+"adres": "",
+"website": "https://grotte-de-han.be",
+"wikidata": "",
+"osm": "way/353693214"
+},
+{
+"naam": "Parc à Gibier de Saint-Hubert",
+"lat": 50.03617,
+"lng": 5.3655,
+"adres": "Rue Saint-Michel 125, 6870 Saint-Hubert",
+"website": "https://www.saint-hubert.be/parc-a-gibier-de-saint-hubert/",
+"wikidata": "Q63087627",
+"osm": "way/360067224"
+},
+{
+"naam": "Kinderboerderij d'Oude Smelterij",
+"lat": 51.05413,
+"lng": 3.09531,
+"adres": "",
+"website": "https://www.torhout.be/kinderboerderij",
+"wikidata": "",
+"osm": "way/381501216"
+},
+{
+"naam": "Kinderboerderij Pietersheim",
+"lat": 50.90231,
+"lng": 5.65803,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/404989800"
+},
+{
+"naam": "Kinderboerderij Wilrijk",
+"lat": 51.16148,
+"lng": 4.37799,
+"adres": "Lievevrouwkesbosweg 20, 2610 Wilrijk",
+"website": "",
+"wikidata": "",
+"osm": "way/405053257"
+},
+{
+"naam": "Ferme du Parc Maximilien - Boerderij van het Maximiliaanpark",
+"lat": 50.85881,
+"lng": 4.34999,
+"adres": "",
+"website": "https://www.lafermeduparcmaximilien.be/",
+"wikidata": "Q110041201",
+"osm": "way/413345761"
+},
+{
+"naam": "Kids Farm",
+"lat": 51.25706,
+"lng": 5.31519,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/440901577"
+},
+{
+"naam": "Parc à Gibier de Saint-Hubert",
+"lat": 50.03625,
+"lng": 5.36528,
+"adres": "Rue Saint-Michel 125, 6870 Saint-Hubert",
+"website": "https://www.saint-hubert.be/parc-a-gibier-de-saint-hubert/",
+"wikidata": "Q63087627",
+"osm": "way/360067224"
+},
+{
+"naam": "Kinderboerderij Wilrijk",
+"lat": 51.1615,
+"lng": 4.37787,
+"adres": "Lievevrouwkesbosweg 20, 2610 Wilrijk",
+"website": "",
+"wikidata": "",
+"osm": "way/405053257"
+},
+{
+"naam": "Planckendael",
+"lat": 51.00071,
+"lng": 4.51523,
+"adres": "Leuvensesteenweg 582",
+"website": "https://www.planckendael.be",
+"wikidata": "Q1852670",
+"osm": "relation/6126643"
+},
+{
+"naam": "Huis van de Boer",
+"lat": 51.12652,
+"lng": 5.5029,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/479581229"
+},
+{
+"naam": "Kinderboerderij",
+"lat": 51.12639,
+"lng": 5.50338,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/513294255"
+},
+{
+"naam": "De Zeven Torentjes",
+"lat": 51.18925,
+"lng": 3.24519,
+"adres": "Canadaring 41",
+"website": "https://www.brugge.be/kinderboerderij-2",
+"wikidata": "Q57076109",
+"osm": "way/586116441"
+},
+{
+"naam": "DiReBoe",
+"lat": 50.82817,
+"lng": 3.98551,
+"adres": "",
+"website": "https://www.kinderboerderij-direboe.be/",
+"wikidata": "",
+"osm": "way/602160318"
+},
+{
+"naam": "'tHoevendrieske zorg-kinderboerderij",
+"lat": 50.85106,
+"lng": 5.0494,
+"adres": "Heirbaan 134, 3350 Linter",
+"website": "",
+"wikidata": "",
+"osm": "way/608697943"
+},
+{
+"naam": "De Kleine Boerderij",
+"lat": 50.99268,
+"lng": 5.57195,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/612346203"
+},
+{
+"naam": "De Kleine Boerderij",
+"lat": 50.99247,
+"lng": 5.57188,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/612346203"
+},
+{
+"naam": "Het Karrewiel",
+"lat": 51.18815,
+"lng": 4.75777,
+"adres": "",
+"website": "https://www.hetkarrewiel.be/",
+"wikidata": "",
+"osm": "way/763082077"
+},
+{
+"naam": "Barelhoeve",
+"lat": 51.0885,
+"lng": 4.23466,
+"adres": "Barelstraat 183, 2880 Bornem",
+"website": "https://barelhoeve.be/",
+"wikidata": "",
+"osm": "way/776216502"
+},
+{
+"naam": "Quarto Hoeve",
+"lat": 50.76546,
+"lng": 4.08544,
+"adres": "Peverstraat 6",
+"website": "",
+"wikidata": "",
+"osm": "way/794397638"
+},
+{
+"naam": "Kinder Boerderu",
+"lat": 51.28194,
+"lng": 3.06285,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/809171048"
+},
+{
+"naam": "Kinderboerderij De Knuffelhoeve",
+"lat": 51.14573,
+"lng": 3.88541,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/849763651"
+},
+{
+"naam": "Het Hemelsdierenrijk",
+"lat": 50.80812,
+"lng": 3.85902,
+"adres": "Putse 8",
+"website": "",
+"wikidata": "",
+"osm": "way/893163283"
+},
+{
+"naam": "Kinderboerderij Rivierenhof",
+"lat": 51.21809,
+"lng": 4.47606,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/901250514"
+},
+{
+"naam": "Kinderboerderij Huizingen",
+"lat": 50.74492,
+"lng": 4.28177,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/932930030"
+},
+{
+"naam": "Kinderboerderij Den Ast",
+"lat": 51.03394,
+"lng": 3.13737,
+"adres": "",
+"website": "https://www.kinderboerderijdenast.be/",
+"wikidata": "",
+"osm": "way/958645006"
+},
+{
+"naam": "'t Silsomhof",
+"lat": 50.90933,
+"lng": 4.58893,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/975557728"
+},
+{
+"naam": "Happy Farm",
+"lat": 50.82749,
+"lng": 4.24289,
+"adres": "",
+"website": "https://www.happyfarm.be/",
+"wikidata": "",
+"osm": "way/978685219"
+},
+{
+"naam": "Dierentuin Stedelijk Bospark",
+"lat": 51.11234,
+"lng": 4.00431,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/982319300"
+},
+{
+"naam": "Parc Animalier de Bouillon",
+"lat": 49.79164,
+"lng": 5.07708,
+"adres": "",
+"website": "https://www.parcanimalierdebouillon.be/en",
+"wikidata": "Q2275068",
+"osm": "way/1013274595"
+},
+{
+"naam": "Kinderboerderij Tivoli",
+"lat": 51.04633,
+"lng": 4.47335,
+"adres": "",
+"website": "https://www.mechelen.be/kinderboerderij",
+"wikidata": "",
+"osm": "way/1025125999"
+},
+{
+"naam": "Aaidierenweide",
+"lat": 51.03714,
+"lng": 3.97538,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1054644494"
+},
+{
+"naam": "'t Struisvogelnest",
+"lat": 51.11239,
+"lng": 4.57892,
+"adres": "Zuut 18, 2500 Lier",
+"website": "https://www.tstruisvogelnest.be",
+"wikidata": "",
+"osm": "way/1056632870"
+},
+{
+"naam": "Kinderboerderij",
+"lat": 51.00809,
+"lng": 5.69178,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1070618411"
+},
+{
+"naam": "Kinderboerderij De Bogaard",
+"lat": 51.15599,
+"lng": 4.99244,
+"adres": "",
+"website": "https://www.geel.be/leerboerderij",
+"wikidata": "",
+"osm": "way/1071324920"
+},
+{
+"naam": "Knuffelzorgboerderij",
+"lat": 51.16677,
+"lng": 5.50453,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1113723542"
+},
+{
+"naam": "Kinderboerderij",
+"lat": 51.17384,
+"lng": 5.53905,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1115220685"
+},
+{
+"naam": "Mekkerland",
+"lat": 51.0805,
+"lng": 3.66943,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1167548474"
+},
+{
+"naam": "De Lentehei",
+"lat": 51.18401,
+"lng": 4.78489,
+"adres": "Lenteheide 10",
+"website": "https://www.herentals.be/kinderboerderij-lentehei",
+"wikidata": "",
+"osm": "way/1226801239"
+},
+{
+"naam": "De Ark Brussel",
+"lat": 50.89468,
+"lng": 4.4218,
+"adres": "",
+"website": "https://www.dearkbrussel.be",
+"wikidata": "",
+"osm": "way/1254551344"
+},
+{
+"naam": "Rotwildgehege",
+"lat": 50.72165,
+"lng": 6.01839,
+"adres": "Sandweg - Rue du Sablon, 4720 Kelmis",
+"website": "",
+"wikidata": "",
+"osm": "way/1302851545"
+},
+{
+"naam": "dorpsboerderij Nest",
+"lat": 51.02726,
+"lng": 3.33145,
+"adres": "Dosseweg 20, 8700 Tielt",
+"website": "https://www.dorpsboerderijnest.be/",
+"wikidata": "",
+"osm": "way/1305217135"
+},
+{
+"naam": "Happy Farm",
+"lat": 50.82753,
+"lng": 4.24267,
+"adres": "",
+"website": "https://www.happyfarm.be/",
+"wikidata": "",
+"osm": "way/978685219"
+},
+{
+"naam": "Ferme des enfants",
+"lat": 50.58714,
+"lng": 3.88548,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1105528359"
+},
+{
+"naam": "Mekkerland",
+"lat": 51.08053,
+"lng": 3.66914,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1167548474"
+},
+{
+"naam": "Forestia",
+"lat": 50.51078,
+"lng": 5.77821,
+"adres": "Rue du Parc, 4910 Theux",
+"website": "https://forestia.be/",
+"wikidata": "Q3077211",
+"osm": "relation/18382017"
+},
+{
+"naam": "Cafetaria - The Barn Oostende",
+"lat": 51.19995,
+"lng": 2.929,
+"adres": "",
+"website": "https://www.buitengoed.be/kinderboerderij/cafetaria-the-barn-oostende",
+"wikidata": "",
+"osm": "way/1335568484"
+},
+{
+"naam": "ZooParc Vallée de la Sûre",
+"lat": 49.93535,
+"lng": 5.56658,
+"adres": "",
+"website": "https://www.zooparc.be",
+"wikidata": "",
+"osm": "way/1364624171"
+},
+{
+"naam": "Dieren en speeltuin Hoeve op den Mierhoop",
+"lat": 50.88296,
+"lng": 5.21981,
+"adres": "Mierhoopweg 1, 3850 Nieuwerkerken",
+"website": "",
+"wikidata": "",
+"osm": "way/1390674607"
+},
+{
+"naam": "Dierenweide",
+"lat": 51.30736,
+"lng": 4.94468,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1446809578"
+},
+{
+"naam": "Dierenverblijf",
+"lat": 50.89236,
+"lng": 4.72378,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1450661983"
+},
+{
+"naam": "Monde Sauvage Aywaille",
+"lat": 50.49988,
+"lng": 5.74203,
+"adres": "Fange de Deigné 3, 4920 Aywaille",
+"website": "https://www.mondesauvage.be/",
+"wikidata": "",
+"osm": "way/1491626823"
+},
+{
+"naam": "De Doorloopweide",
+"lat": 51.08272,
+"lng": 2.60007,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1548527736"
+},
+{
+"naam": "Le Petit Parc",
+"lat": 50.50812,
+"lng": 5.17382,
+"adres": "Rue de la Poterie 2, 4500 Ben-Ahin",
+"website": "https://www.lepetitparc.be/",
+"wikidata": "",
+"osm": "way/1590748532"
+},
+{
+"naam": "ZooParc Vallée de la Sûre",
+"lat": 49.93527,
+"lng": 5.56647,
+"adres": "",
+"website": "https://www.zooparc.be",
+"wikidata": "",
+"osm": "way/1364624171"
+},
+{
+"naam": "Natura Roodebeek",
+"lat": 50.84995,
+"lng": 4.4227,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "relation/20231247"
+}
+]

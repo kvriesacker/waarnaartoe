@@ -1,0 +1,389 @@
+[
+{
+"naam": "City Kart",
+"lat": 50.80536,
+"lng": 4.31102,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3470346239"
+},
+{
+"naam": "JPR Belgium",
+"lat": 51.16686,
+"lng": 4.16682,
+"adres": "Europark-Noord 29",
+"website": "https://www.jprkarting.be/",
+"wikidata": "",
+"osm": "node/3724910749"
+},
+{
+"naam": "eKart",
+"lat": 51.06591,
+"lng": 3.73262,
+"adres": "Dok-Noord 7, 9000 Gent",
+"website": "https://www.ekart.be/",
+"wikidata": "",
+"osm": "node/6046678299"
+},
+{
+"naam": "Karting Grivegnée",
+"lat": 50.63076,
+"lng": 5.60209,
+"adres": "Rue Eugène Vandenhoff 88",
+"website": "",
+"wikidata": "",
+"osm": "node/9811846018"
+},
+{
+"naam": "WIK Wavre Indoor Karting",
+"lat": 50.70572,
+"lng": 4.59322,
+"adres": "Boulevard de l’Europe 117",
+"website": "https://www.wik-karting.be",
+"wikidata": "",
+"osm": "node/10312671620"
+},
+{
+"naam": "Battle Kart",
+"lat": 50.71986,
+"lng": 3.30345,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11409420827"
+},
+{
+"naam": "Battle Kart",
+"lat": 50.72018,
+"lng": 3.30426,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11409420828"
+},
+{
+"naam": "Battlekart Mouscron",
+"lat": 50.72102,
+"lng": 3.30245,
+"adres": "Rue de Valemprez - Valemprezstraat 20A, 7711 Mouscron",
+"website": "https://www.battlekart.com/en/mouscron/",
+"wikidata": "",
+"osm": "node/12676251167"
+},
+{
+"naam": "Indoor Karting Lommel",
+"lat": 51.21741,
+"lng": 5.28134,
+"adres": "Balendijk 171, 3920 Lommel",
+"website": "",
+"wikidata": "",
+"osm": "node/12752115882"
+},
+{
+"naam": "BattleKart Gent",
+"lat": 51.07408,
+"lng": 3.74277,
+"adres": "Vliegtuiglaan 18",
+"website": "https://www.battlekart.com/nl/gent",
+"wikidata": "",
+"osm": "node/12825338681"
+},
+{
+"naam": "BattleKart WEX",
+"lat": 50.24696,
+"lng": 5.33897,
+"adres": "Rue des Deux Provinces 1, 6900 Marche-en-Famenne",
+"website": "https://battlekart.com/fr/wex",
+"wikidata": "",
+"osm": "node/13318880999"
+},
+{
+"naam": "Experience Factory Antwerp",
+"lat": 51.25283,
+"lng": 4.41877,
+"adres": "Michiganstraat 1, 2030 Antwerpen",
+"website": "https://www.experience-factory.com/antwerp/",
+"wikidata": "",
+"osm": "node/14268300553"
+},
+{
+"naam": "Cargo-Karting",
+"lat": 50.99086,
+"lng": 5.70059,
+"adres": "Heufkensweg 5-5A, 3630 Maasmechelen",
+"website": "",
+"wikidata": "",
+"osm": "way/23031475"
+},
+{
+"naam": "Kart",
+"lat": 50.43224,
+"lng": 5.96304,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/34403881"
+},
+{
+"naam": "First Kart'Inn",
+"lat": 50.90607,
+"lng": 4.41652,
+"adres": "Steenweg Buda 2, 1830 Machelen",
+"website": "https://www.fki.be/",
+"wikidata": "",
+"osm": "way/35093946"
+},
+{
+"naam": "Inkart nv",
+"lat": 51.07349,
+"lng": 4.34507,
+"adres": "Ooievaarsnest 33, 2870",
+"website": "https://www.inkart.be/",
+"wikidata": "",
+"osm": "way/43590428"
+},
+{
+"naam": "Pro Circuit karting",
+"lat": 50.98761,
+"lng": 5.56442,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/67660672"
+},
+{
+"naam": "Fun Circuit karting",
+"lat": 50.98752,
+"lng": 5.56294,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/67660674"
+},
+{
+"naam": "Karting des Fagnes",
+"lat": 50.09381,
+"lng": 4.50007,
+"adres": "",
+"website": "https://www.kartingdesfagnes.com",
+"wikidata": "",
+"osm": "way/94522368"
+},
+{
+"naam": "Goodwill Karting",
+"lat": 51.14938,
+"lng": 4.89211,
+"adres": "Hoogbuul 47, 2250 Olen",
+"website": "https://www.goodwillkarting.be",
+"wikidata": "",
+"osm": "way/99249659"
+},
+{
+"naam": "Experience Factory Eupen",
+"lat": 50.63838,
+"lng": 6.00386,
+"adres": "Industriestraße 37, 4700 Eupen",
+"website": "https://www.experience-factory.com/eupen/",
+"wikidata": "",
+"osm": "way/103316772"
+},
+{
+"naam": "Brussels Kart",
+"lat": 50.87176,
+"lng": 4.27956,
+"adres": "Alfons Gossetlaan 11, 1702 Groot-Bijgaarden",
+"website": "https://www.brusselskart.be/",
+"wikidata": "",
+"osm": "way/105251328"
+},
+{
+"naam": "Factorykart",
+"lat": 50.75283,
+"lng": 4.2611,
+"adres": "A. Vaucampslaan 26, 1654 Huizingen",
+"website": "",
+"wikidata": "",
+"osm": "way/112038987"
+},
+{
+"naam": "\"X-Treme\" E-karting Battlefield \"De Kegel\" Bowling Minigolf",
+"lat": 51.17818,
+"lng": 2.80196,
+"adres": "Westendelaan 98",
+"website": "https://www.bowlingdekegel.be/",
+"wikidata": "",
+"osm": "way/131579725"
+},
+{
+"naam": "Racelandkart",
+"lat": 51.09548,
+"lng": 5.53478,
+"adres": "Kerkhofstraat 18C, 3670 Oudsbergen",
+"website": "",
+"wikidata": "",
+"osm": "way/144396456"
+},
+{
+"naam": "Pit Lane",
+"lat": 50.43152,
+"lng": 5.96255,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/175688514"
+},
+{
+"naam": "Racelandkart",
+"lat": 51.0955,
+"lng": 5.53477,
+"adres": "Kerkhofstraat 18C, 3670 Oudsbergen",
+"website": "",
+"wikidata": "",
+"osm": "way/144396456"
+},
+{
+"naam": "Action kart",
+"lat": 50.95491,
+"lng": 5.35848,
+"adres": "Walenstraat 32",
+"website": "https://www.actionkart.be/",
+"wikidata": "",
+"osm": "way/172406245"
+},
+{
+"naam": "Brussels South Karting",
+"lat": 50.5415,
+"lng": 4.46011,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/243837948"
+},
+{
+"naam": "Fastline",
+"lat": 50.86006,
+"lng": 5.50757,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/264828644"
+},
+{
+"naam": "Brussels South Karting",
+"lat": 50.54134,
+"lng": 4.45991,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/243837948"
+},
+{
+"naam": "Mini-auto's",
+"lat": 50.96254,
+"lng": 5.41433,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/423629550"
+},
+{
+"naam": "Worldkarts Poperinge",
+"lat": 50.85318,
+"lng": 2.74266,
+"adres": "Europalaan 5, 8970",
+"website": "https://poperinge.worldkarts.com/home",
+"wikidata": "",
+"osm": "way/472960694"
+},
+{
+"naam": "Skelters",
+"lat": 50.79084,
+"lng": 3.92051,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/571820919"
+},
+{
+"naam": "Worldkarts Poperinge",
+"lat": 50.85306,
+"lng": 2.74237,
+"adres": "Europalaan 5, 8970",
+"website": "https://poperinge.worldkarts.com/home",
+"wikidata": "",
+"osm": "way/472960694"
+},
+{
+"naam": "Mini auto 's",
+"lat": 50.98319,
+"lng": 5.06479,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/733909773"
+},
+{
+"naam": "Green Power Kart",
+"lat": 50.44262,
+"lng": 4.42035,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/834819629"
+},
+{
+"naam": "Imagikart",
+"lat": 50.46917,
+"lng": 3.93586,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/895692304"
+},
+{
+"naam": "Karting Genk Horensbergdam",
+"lat": 50.98749,
+"lng": 5.56354,
+"adres": "",
+"website": "https://www.kartinggenk.be/",
+"wikidata": "",
+"osm": "way/881881200"
+},
+{
+"naam": "Karting Bouillon",
+"lat": 49.79906,
+"lng": 5.08451,
+"adres": "",
+"website": "https://www.kartingbouillon.com/",
+"wikidata": "",
+"osm": "way/1205468329"
+},
+{
+"naam": "BattleKart",
+"lat": 50.86512,
+"lng": 4.34806,
+"adres": "",
+"website": "https://www.battlekart.com/",
+"wikidata": "",
+"osm": "way/1238425770"
+},
+{
+"naam": "BattleKart",
+"lat": 50.94713,
+"lng": 5.51217,
+"adres": "Sledderloweg 98B",
+"website": "",
+"wikidata": "",
+"osm": "way/1345697611"
+},
+{
+"naam": "Pit Lane",
+"lat": 50.98875,
+"lng": 5.56307,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1589897642"
+}
+]

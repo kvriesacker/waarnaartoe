@@ -1,0 +1,614 @@
+[
+{
+"naam": "Goolfy",
+"lat": 50.68648,
+"lng": 4.40597,
+"adres": "",
+"website": "https://www.goolfy.com",
+"wikidata": "",
+"osm": "node/1222412832"
+},
+{
+"naam": "Goolfy",
+"lat": 50.46703,
+"lng": 3.92567,
+"adres": "",
+"website": "https://www.goolfy.com/centres/mons/",
+"wikidata": "",
+"osm": "node/1235291964"
+},
+{
+"naam": "Popy aventures",
+"lat": 50.53984,
+"lng": 5.28874,
+"adres": "Chaussée de Liège 88, 4540 Ampsin",
+"website": "",
+"wikidata": "",
+"osm": "node/1776488952"
+},
+{
+"naam": "'t Puttershuys",
+"lat": 51.3107,
+"lng": 5.02256,
+"adres": "Staatsbaan 55, 2360 Oud-Turnhout",
+"website": "",
+"wikidata": "",
+"osm": "node/2009134500"
+},
+{
+"naam": "Mini-golf du Panorama",
+"lat": 50.53693,
+"lng": 5.56866,
+"adres": "Rue Simonis 5, 4130 Esneux",
+"website": "http://rbcesneux.be/mini-golf/",
+"wikidata": "",
+"osm": "node/3201637049"
+},
+{
+"naam": "Piratenminigolf",
+"lat": 51.12013,
+"lng": 5.19071,
+"adres": "Tuinstraat 1, 3945 Ham",
+"website": "http://www.piratenminigolf.be",
+"wikidata": "",
+"osm": "node/4114066721"
+},
+{
+"naam": "Minigolf",
+"lat": 50.91153,
+"lng": 3.3747,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4165282369"
+},
+{
+"naam": "Goolfy",
+"lat": 51.31562,
+"lng": 3.12563,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6528395612"
+},
+{
+"naam": "Minigolf",
+"lat": 50.98329,
+"lng": 5.06424,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6873439289"
+},
+{
+"naam": "Mini-golf du CSD",
+"lat": 50.37329,
+"lng": 4.46143,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8697290735"
+},
+{
+"naam": "Neon Golf",
+"lat": 51.28624,
+"lng": 4.57168,
+"adres": "",
+"website": "https://totalexperience.be/golf.html",
+"wikidata": "",
+"osm": "node/9490382380"
+},
+{
+"naam": "Mini-Golf Imaginarium",
+"lat": 50.82272,
+"lng": 4.35195,
+"adres": "",
+"website": "https://www.billetweb.fr/golf-imaginarium",
+"wikidata": "",
+"osm": "node/10263481608"
+},
+{
+"naam": "MG: minigolf",
+"lat": 51.10392,
+"lng": 4.90192,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11753731689"
+},
+{
+"naam": "SwingLab",
+"lat": 50.69131,
+"lng": 4.40482,
+"adres": "",
+"website": "https://www.swinglab.be/",
+"wikidata": "",
+"osm": "node/13319648573"
+},
+{
+"naam": "Minigolf Damme",
+"lat": 51.24981,
+"lng": 3.28207,
+"adres": "",
+"website": "https://www.minigolfdamme.be/",
+"wikidata": "",
+"osm": "node/14067851466"
+},
+{
+"naam": "Nextee",
+"lat": 50.69668,
+"lng": 4.36022,
+"adres": "Avenue de l'Artisanat 1B",
+"website": "https://nextee.golf/",
+"wikidata": "",
+"osm": "node/14476724202"
+},
+{
+"naam": "WoluMiniGolf",
+"lat": 50.84361,
+"lng": 4.44332,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/33684288"
+},
+{
+"naam": "Minigolf Westende",
+"lat": 51.17257,
+"lng": 2.78244,
+"adres": "Zonnelaan 31A, 8430 Middelkerke",
+"website": "https://minigolfwestende.be/",
+"wikidata": "",
+"osm": "way/42466216"
+},
+{
+"naam": "Mini-Golf",
+"lat": 50.49361,
+"lng": 5.86123,
+"adres": "",
+"website": "http://www.spatourisme.be/fr/loisirs/golf-miniature",
+"wikidata": "",
+"osm": "way/49248946"
+},
+{
+"naam": "Hemelhof",
+"lat": 51.28609,
+"lng": 4.49186,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/49582344"
+},
+{
+"naam": "Minigolf Rivierenhof",
+"lat": 51.21744,
+"lng": 4.46249,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/51492215"
+},
+{
+"naam": "Mini-Golf Josaphat - Mini-Golf Josafat",
+"lat": 50.86358,
+"lng": 4.38229,
+"adres": "",
+"website": "https://www.1030.be/fr/content/minigolf-josaphat",
+"wikidata": "",
+"osm": "way/70597898"
+},
+{
+"naam": "Minigolf Bredene",
+"lat": 51.24933,
+"lng": 2.9645,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/91870086"
+},
+{
+"naam": "Minigolf Zoute",
+"lat": 51.35497,
+"lng": 3.30555,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/107173343"
+},
+{
+"naam": "De Schorre",
+"lat": 51.08847,
+"lng": 4.38108,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/113802172"
+},
+{
+"naam": "Mini-Golf Josaphat - Mini-Golf Josafat",
+"lat": 50.8635,
+"lng": 4.38228,
+"adres": "",
+"website": "https://www.1030.be/fr/content/minigolf-josaphat",
+"wikidata": "",
+"osm": "way/70597898"
+},
+{
+"naam": "Mini-Golf",
+"lat": 50.2278,
+"lng": 5.14132,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/139349269"
+},
+{
+"naam": "Antwerp Midget Golf Club",
+"lat": 51.18593,
+"lng": 4.40162,
+"adres": "Eglantierlaan 6",
+"website": "http://minigolfantwerpen.be/",
+"wikidata": "",
+"osm": "way/141046239"
+},
+{
+"naam": "Adventure Golf",
+"lat": 51.28253,
+"lng": 3.06521,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/153205352"
+},
+{
+"naam": "Minigolf Beatrijs",
+"lat": 51.21962,
+"lng": 4.38743,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/154516912"
+},
+{
+"naam": "Mini-golf de l'Abbaye d'Aulnes",
+"lat": 50.36651,
+"lng": 4.33273,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/157534816"
+},
+{
+"naam": "Pirate Minigolf",
+"lat": 51.13218,
+"lng": 2.71503,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/161910839"
+},
+{
+"naam": "Adventure golf",
+"lat": 51.12635,
+"lng": 5.5072,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/165241860"
+},
+{
+"naam": "Minigolf",
+"lat": 51.31399,
+"lng": 3.12192,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/170265024"
+},
+{
+"naam": "Minigolf",
+"lat": 51.18138,
+"lng": 3.21466,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/174180296"
+},
+{
+"naam": "Mini Golf Stadspark",
+"lat": 51.30887,
+"lng": 4.94793,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/199275913"
+},
+{
+"naam": "Minigolf Beatrijs",
+"lat": 51.21947,
+"lng": 4.38733,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/154516912"
+},
+{
+"naam": "Minigolf du Domaine d'Hélécine",
+"lat": 50.74692,
+"lng": 4.98235,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/209632302"
+},
+{
+"naam": "Minigolf 18 holes",
+"lat": 50.35333,
+"lng": 5.45666,
+"adres": "Place du Grand Anticlinal 3, 6940",
+"website": "http://www.durbuyinfo.be/index.php/fr/a_faire/mini-golf",
+"wikidata": "",
+"osm": "way/222714962"
+},
+{
+"naam": "Minigolf",
+"lat": 51.09312,
+"lng": 4.23952,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/228050524"
+},
+{
+"naam": "Snookergolf",
+"lat": 51.31354,
+"lng": 3.12285,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/309631281"
+},
+{
+"naam": "Crazygolf",
+"lat": 51.31413,
+"lng": 3.12223,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/309633721"
+},
+{
+"naam": "Minigolf",
+"lat": 49.84689,
+"lng": 4.97556,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/317471932"
+},
+{
+"naam": "Minigolf",
+"lat": 50.28722,
+"lng": 5.48437,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/401171966"
+},
+{
+"naam": "Minigolf Petit Bois",
+"lat": 51.11769,
+"lng": 2.63986,
+"adres": "Bronstraat 4, 8670 Koksijde",
+"website": "https://www.minigolfpetitbois.com/",
+"wikidata": "",
+"osm": "way/408624372"
+},
+{
+"naam": "Riveo Minigolf",
+"lat": 50.26891,
+"lng": 5.44841,
+"adres": "Rue Haute 4, 6990 Hotton",
+"website": "https://www.riveo.be",
+"wikidata": "",
+"osm": "way/430409101"
+},
+{
+"naam": "Mini Golf (De Ster)",
+"lat": 51.16937,
+"lng": 4.18886,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/460083517"
+},
+{
+"naam": "Minigolf",
+"lat": 51.15241,
+"lng": 3.87461,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/513157788"
+},
+{
+"naam": "Mini golf de Saint-servais",
+"lat": 50.47969,
+"lng": 4.83797,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/523355800"
+},
+{
+"naam": "Outdoor Minigolf",
+"lat": 51.07523,
+"lng": 5.08809,
+"adres": "",
+"website": "https://www.sportagon.be/multisport/minigolf",
+"wikidata": "",
+"osm": "way/545866165"
+},
+{
+"naam": "Minigolf Mill-Hill",
+"lat": 51.23355,
+"lng": 4.97186,
+"adres": "Doornboom",
+"website": "https://mill-hill.be",
+"wikidata": "",
+"osm": "way/550872942"
+},
+{
+"naam": "Minigolf Chalet-Suisse",
+"lat": 51.34,
+"lng": 3.25327,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/554533046"
+},
+{
+"naam": "Minigolfanlage Park Klinkeshöfchen",
+"lat": 50.63046,
+"lng": 6.02828,
+"adres": "Vervierser Straße 28, 4700 Eupen",
+"website": "https://www.ostbelgiensport.be/desktopdefault.aspx/tabid-4678/linkid-23484/catid-1265",
+"wikidata": "",
+"osm": "way/600583439"
+},
+{
+"naam": "Minigolf Duinbergen",
+"lat": 51.34375,
+"lng": 3.26064,
+"adres": "",
+"website": "https://www.minigolfduinbergen.be/",
+"wikidata": "",
+"osm": "way/604365340"
+},
+{
+"naam": "Mini Golf La Roche",
+"lat": 50.18586,
+"lng": 5.57605,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/662280364"
+},
+{
+"naam": "Mini-Golf 36,6°",
+"lat": 50.58521,
+"lng": 5.64372,
+"adres": "Avenue des Thermes 78 B",
+"website": "https://www.sourceorama.com/mini-golf/",
+"wikidata": "",
+"osm": "way/724548115"
+},
+{
+"naam": "Mini-Golf",
+"lat": 50.13433,
+"lng": 5.78956,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/753527625"
+},
+{
+"naam": "Chalet-Minigolf",
+"lat": 51.22793,
+"lng": 2.91339,
+"adres": "",
+"website": "https://www.chalet-minigolf.be/home",
+"wikidata": "",
+"osm": "way/791068801"
+},
+{
+"naam": "Minigolf Betekom",
+"lat": 50.98804,
+"lng": 4.78475,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/878887995"
+},
+{
+"naam": "Anderlecht Mini Golf",
+"lat": 50.82852,
+"lng": 4.29373,
+"adres": "",
+"website": "https://anderlecht.be/fr/minigolf",
+"wikidata": "",
+"osm": "way/902094944"
+},
+{
+"naam": "Adventure Golf",
+"lat": 51.25769,
+"lng": 5.32181,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/922880413"
+},
+{
+"naam": "Minigolf Netepark",
+"lat": 51.18726,
+"lng": 4.83102,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/946511400"
+},
+{
+"naam": "Anderlecht Mini Golf",
+"lat": 50.82849,
+"lng": 4.29372,
+"adres": "",
+"website": "https://anderlecht.be/fr/minigolf",
+"wikidata": "",
+"osm": "way/902094944"
+},
+{
+"naam": "Mini-golf de Crisnée",
+"lat": 50.70566,
+"lng": 5.40063,
+"adres": "Rue du Soleil, 4367 Crisnée",
+"website": "",
+"wikidata": "",
+"osm": "way/1053900947"
+},
+{
+"naam": "Adventure Golf",
+"lat": 51.0067,
+"lng": 5.68618,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1070603532"
+},
+{
+"naam": "minigolf",
+"lat": 51.15318,
+"lng": 5.55836,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1115292160"
+},
+{
+"naam": "Minigolf Halve Maan",
+"lat": 50.98335,
+"lng": 5.06375,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1177082415"
+},
+{
+"naam": "Mini-golf du C.S.C.E.L",
+"lat": 50.69802,
+"lng": 5.24781,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1474363393"
+}
+]

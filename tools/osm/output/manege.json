@@ -1,0 +1,2432 @@
+[
+{
+"naam": "Manège de Rosière",
+"lat": 50.54203,
+"lng": 5.54892,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1756030055"
+},
+{
+"naam": "Centre équestre du Pigeon",
+"lat": 49.73668,
+"lng": 5.53889,
+"adres": "Au Pigeon 4, 6724 Marbehan",
+"website": "",
+"wikidata": "",
+"osm": "node/2444565412"
+},
+{
+"naam": "Gaverranch",
+"lat": 50.83257,
+"lng": 3.32776,
+"adres": "Iepersestraat 14",
+"website": "https://www.gaverranch.com/",
+"wikidata": "",
+"osm": "node/3276790934"
+},
+{
+"naam": "River Ranch",
+"lat": 50.99208,
+"lng": 3.56991,
+"adres": "Leieoever 1, 9800",
+"website": "http://www.riverranch.be",
+"wikidata": "",
+"osm": "node/3562008203"
+},
+{
+"naam": "De Paardenbloem",
+"lat": 51.09852,
+"lng": 4.0915,
+"adres": "",
+"website": "https://www.depaardenbloem.be/",
+"wikidata": "",
+"osm": "node/3953431999"
+},
+{
+"naam": "Equitop",
+"lat": 50.95762,
+"lng": 3.79347,
+"adres": "Hoek Ter Hulst 23",
+"website": "http://www.equitop.be",
+"wikidata": "",
+"osm": "node/4506261678"
+},
+{
+"naam": "Écuries de Méry",
+"lat": 50.54257,
+"lng": 5.60172,
+"adres": "Hautgné, 4140 Hautgné (Sprimont)",
+"website": "",
+"wikidata": "",
+"osm": "node/4553114208"
+},
+{
+"naam": "Ecurie de l'Hasse",
+"lat": 50.70979,
+"lng": 5.62122,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5229062524"
+},
+{
+"naam": "Saeftinghe",
+"lat": 50.80326,
+"lng": 3.23101,
+"adres": "",
+"website": "https://www.ruitersclub-saeftinghe.be",
+"wikidata": "",
+"osm": "node/5772016353"
+},
+{
+"naam": "De Kampenhoeve Ster",
+"lat": 50.94566,
+"lng": 4.52749,
+"adres": "",
+"website": "https://www.kampenhoeve.com",
+"wikidata": "",
+"osm": "node/6034559315"
+},
+{
+"naam": "La Ferme Blanche",
+"lat": 50.69143,
+"lng": 4.66205,
+"adres": "Rue de la Commone 20",
+"website": "",
+"wikidata": "",
+"osm": "node/6140383583"
+},
+{
+"naam": "Horse's Valley",
+"lat": 50.69593,
+"lng": 4.66653,
+"adres": "Taille Thérèse 8",
+"website": "",
+"wikidata": "",
+"osm": "node/6140383631"
+},
+{
+"naam": "Llyda Stables bvba",
+"lat": 51.05448,
+"lng": 3.82297,
+"adres": "Schipgrachtstraat 4, 9070 Destelbergen",
+"website": "https://www.llyda.com/llydastables/nl/index.html",
+"wikidata": "",
+"osm": "node/6258498987"
+},
+{
+"naam": "La ferme du Ry",
+"lat": 50.72723,
+"lng": 4.59105,
+"adres": "Chemin du Ry 31",
+"website": "https://lery.be/",
+"wikidata": "",
+"osm": "node/6283952544"
+},
+{
+"naam": "Stables de la Chapelle",
+"lat": 50.66081,
+"lng": 4.27748,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6574706485"
+},
+{
+"naam": "Equibeach",
+"lat": 51.09821,
+"lng": 2.6343,
+"adres": "",
+"website": "https://www.equibeach.be",
+"wikidata": "",
+"osm": "node/6726800483"
+},
+{
+"naam": "Haras des quatre bras",
+"lat": 50.38763,
+"lng": 5.22582,
+"adres": "Chaumont 16, 5370 Havelange",
+"website": "",
+"wikidata": "",
+"osm": "node/7130969906"
+},
+{
+"naam": "Stal Javaro",
+"lat": 51.01221,
+"lng": 3.80551,
+"adres": "",
+"website": "https://www.staljavaro.be/",
+"wikidata": "",
+"osm": "node/7215958324"
+},
+{
+"naam": "Equit'Amis",
+"lat": 50.69695,
+"lng": 4.07589,
+"adres": "Rue de la Houille 25",
+"website": "",
+"wikidata": "",
+"osm": "node/7656929432"
+},
+{
+"naam": "Le Manège du possible",
+"lat": 50.78501,
+"lng": 4.42247,
+"adres": "",
+"website": "http://www.manegedupossible.be/",
+"wikidata": "",
+"osm": "node/8115457727"
+},
+{
+"naam": "Antons/Christopher",
+"lat": 50.47689,
+"lng": 3.82197,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8165365032"
+},
+{
+"naam": "Au Chabus",
+"lat": 49.57327,
+"lng": 5.52235,
+"adres": "",
+"website": "https://www.auchabus.be",
+"wikidata": "",
+"osm": "node/8193675751"
+},
+{
+"naam": "Relais Joly",
+"lat": 50.29503,
+"lng": 4.22321,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9033007002"
+},
+{
+"naam": "Poney club de la Papelotte",
+"lat": 50.68017,
+"lng": 4.43394,
+"adres": "",
+"website": "https://www.poneyclubpapelotte.be/",
+"wikidata": "",
+"osm": "node/9180635187"
+},
+{
+"naam": "Les écuries des champs",
+"lat": 50.6191,
+"lng": 3.92399,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9384670644"
+},
+{
+"naam": "La ferme du parc SCRL.",
+"lat": 50.6763,
+"lng": 4.04332,
+"adres": "",
+"website": "https://www.lafermeduparc.be/",
+"wikidata": "",
+"osm": "node/9706726496"
+},
+{
+"naam": "Jeker Hippodroom",
+"lat": 50.77053,
+"lng": 5.45944,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9792640933"
+},
+{
+"naam": "Gestüt Enkelberger Mühle",
+"lat": 50.42291,
+"lng": 6.30181,
+"adres": "Enkelberger Mühle 10, 4761 Rocherath",
+"website": "https://www.gestutenkelbergermuhle.be/",
+"wikidata": "",
+"osm": "node/9853254005"
+},
+{
+"naam": "Poney club Picadero",
+"lat": 50.79609,
+"lng": 4.64941,
+"adres": "",
+"website": "https://www.poneyclubpicadero.be",
+"wikidata": "",
+"osm": "node/10036609686"
+},
+{
+"naam": "Mienenhof",
+"lat": 51.01206,
+"lng": 4.26575,
+"adres": "Beekstraat, 1840 Londerzeel",
+"website": "",
+"wikidata": "",
+"osm": "node/10581914465"
+},
+{
+"naam": "Chev'allié",
+"lat": 49.86362,
+"lng": 5.56134,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10961879511"
+},
+{
+"naam": "Fly Away",
+"lat": 49.80065,
+"lng": 5.54146,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10978558043"
+},
+{
+"naam": "Écurie du Cheval Jaune",
+"lat": 50.51519,
+"lng": 4.19351,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11065807789"
+},
+{
+"naam": "Le Repos Du Cavalier",
+"lat": 49.91263,
+"lng": 5.60282,
+"adres": "Rue Saint-Martin 75, 6640 Nives",
+"website": "",
+"wikidata": "",
+"osm": "node/11124469564"
+},
+{
+"naam": "En Chemins Asbl",
+"lat": 49.94762,
+"lng": 5.56853,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11140435389"
+},
+{
+"naam": "Les Ecuries Du Ravel",
+"lat": 49.95646,
+"lng": 5.68978,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11152330337"
+},
+{
+"naam": "Ecurie De La Sûre",
+"lat": 49.90879,
+"lng": 5.56065,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11171329361"
+},
+{
+"naam": "De Rietbeemden",
+"lat": 51.19596,
+"lng": 4.91226,
+"adres": "",
+"website": "https://derietbeemden.be",
+"wikidata": "",
+"osm": "node/11245124050"
+},
+{
+"naam": "Ecurie Paddock Paradise",
+"lat": 50.61236,
+"lng": 5.11807,
+"adres": "",
+"website": "https://www.paddockparadise.be",
+"wikidata": "",
+"osm": "node/11463836042"
+},
+{
+"naam": "Anima Sana ASBL",
+"lat": 50.46622,
+"lng": 5.78947,
+"adres": "Chemin Pré Mohette, 4910 Theux",
+"website": "https://animasana.be/",
+"wikidata": "",
+"osm": "node/11708710083"
+},
+{
+"naam": "Horse Coaching by Véronique Musch",
+"lat": 50.41067,
+"lng": 4.18424,
+"adres": "Route de Charleroi 13, 7134 Ressaix",
+"website": "https://veronique-musch.be/",
+"wikidata": "",
+"osm": "node/11886286039"
+},
+{
+"naam": "Ferme Bodso",
+"lat": 50.35027,
+"lng": 5.86002,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12063656605"
+},
+{
+"naam": "DB Stables",
+"lat": 50.9486,
+"lng": 3.91605,
+"adres": "Nekkerstraat, Sint-Lievens-Houtem",
+"website": "https://www.dbstables.be/",
+"wikidata": "",
+"osm": "node/12309823339"
+},
+{
+"naam": "De Lustige Dravers",
+"lat": 51.2521,
+"lng": 4.97703,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12373564931"
+},
+{
+"naam": "Les Ecuries Croix Maron",
+"lat": 50.18196,
+"lng": 4.69185,
+"adres": "",
+"website": "https://ecuriescroixmaron.jimdofree.com/",
+"wikidata": "",
+"osm": "node/12569866000"
+},
+{
+"naam": "Equi Dour Stables",
+"lat": 50.39664,
+"lng": 3.79064,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12639639946"
+},
+{
+"naam": "Les Écuries du Triffoy",
+"lat": 50.46682,
+"lng": 5.25798,
+"adres": "",
+"website": "https://lesecuriesdutriffoy.be/",
+"wikidata": "",
+"osm": "node/12699090514"
+},
+{
+"naam": "Centre équestre de Rolinvaux",
+"lat": 50.07032,
+"lng": 4.6126,
+"adres": "Rue de la Bossette 19, 5670 Olloy-sur-Viroin",
+"website": "",
+"wikidata": "",
+"osm": "node/12829870145"
+},
+{
+"naam": "La Jonchère",
+"lat": 50.43226,
+"lng": 3.98404,
+"adres": "",
+"website": "https://www.lajonchere.be/",
+"wikidata": "",
+"osm": "node/12961008556"
+},
+{
+"naam": "Écure Saint-Pierre",
+"lat": 50.43993,
+"lng": 3.99398,
+"adres": "Chemin Saint-Pierre 34",
+"website": "",
+"wikidata": "",
+"osm": "node/13036890214"
+},
+{
+"naam": "Écurie du Champ des Sables",
+"lat": 50.44994,
+"lng": 4.00854,
+"adres": "Rue Paul Dufour 43",
+"website": "",
+"wikidata": "",
+"osm": "node/13036890231"
+},
+{
+"naam": "Ridelle / Bernard",
+"lat": 50.23768,
+"lng": 5.34019,
+"adres": "Route de Waillet 31, 6900 Marche-en-Famenne",
+"website": "",
+"wikidata": "",
+"osm": "node/13318970534"
+},
+{
+"naam": "Stoeterij de Molenberg",
+"lat": 50.73557,
+"lng": 3.56087,
+"adres": "Doorniksesteenweg - Chaussée de Tournai 25, 9600 Ronse",
+"website": "",
+"wikidata": "",
+"osm": "node/13848636761"
+},
+{
+"naam": "LRV Kontich",
+"lat": 51.13752,
+"lng": 4.46559,
+"adres": "Meylweg",
+"website": "https://www.lrvkontich.be/",
+"wikidata": "",
+"osm": "way/23463628"
+},
+{
+"naam": "Équistal",
+"lat": 50.60054,
+"lng": 4.27529,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/29068641"
+},
+{
+"naam": "Écurie du Sart",
+"lat": 50.65399,
+"lng": 4.23288,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/35270001"
+},
+{
+"naam": "Reiterverein St. Georg Mützenich",
+"lat": 50.56307,
+"lng": 6.20024,
+"adres": "",
+"website": "http://www.reitverein-muetzenich.de/",
+"wikidata": "",
+"osm": "way/37229343"
+},
+{
+"naam": "Paardenhouderij De Bartvelden",
+"lat": 51.12912,
+"lng": 4.62909,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/42051355"
+},
+{
+"naam": "Stephex",
+"lat": 50.95501,
+"lng": 4.28401,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/51892954"
+},
+{
+"naam": "Ruiterschool",
+"lat": 50.83278,
+"lng": 4.66204,
+"adres": "",
+"website": "https://www.lrv.be/ruiterschool",
+"wikidata": "",
+"osm": "way/69708146"
+},
+{
+"naam": "Les Ecuries d'Ivoy ASBL",
+"lat": 50.36202,
+"lng": 4.94324,
+"adres": "",
+"website": "https://www.les-ecuries-d-ivoy.com",
+"wikidata": "",
+"osm": "way/89820660"
+},
+{
+"naam": "Islandpferdefreunde \" Kaiser Karl \" e.V. Roetgen",
+"lat": 50.63234,
+"lng": 6.2192,
+"adres": "",
+"website": "https://www.isi-freunde.de/",
+"wikidata": "",
+"osm": "way/93188895"
+},
+{
+"naam": "Manège Willy",
+"lat": 51.00626,
+"lng": 4.81996,
+"adres": "155",
+"website": "",
+"wikidata": "",
+"osm": "way/95930189"
+},
+{
+"naam": "Azelhof Horse Events",
+"lat": 51.09699,
+"lng": 4.62111,
+"adres": "Aarschotsesteenweg 201",
+"website": "https://www.azelhof.be/",
+"wikidata": "",
+"osm": "way/95957693"
+},
+{
+"naam": "Ferme équestre de Louvain-la-Neuve",
+"lat": 50.66314,
+"lng": 4.60487,
+"adres": "Rue de la Ferme des Bruyères 1",
+"website": "",
+"wikidata": "",
+"osm": "way/99179258"
+},
+{
+"naam": "R.C. De Bleukhoeve",
+"lat": 51.02116,
+"lng": 4.61318,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/100148207"
+},
+{
+"naam": "Ecurie des Petits Prés",
+"lat": 50.34001,
+"lng": 5.166,
+"adres": "Rue d'Achet, 5360 Hamois",
+"website": "",
+"wikidata": "",
+"osm": "way/101728458"
+},
+{
+"naam": "Stal Aerts",
+"lat": 50.80451,
+"lng": 4.76112,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/103395661"
+},
+{
+"naam": "Horses paradise",
+"lat": 50.83883,
+"lng": 4.51079,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/103877090"
+},
+{
+"naam": "Centre Equestre La Chevauchée",
+"lat": 50.20202,
+"lng": 4.54508,
+"adres": "",
+"website": "https://www.lachevauchee47.com",
+"wikidata": "",
+"osm": "way/105897702"
+},
+{
+"naam": "Manege De Cavalerie",
+"lat": 51.06719,
+"lng": 4.74316,
+"adres": "",
+"website": "https://www.decavalerie.be/",
+"wikidata": "",
+"osm": "way/108386161"
+},
+{
+"naam": "Haras du Petit Bigard",
+"lat": 50.40251,
+"lng": 3.934,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/114579518"
+},
+{
+"naam": "Snippenhof",
+"lat": 51.16182,
+"lng": 2.91256,
+"adres": "",
+"website": "https://www.snippenhof.com/",
+"wikidata": "",
+"osm": "way/114660089"
+},
+{
+"naam": "De Poedertoren",
+"lat": 51.05316,
+"lng": 4.95399,
+"adres": "Poedertoren 5, 2230 Herselt",
+"website": "",
+"wikidata": "",
+"osm": "way/116100398"
+},
+{
+"naam": "LRV Kontich",
+"lat": 51.1375,
+"lng": 4.46554,
+"adres": "Meylweg",
+"website": "https://www.lrvkontich.be/",
+"wikidata": "",
+"osm": "way/23463628"
+},
+{
+"naam": "Horses paradise",
+"lat": 50.83875,
+"lng": 4.51049,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/103877090"
+},
+{
+"naam": "Haras du Petit Bigard",
+"lat": 50.40247,
+"lng": 3.93398,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/114579518"
+},
+{
+"naam": "Écurie du Pré Mathy",
+"lat": 50.37496,
+"lng": 4.79324,
+"adres": "Rue du Pré Mathy 39",
+"website": "https://www.premathy.be/",
+"wikidata": "",
+"osm": "way/119050671"
+},
+{
+"naam": "Ruitersportcentrum Gerrits",
+"lat": 50.85729,
+"lng": 5.42535,
+"adres": "Heirbaan 47",
+"website": "https://www.ruitersportcentrum.be/",
+"wikidata": "",
+"osm": "way/120215014"
+},
+{
+"naam": "Vorendonck Stables",
+"lat": 51.04169,
+"lng": 4.42182,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/123896633"
+},
+{
+"naam": "AS111",
+"lat": 51.2013,
+"lng": 4.66035,
+"adres": "Vierselbaan 111, 2240 Zandhoven",
+"website": "https://as111.be/",
+"wikidata": "",
+"osm": "way/124847675"
+},
+{
+"naam": "Zellik Riding Club",
+"lat": 50.89005,
+"lng": 4.28412,
+"adres": "Jan Longinstraat 67",
+"website": "",
+"wikidata": "",
+"osm": "way/125002481"
+},
+{
+"naam": "Manege Stal Brabo",
+"lat": 51.26227,
+"lng": 4.59873,
+"adres": "Schutbocht 1",
+"website": "",
+"wikidata": "",
+"osm": "way/125362516"
+},
+{
+"naam": "Manege Sint-Jorishoeve",
+"lat": 50.84086,
+"lng": 4.95064,
+"adres": "Langveldstraat 8, 3380 Glabbeek",
+"website": "https://sint-jorishoeve.be",
+"wikidata": "",
+"osm": "way/126547198"
+},
+{
+"naam": "Manège De Rietbeemden",
+"lat": 51.19635,
+"lng": 4.91218,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/126980493"
+},
+{
+"naam": "Stal Eerselingen",
+"lat": 51.2066,
+"lng": 4.91798,
+"adres": "Eerselingenstraat 47",
+"website": "https://www.staleerselingen.be",
+"wikidata": "",
+"osm": "way/127112432"
+},
+{
+"naam": "LRV Sint-Aldegonde Bornem",
+"lat": 51.09161,
+"lng": 4.21578,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/129918616"
+},
+{
+"naam": "Manege Hippos",
+"lat": 51.06125,
+"lng": 4.29761,
+"adres": "Essendries 41",
+"website": "",
+"wikidata": "",
+"osm": "way/132229962"
+},
+{
+"naam": "L.R.V. Pegasos",
+"lat": 51.1915,
+"lng": 5.09528,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/132280706"
+},
+{
+"naam": "Langeriethof",
+"lat": 51.20274,
+"lng": 4.99606,
+"adres": "",
+"website": "https://langeriethof.be",
+"wikidata": "",
+"osm": "way/132716920"
+},
+{
+"naam": "Het Groenhof",
+"lat": 51.04779,
+"lng": 4.29051,
+"adres": "Dendermondsesteenweg 137, 2870 Puurs-Sint-Amands",
+"website": "",
+"wikidata": "",
+"osm": "way/134546631"
+},
+{
+"naam": "Golden Club",
+"lat": 50.93064,
+"lng": 4.22867,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/134741889"
+},
+{
+"naam": "Stal Schaselberg",
+"lat": 51.01905,
+"lng": 4.28885,
+"adres": "Blauwenhoek 80",
+"website": "http://www.stalschaselberg.be/",
+"wikidata": "",
+"osm": "way/134764471"
+},
+{
+"naam": "Reithalle",
+"lat": 50.56429,
+"lng": 6.21587,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/140847496"
+},
+{
+"naam": "Manège Armani",
+"lat": 51.19598,
+"lng": 4.83096,
+"adres": "Poederleeseweg 166",
+"website": "",
+"wikidata": "",
+"osm": "way/150352892"
+},
+{
+"naam": "Ponyland",
+"lat": 51.20734,
+"lng": 3.96339,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/156670861"
+},
+{
+"naam": "Stal de Gouden Leeuw",
+"lat": 51.15875,
+"lng": 4.07667,
+"adres": "",
+"website": "https://www.staldegoudenleeuw.be/",
+"wikidata": "",
+"osm": "way/157280561"
+},
+{
+"naam": "Manege De Gulden Sporen",
+"lat": 51.16635,
+"lng": 4.07699,
+"adres": "",
+"website": "https://en.stalguldensporen.be/",
+"wikidata": "",
+"osm": "way/157288469"
+},
+{
+"naam": "Stal t'Uilenhof",
+"lat": 51.1598,
+"lng": 4.06058,
+"adres": "",
+"website": "https://www.staltuilenhof.be/",
+"wikidata": "",
+"osm": "way/157729239"
+},
+{
+"naam": "Poney Club des Ardennes",
+"lat": 50.52782,
+"lng": 5.89712,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/157848193"
+},
+{
+"naam": "De Gallopade",
+"lat": 51.13892,
+"lng": 4.01518,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/157888583"
+},
+{
+"naam": "Karel Cox Horses",
+"lat": 51.13496,
+"lng": 5.38172,
+"adres": "Hechtelsebaan 47, 3941 Hechtel-Eksel",
+"website": "https://www.karelcox.be/",
+"wikidata": "",
+"osm": "way/159145140"
+},
+{
+"naam": "La Rosteehoeve",
+"lat": 51.20113,
+"lng": 4.18304,
+"adres": "",
+"website": "http://www.larosteehoeve.be/",
+"wikidata": "",
+"osm": "way/159489926"
+},
+{
+"naam": "De Oostdijkhoeve",
+"lat": 51.23614,
+"lng": 4.2857,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/159696620"
+},
+{
+"naam": "VZW De Kalmoes",
+"lat": 50.80585,
+"lng": 4.05119,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/161856202"
+},
+{
+"naam": "Manège le Long Tour",
+"lat": 50.69535,
+"lng": 4.3287,
+"adres": "Chemin du Long Tour 6",
+"website": "",
+"wikidata": "",
+"osm": "way/164105690"
+},
+{
+"naam": "Cour au Bois",
+"lat": 50.69142,
+"lng": 4.2962,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/164164070"
+},
+{
+"naam": "Serenity Stables",
+"lat": 51.19499,
+"lng": 3.93877,
+"adres": "",
+"website": "https://www.serenitystables.be/",
+"wikidata": "",
+"osm": "way/164681779"
+},
+{
+"naam": "De Hoefslag",
+"lat": 51.00676,
+"lng": 3.67609,
+"adres": "Klossestraat 64, 9052",
+"website": "https://www.dehoefslag.be/",
+"wikidata": "",
+"osm": "way/180548625"
+},
+{
+"naam": "Meerdaalhof",
+"lat": 50.82052,
+"lng": 4.66653,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/181713050"
+},
+{
+"naam": "Stal Il Mondo",
+"lat": 50.9794,
+"lng": 3.49714,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/182984585"
+},
+{
+"naam": "Manege De Paardebloem",
+"lat": 50.75878,
+"lng": 3.77126,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/184883272"
+},
+{
+"naam": "Horses for Pleasure",
+"lat": 50.79083,
+"lng": 4.14853,
+"adres": "Langestraat 73",
+"website": "",
+"wikidata": "",
+"osm": "way/195546792"
+},
+{
+"naam": "Manège Paddock",
+"lat": 50.99992,
+"lng": 5.26973,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/197970320"
+},
+{
+"naam": "KouterRanch",
+"lat": 50.99269,
+"lng": 3.81127,
+"adres": "Kouterslag 8",
+"website": "https://www.kouterranch.be/",
+"wikidata": "",
+"osm": "way/198048577"
+},
+{
+"naam": "Lille Stables",
+"lat": 51.2835,
+"lng": 4.82915,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/198310420"
+},
+{
+"naam": "Manege De Pluimert",
+"lat": 51.20044,
+"lng": 5.57543,
+"adres": "Pluimertenweg 2, 3950 Bocholt",
+"website": "",
+"wikidata": "",
+"osm": "way/198771644"
+},
+{
+"naam": "Donckers Stables",
+"lat": 51.41866,
+"lng": 4.71318,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/200987727"
+},
+{
+"naam": "Manege Hippos",
+"lat": 51.06116,
+"lng": 4.29744,
+"adres": "Essendries 41",
+"website": "",
+"wikidata": "",
+"osm": "way/132229962"
+},
+{
+"naam": "Stal 't Kleinbroek",
+"lat": 50.94358,
+"lng": 4.89125,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/204918569"
+},
+{
+"naam": "Gielen & Burger",
+"lat": 50.97506,
+"lng": 5.14276,
+"adres": "",
+"website": "https://www.dressage.be/",
+"wikidata": "",
+"osm": "way/205804124"
+},
+{
+"naam": "Elkenhof",
+"lat": 51.12081,
+"lng": 5.5321,
+"adres": "",
+"website": "https://www.elkenhof.com",
+"wikidata": "",
+"osm": "way/208974750"
+},
+{
+"naam": "Het Koninklijke Bos",
+"lat": 51.1587,
+"lng": 5.58372,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/209380239"
+},
+{
+"naam": "Les écuries de Maret",
+"lat": 50.72064,
+"lng": 4.99399,
+"adres": "",
+"website": "https://lesecuriesdemaret.be/",
+"wikidata": "",
+"osm": "way/210598560"
+},
+{
+"naam": "Manege de Hoge Kempen",
+"lat": 50.91675,
+"lng": 5.66498,
+"adres": "Begijnenbos 11-13, 3620 Lanaken",
+"website": "",
+"wikidata": "",
+"osm": "way/211934922"
+},
+{
+"naam": "Warredal Equestrian center",
+"lat": 51.07798,
+"lng": 5.68953,
+"adres": "Ketelstraat 83, 3680 Maaseik",
+"website": "",
+"wikidata": "",
+"osm": "way/213161852"
+},
+{
+"naam": "Gut Schimper",
+"lat": 50.72544,
+"lng": 5.97841,
+"adres": "Marveld 27",
+"website": "",
+"wikidata": "",
+"osm": "way/218520367"
+},
+{
+"naam": "Les Écuries du Bois Bourdon",
+"lat": 50.40181,
+"lng": 3.91021,
+"adres": "",
+"website": "http://les-ecuries-du-bois-bourdon.e-monsite.com",
+"wikidata": "",
+"osm": "way/220039578"
+},
+{
+"naam": "Chris Brems Equestrian",
+"lat": 51.00193,
+"lng": 5.10425,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/220147555"
+},
+{
+"naam": "'t Zavelhof Manège",
+"lat": 51.05104,
+"lng": 5.03754,
+"adres": "Zavelberg 11, 3980 Tessenderlo",
+"website": "http://www.zavelhof.be",
+"wikidata": "",
+"osm": "way/221013142"
+},
+{
+"naam": "Reitstall Dreiländerhof",
+"lat": 50.75316,
+"lng": 6.0023,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/225013521"
+},
+{
+"naam": "Stoeterij 't Coseveld",
+"lat": 50.85775,
+"lng": 5.28089,
+"adres": "",
+"website": "https://www.coseveld.be/",
+"wikidata": "",
+"osm": "way/226287306"
+},
+{
+"naam": "Stonehill stables",
+"lat": 50.87568,
+"lng": 5.35873,
+"adres": "",
+"website": "https://www.stonehillstables.be",
+"wikidata": "",
+"osm": "way/226691461"
+},
+{
+"naam": "Le Manège du Forgeron",
+"lat": 50.604,
+"lng": 5.65861,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/230204337"
+},
+{
+"naam": "Gut Charolie",
+"lat": 50.70062,
+"lng": 6.1058,
+"adres": "",
+"website": "https://www.reitstall-helg.de",
+"wikidata": "",
+"osm": "way/230894407"
+},
+{
+"naam": "Mami Ranch",
+"lat": 51.11123,
+"lng": 4.35914,
+"adres": "Koekoekstraat 27, 2630 Aartselaar",
+"website": "",
+"wikidata": "",
+"osm": "way/239982410"
+},
+{
+"naam": "Prova Hof",
+"lat": 50.85671,
+"lng": 5.12007,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/244190304"
+},
+{
+"naam": "Manege Groenhove",
+"lat": 51.07049,
+"lng": 3.13469,
+"adres": "Bosdreef 8, 8820 Torhout",
+"website": "https://groenhove.be/",
+"wikidata": "",
+"osm": "way/250807714"
+},
+{
+"naam": "Daelderhof",
+"lat": 50.95204,
+"lng": 4.6614,
+"adres": "Caubergstraat 3",
+"website": "",
+"wikidata": "",
+"osm": "way/253061492"
+},
+{
+"naam": "Manège Embourg",
+"lat": 50.87491,
+"lng": 4.26455,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/255191741"
+},
+{
+"naam": "Manège Drie Pikkel",
+"lat": 50.7028,
+"lng": 4.06655,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/258934620"
+},
+{
+"naam": "Ruitersclub Epona",
+"lat": 50.81393,
+"lng": 3.23306,
+"adres": "Hospitaalweg 19, 8510 Kortrijk",
+"website": "https://www.epona-marke.be",
+"wikidata": "",
+"osm": "way/269142962"
+},
+{
+"naam": "Centre équestre des écuries de Soy",
+"lat": 50.2848,
+"lng": 5.51617,
+"adres": "Rue de la Havée 7, 6997 Soy",
+"website": "http://www.centre-equestre-ecuries-de-soy.com/",
+"wikidata": "",
+"osm": "way/277409115"
+},
+{
+"naam": "Gestüt Gut Schönefeld",
+"lat": 50.62878,
+"lng": 6.06929,
+"adres": "Schönefelderweg 193, 4700 Eupen",
+"website": "",
+"wikidata": "",
+"osm": "way/283793814"
+},
+{
+"naam": "Le Pied à l'Etrier",
+"lat": 50.46544,
+"lng": 3.90147,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/285568173"
+},
+{
+"naam": "Zilveren Spoor",
+"lat": 50.8507,
+"lng": 3.1562,
+"adres": "",
+"website": "https://zilverenspoor.com/",
+"wikidata": "",
+"osm": "way/290985555"
+},
+{
+"naam": "Warredal Equestrian center",
+"lat": 51.07798,
+"lng": 5.68949,
+"adres": "Ketelstraat 83, 3680 Maaseik",
+"website": "",
+"wikidata": "",
+"osm": "way/213161852"
+},
+{
+"naam": "Manège Drie Pikkel",
+"lat": 50.70282,
+"lng": 4.06644,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/258934620"
+},
+{
+"naam": "Écurie du Bélian",
+"lat": 50.43675,
+"lng": 3.94691,
+"adres": "",
+"website": "https://www.facebook.com/Ecurie-du-B%C3%A9lian-309983065726822/",
+"wikidata": "",
+"osm": "way/299058929"
+},
+{
+"naam": "EquiAcademy",
+"lat": 50.77722,
+"lng": 4.45769,
+"adres": "Brusselsesteenweg 179",
+"website": "https://equiacademy.be/",
+"wikidata": "",
+"osm": "way/319070746"
+},
+{
+"naam": "Lord Newcastle Stables",
+"lat": 50.78102,
+"lng": 4.45351,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/319070767"
+},
+{
+"naam": "Krismar Stables",
+"lat": 51.0522,
+"lng": 3.38073,
+"adres": "Bruggesteenweg 28",
+"website": "https://www.krismarstables.com/",
+"wikidata": "",
+"osm": "way/323544769"
+},
+{
+"naam": "De Lipizzanerhoeve",
+"lat": 51.09061,
+"lng": 3.24851,
+"adres": "",
+"website": "https://www.lipizzanerhoeve.be/",
+"wikidata": "",
+"osm": "way/325872395"
+},
+{
+"naam": "Stoeterij Deloof",
+"lat": 51.08391,
+"lng": 3.11964,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/329102238"
+},
+{
+"naam": "Hypisch Centrum Zonnehoef",
+"lat": 50.98451,
+"lng": 5.3884,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/338884658"
+},
+{
+"naam": "La Petite Ferme De Trazegnies",
+"lat": 50.47222,
+"lng": 4.33192,
+"adres": "",
+"website": "http://lapetitefermedetrazegnies.be",
+"wikidata": "",
+"osm": "way/368803318"
+},
+{
+"naam": "Ecuries Wiame",
+"lat": 50.64067,
+"lng": 4.79116,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/387593912"
+},
+{
+"naam": "Schranshoeve",
+"lat": 51.12895,
+"lng": 4.50811,
+"adres": "Zevenhuizenstraat 68",
+"website": "",
+"wikidata": "",
+"osm": "way/389725790"
+},
+{
+"naam": "Centre Equestre de Hesbaye",
+"lat": 50.64863,
+"lng": 5.36224,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/395901032"
+},
+{
+"naam": "Les Ecuries du Printemps",
+"lat": 49.66462,
+"lng": 5.8432,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/421313422"
+},
+{
+"naam": "Haras des Dames",
+"lat": 50.33193,
+"lng": 4.31803,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/423400329"
+},
+{
+"naam": "Les Écuries d'Aubade",
+"lat": 50.50968,
+"lng": 4.86378,
+"adres": "Rue Haie Francotte 9, 5020 Vedrin",
+"website": "https://ecuriesdaubade.wikeo.be",
+"wikidata": "",
+"osm": "way/424508962"
+},
+{
+"naam": "Westvoorderhof",
+"lat": 51.14685,
+"lng": 3.44637,
+"adres": "",
+"website": "http://westvoorderhof.be",
+"wikidata": "",
+"osm": "way/426261655"
+},
+{
+"naam": "Ecurie du Crin d'Or",
+"lat": 50.69034,
+"lng": 4.69872,
+"adres": "Rue de la Vallée 9",
+"website": "",
+"wikidata": "",
+"osm": "way/429871209"
+},
+{
+"naam": "Steenberg",
+"lat": 50.93244,
+"lng": 4.2519,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/438965728"
+},
+{
+"naam": "Royal Centre Equestre de Liège l'Éperon",
+"lat": 50.5676,
+"lng": 5.55404,
+"adres": "Rue du Vieux Frêne 21",
+"website": "http://www.eperon.be/",
+"wikidata": "",
+"osm": "relation/4063482"
+},
+{
+"naam": "Lord Newcastle Stables",
+"lat": 50.78101,
+"lng": 4.45344,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/319070767"
+},
+{
+"naam": "Les Ecuries du Bois de Bonlez",
+"lat": 50.70429,
+"lng": 4.71003,
+"adres": "Chemin du Fort des Voiles 72",
+"website": "",
+"wikidata": "",
+"osm": "way/459171251"
+},
+{
+"naam": "Les écuries First-Step Horses",
+"lat": 50.70309,
+"lng": 4.33243,
+"adres": "",
+"website": "https://www.larissapauluis.be/",
+"wikidata": "",
+"osm": "way/477482462"
+},
+{
+"naam": "Les Ecuries de la Picaute",
+"lat": 50.66406,
+"lng": 4.73809,
+"adres": "Chaussée de Huy 383",
+"website": "",
+"wikidata": "",
+"osm": "way/485509064"
+},
+{
+"naam": "Manege Groenendijk",
+"lat": 51.25723,
+"lng": 5.13111,
+"adres": "Boshoek 50",
+"website": "",
+"wikidata": "",
+"osm": "way/489562477"
+},
+{
+"naam": "Ecurie de l'Orangerie",
+"lat": 50.54558,
+"lng": 3.28631,
+"adres": "",
+"website": "http://www.ecuriedelorangerie.com/",
+"wikidata": "",
+"osm": "way/499060225"
+},
+{
+"naam": "Haras de Ligny",
+"lat": 50.49814,
+"lng": 4.56158,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/503775376"
+},
+{
+"naam": "Stoeterij Sneyers",
+"lat": 51.01114,
+"lng": 5.11757,
+"adres": "Blanklaerstraat 46, 3290 Schaffen",
+"website": "https://www.ruitersportsneyers.be/stoeterij/stoeterij/stoeterij.php",
+"wikidata": "",
+"osm": "way/542893515"
+},
+{
+"naam": "Stoeterij Mivaro",
+"lat": 50.85296,
+"lng": 4.19454,
+"adres": "Predikherenstraat 6, 1703 Sint-Martens-Bodegem",
+"website": "",
+"wikidata": "",
+"osm": "way/544282766"
+},
+{
+"naam": "First Horses",
+"lat": 50.62242,
+"lng": 4.31059,
+"adres": "",
+"website": "https://firsthorsesstable.be",
+"wikidata": "",
+"osm": "way/583465109"
+},
+{
+"naam": "Ferme de la dîme",
+"lat": 50.70495,
+"lng": 5.43551,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/584858614"
+},
+{
+"naam": "Haras de la Roque",
+"lat": 50.64552,
+"lng": 4.23575,
+"adres": "",
+"website": "https://www.harasdelaroque.be/",
+"wikidata": "",
+"osm": "way/590782824"
+},
+{
+"naam": "Stal 't Oud Molenhuis",
+"lat": 50.86071,
+"lng": 4.8264,
+"adres": "",
+"website": "https://www.staloudmolenhuis.be/",
+"wikidata": "",
+"osm": "way/607351052"
+},
+{
+"naam": "Cercle équestre Belle Vue",
+"lat": 50.23821,
+"lng": 4.94827,
+"adres": "",
+"website": "http://2.cercle-equestre-belle-vue.be/",
+"wikidata": "",
+"osm": "way/609224464"
+},
+{
+"naam": "2 Rênes Pony Company",
+"lat": 50.67568,
+"lng": 4.21033,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/621253806"
+},
+{
+"naam": "Ecurie Saint-Eleuthère",
+"lat": 50.62728,
+"lng": 3.30493,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/623371639"
+},
+{
+"naam": "Manège d'Hotelhoge",
+"lat": 50.621,
+"lng": 3.43469,
+"adres": "Rue Hotelhoge, 7540 Rumillies",
+"website": "",
+"wikidata": "",
+"osm": "way/625245123"
+},
+{
+"naam": "IG Sports Horses",
+"lat": 50.68894,
+"lng": 4.36335,
+"adres": "Rue de la Papyrée 41",
+"website": "",
+"wikidata": "",
+"osm": "way/632266273"
+},
+{
+"naam": "Ecurie Les Pouplis",
+"lat": 50.65454,
+"lng": 4.32095,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/632271037"
+},
+{
+"naam": "Domaine Mon Souhait",
+"lat": 50.6594,
+"lng": 4.38273,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/643118904"
+},
+{
+"naam": "Haras de la Ferme Rose",
+"lat": 50.71481,
+"lng": 4.66815,
+"adres": "Rue du Sartau 19",
+"website": "https://www.harasfermerose.com/index.html",
+"wikidata": "",
+"osm": "way/655360196"
+},
+{
+"naam": "Les Poneys du Pré Delcourt",
+"lat": 50.68252,
+"lng": 4.7195,
+"adres": "Rue du Pré Delcourt 25",
+"website": "http://poneyclub.lamissive.com/",
+"wikidata": "",
+"osm": "way/656501441"
+},
+{
+"naam": "Aiky's Weij",
+"lat": 51.15471,
+"lng": 4.51315,
+"adres": "",
+"website": "https://www.aikys-weij.be/",
+"wikidata": "",
+"osm": "way/663506363"
+},
+{
+"naam": "Hof te Bever",
+"lat": 50.91092,
+"lng": 4.32923,
+"adres": "Hof te Beverlaan 195",
+"website": "https://www.ponyclub-hoftebever.be/",
+"wikidata": "",
+"osm": "way/671422689"
+},
+{
+"naam": "La Ferme du Petit Galop",
+"lat": 50.69221,
+"lng": 4.10555,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/678645180"
+},
+{
+"naam": "Haras de la Roque",
+"lat": 50.64545,
+"lng": 4.23574,
+"adres": "",
+"website": "https://www.harasdelaroque.be/",
+"wikidata": "",
+"osm": "way/590782824"
+},
+{
+"naam": "Jackys Ponyhof",
+"lat": 50.63023,
+"lng": 6.05933,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/759347093"
+},
+{
+"naam": "Casa Cavalli",
+"lat": 51.10464,
+"lng": 4.4247,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/760724315"
+},
+{
+"naam": "Le Champ des Licornes",
+"lat": 50.44843,
+"lng": 4.2416,
+"adres": "Chaussée Brunehault 39, 7141 Morlanwelz",
+"website": "",
+"wikidata": "",
+"osm": "way/769277467"
+},
+{
+"naam": "Les Potins",
+"lat": 50.77708,
+"lng": 4.46005,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/774650047"
+},
+{
+"naam": "Cercle Equestre Zebra",
+"lat": 50.51471,
+"lng": 4.74773,
+"adres": "Rue des Carrières 35, 5032 Isnes",
+"website": "https://www.zebracerclequestre.be/",
+"wikidata": "",
+"osm": "way/782661664"
+},
+{
+"naam": "Haras de l'Aube",
+"lat": 50.58611,
+"lng": 4.28973,
+"adres": "Rue du Gendarme 77B",
+"website": "https://www.harasdelaube.com/",
+"wikidata": "",
+"osm": "way/783037402"
+},
+{
+"naam": "STB Horses",
+"lat": 51.02605,
+"lng": 4.18809,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/790855176"
+},
+{
+"naam": "Stoeterij Prince Bosch",
+"lat": 50.96966,
+"lng": 5.01725,
+"adres": "Prinsenbosstraat 101, 3270 Scherpenheuvel",
+"website": "https://stoeterijprincebosch.com/",
+"wikidata": "",
+"osm": "way/792208949"
+},
+{
+"naam": "De Vrije Dravers",
+"lat": 51.09605,
+"lng": 5.53511,
+"adres": "Kerkhofstraat 20, 3670",
+"website": "",
+"wikidata": "",
+"osm": "way/792940873"
+},
+{
+"naam": "Écuries du Rié",
+"lat": 50.51295,
+"lng": 3.72358,
+"adres": "Rue du Rieu Bouillant 78, 7973 Stambruges",
+"website": "",
+"wikidata": "",
+"osm": "way/814526473"
+},
+{
+"naam": "Élevage D'Alphi",
+"lat": 50.23072,
+"lng": 5.3073,
+"adres": "",
+"website": "http://www.dalphi.be/",
+"wikidata": "",
+"osm": "way/841073585"
+},
+{
+"naam": "Haras de Cazeau",
+"lat": 50.63751,
+"lng": 3.34183,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/843203428"
+},
+{
+"naam": "Hippisch Centrum Ruimtelijk Genoegen",
+"lat": 51.32759,
+"lng": 4.9769,
+"adres": "De Hoogt 40, 2360 Oud-Turnhout",
+"website": "https://www.ruiterlijkgenoegen.be",
+"wikidata": "",
+"osm": "way/847290167"
+},
+{
+"naam": "Gut Landwehrring",
+"lat": 50.69204,
+"lng": 6.12196,
+"adres": "",
+"website": "https://www.gut-landwehring.com",
+"wikidata": "",
+"osm": "way/848016221"
+},
+{
+"naam": "Manege ’t Speycker",
+"lat": 51.45125,
+"lng": 4.47207,
+"adres": "Bremakker 1",
+"website": "https://www.manegetspeycker.be",
+"wikidata": "",
+"osm": "way/854844204"
+},
+{
+"naam": "Merry Horse",
+"lat": 50.73968,
+"lng": 4.41018,
+"adres": "",
+"website": "https://www.merryhorse.com/",
+"wikidata": "",
+"osm": "way/856725381"
+},
+{
+"naam": "Les écurie du RAVeL",
+"lat": 49.95675,
+"lng": 5.69036,
+"adres": "Salvacourt 3J, 6640 Vaux-sur-Sûre",
+"website": "",
+"wikidata": "",
+"osm": "way/857437247"
+},
+{
+"naam": "Gut Rattenhaus",
+"lat": 50.68833,
+"lng": 6.10631,
+"adres": "",
+"website": "https://www.gut-rattenhaus.de",
+"wikidata": "",
+"osm": "way/857723268"
+},
+{
+"naam": "Manege Kleine Steylen",
+"lat": 51.0988,
+"lng": 4.39096,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/860500768"
+},
+{
+"naam": "Pony Vakantie",
+"lat": 51.12645,
+"lng": 5.50251,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/871818122"
+},
+{
+"naam": "La Gambette",
+"lat": 50.72757,
+"lng": 4.66265,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/890999302"
+},
+{
+"naam": "Ecurie du Marais",
+"lat": 50.47102,
+"lng": 3.85359,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/903565011"
+},
+{
+"naam": "Reittherapie Grüne Eiche",
+"lat": 50.72293,
+"lng": 6.1175,
+"adres": "",
+"website": "https://www.reittherapie-grueneeiche.de",
+"wikidata": "",
+"osm": "way/914363486"
+},
+{
+"naam": "Haras de la haie des loups",
+"lat": 50.60804,
+"lng": 5.64873,
+"adres": "Rue Haie des Loups 81",
+"website": "",
+"wikidata": "",
+"osm": "way/914445417"
+},
+{
+"naam": "Hippo @ Uniek",
+"lat": 51.16587,
+"lng": 3.20036,
+"adres": "",
+"website": "https://www.uniek.org/nl/hippotherapie",
+"wikidata": "",
+"osm": "way/917784897"
+},
+{
+"naam": "Manege De Vossebergen",
+"lat": 50.97754,
+"lng": 4.70458,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/921829877"
+},
+{
+"naam": "De Wit",
+"lat": 51.02837,
+"lng": 4.07466,
+"adres": "Gentsesteenweg 279",
+"website": "",
+"wikidata": "",
+"osm": "way/923571616"
+},
+{
+"naam": "Haras B de la Charmille",
+"lat": 50.338,
+"lng": 4.64844,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/931873674"
+},
+{
+"naam": "Royal Étrier Belge",
+"lat": 50.80297,
+"lng": 4.37663,
+"adres": "",
+"website": "http://www.royaletrierbelge.be/",
+"wikidata": "",
+"osm": "way/935049018"
+},
+{
+"naam": "Ecurie de Bruille",
+"lat": 50.36648,
+"lng": 4.1595,
+"adres": "",
+"website": "https://ecurie-de-bruille1.webnode.be/",
+"wikidata": "",
+"osm": "way/949828352"
+},
+{
+"naam": "Haras du Rivage",
+"lat": 50.69475,
+"lng": 5.12154,
+"adres": "Rue Raymond Pasleau 12A, 4280 Cras-Avernas",
+"website": "",
+"wikidata": "",
+"osm": "way/957096647"
+},
+{
+"naam": "Ecurie de la Mouplière",
+"lat": 50.69829,
+"lng": 3.86485,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/959111851"
+},
+{
+"naam": "Equi-Riverside",
+"lat": 50.62583,
+"lng": 5.9855,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/968532316"
+},
+{
+"naam": "Haras de Cazeau",
+"lat": 50.63746,
+"lng": 3.34174,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/843203428"
+},
+{
+"naam": "Merry Horse",
+"lat": 50.73943,
+"lng": 4.41003,
+"adres": "",
+"website": "https://www.merryhorse.com/",
+"wikidata": "",
+"osm": "way/856725381"
+},
+{
+"naam": "Pony Vakantie",
+"lat": 51.12643,
+"lng": 5.50249,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/871818122"
+},
+{
+"naam": "Manège des Foins",
+"lat": 50.74716,
+"lng": 4.6812,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "relation/11988033"
+},
+{
+"naam": "La Gambette",
+"lat": 50.72748,
+"lng": 4.66263,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/890999302"
+},
+{
+"naam": "Le Gardian",
+"lat": 50.25617,
+"lng": 5.13454,
+"adres": "Rue de Bidet 8, 5590 Leignon",
+"website": "",
+"wikidata": "",
+"osm": "relation/12195094"
+},
+{
+"naam": "Haras du Rivage",
+"lat": 50.6948,
+"lng": 5.12133,
+"adres": "Rue Raymond Pasleau 12A, 4280 Cras-Avernas",
+"website": "",
+"wikidata": "",
+"osm": "way/957096647"
+},
+{
+"naam": "Equi-Riverside",
+"lat": 50.62585,
+"lng": 5.98535,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/968532316"
+},
+{
+"naam": "Ruitershoeve",
+"lat": 51.20379,
+"lng": 4.0068,
+"adres": "Bergstraat 4, 9190 Stekene",
+"website": "",
+"wikidata": "",
+"osm": "way/989297436"
+},
+{
+"naam": "HorseHotel - De Wouwerse Velden",
+"lat": 51.27306,
+"lng": 4.54746,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/993112962"
+},
+{
+"naam": "Stal De Ark",
+"lat": 51.04354,
+"lng": 3.00266,
+"adres": "",
+"website": "https://staldeark.be",
+"wikidata": "",
+"osm": "way/1006255394"
+},
+{
+"naam": "Manège Ruitershof Langdorp",
+"lat": 51.01233,
+"lng": 4.89085,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1006520049"
+},
+{
+"naam": "Ecurie Eliott",
+"lat": 50.41678,
+"lng": 3.81693,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1022108329"
+},
+{
+"naam": "Ruiterschool Speelhoven",
+"lat": 50.97444,
+"lng": 4.85878,
+"adres": "Haterbeekstraat 89, 3200 Aarschot",
+"website": "https://ruiterschoolspeelhoven.weebly.com/",
+"wikidata": "",
+"osm": "way/1052964579"
+},
+{
+"naam": "Écurie Belle-Vue",
+"lat": 50.56251,
+"lng": 5.27204,
+"adres": "Rue Belle Vue 28B, 4530 Villers-le-Bouillet",
+"website": "",
+"wikidata": "",
+"osm": "way/1077747185"
+},
+{
+"naam": "Les Crins Noirs",
+"lat": 50.74863,
+"lng": 4.85079,
+"adres": "",
+"website": "http://www.crinsnoirs.sitew.com",
+"wikidata": "",
+"osm": "way/1108019280"
+},
+{
+"naam": "Haras de la Vie",
+"lat": 51.22577,
+"lng": 3.98475,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1135174607"
+},
+{
+"naam": "Les Écuries de la Ferme Sainte-Foy",
+"lat": 51.04707,
+"lng": 2.56135,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1157644117"
+},
+{
+"naam": "Écuries du Hututu",
+"lat": 50.56898,
+"lng": 4.35036,
+"adres": "Chemin de Hututu 3, 1400 Nivelles",
+"website": "",
+"wikidata": "",
+"osm": "way/1164632361"
+},
+{
+"naam": "Stal De Kluis",
+"lat": 50.95001,
+"lng": 4.80621,
+"adres": "De Kluis 68, 3221 Nieuwrode",
+"website": "https://www.stal-dekluis.be/",
+"wikidata": "",
+"osm": "way/1173888526"
+},
+{
+"naam": "Centre Equestre de Gosselies",
+"lat": 50.47098,
+"lng": 4.43651,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1178067914"
+},
+{
+"naam": "Hof ter Elst",
+"lat": 51.16735,
+"lng": 4.25037,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1180674221"
+},
+{
+"naam": "Gunningenruiters",
+"lat": 50.87684,
+"lng": 4.93015,
+"adres": "Attenrodestraat 10A",
+"website": "",
+"wikidata": "",
+"osm": "way/1184594733"
+},
+{
+"naam": "Manège Amazone",
+"lat": 50.82313,
+"lng": 4.26043,
+"adres": "",
+"website": "http://www.manegeamazone.be/",
+"wikidata": "",
+"osm": "way/1189690225"
+},
+{
+"naam": "Dennehoeve",
+"lat": 51.36878,
+"lng": 4.3299,
+"adres": "Antwerpsebaan 409, 2040",
+"website": "http://www.dennehoeve.be",
+"wikidata": "",
+"osm": "way/1198081316"
+},
+{
+"naam": "Koninklijke Landelijke Rij- en Ponyvereniging Lenterik",
+"lat": 50.94241,
+"lng": 4.38714,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1223265282"
+},
+{
+"naam": "DB Stables",
+"lat": 50.98791,
+"lng": 4.34229,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1234078200"
+},
+{
+"naam": "Tic Tac Poneys",
+"lat": 50.62966,
+"lng": 4.28782,
+"adres": "Rue de Baudémont 58, 1460 Ittre",
+"website": "",
+"wikidata": "",
+"osm": "way/1245200621"
+},
+{
+"naam": "Ranch Dakota",
+"lat": 50.72741,
+"lng": 5.64282,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1254375432"
+},
+{
+"naam": "Stal Bruynseels",
+"lat": 51.0203,
+"lng": 4.53363,
+"adres": "",
+"website": "https://www.stal-bruynseels.be/",
+"wikidata": "",
+"osm": "way/1272548181"
+},
+{
+"naam": "Manège La Cambre",
+"lat": 50.80669,
+"lng": 4.37211,
+"adres": "",
+"website": "https://manegelacambre.be/",
+"wikidata": "",
+"osm": "way/1283914650"
+},
+{
+"naam": "Devem Stallen",
+"lat": 50.99061,
+"lng": 3.62066,
+"adres": "Broekstraat 66",
+"website": "https://www.devemstallen.be/",
+"wikidata": "",
+"osm": "way/1286919689"
+},
+{
+"naam": "Haras des vergers",
+"lat": 50.45687,
+"lng": 5.11752,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1303242527"
+},
+{
+"naam": "Les Écuries d'Oksana",
+"lat": 50.52534,
+"lng": 5.45565,
+"adres": "Rue de Rotheux 1, 4550 Nandrin",
+"website": "https://www.lesecuriesdoksana.be/",
+"wikidata": "",
+"osm": "way/1307011622"
+},
+{
+"naam": "Haras des vergers",
+"lat": 50.45691,
+"lng": 5.11747,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1303242527"
+},
+{
+"naam": "Manège Den Dries",
+"lat": 51.10861,
+"lng": 5.15254,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1313241733"
+},
+{
+"naam": "Rijhal De Damburg",
+"lat": 51.16653,
+"lng": 5.57028,
+"adres": "Eikenlaan 6, 3950 Bocholt",
+"website": "https://damburg.be/",
+"wikidata": "",
+"osm": "way/1332900200"
+},
+{
+"naam": "Les Écuries de l'Espinette",
+"lat": 50.40011,
+"lng": 4.17381,
+"adres": "Rue de l'Espinette 1, 7133 Buvrinnes",
+"website": "",
+"wikidata": "",
+"osm": "way/1384768195"
+},
+{
+"naam": "Ecuries de la Falize",
+"lat": 50.48158,
+"lng": 5.69646,
+"adres": "",
+"website": "http://www.ecuriedelafalize.be/",
+"wikidata": "",
+"osm": "way/1488815768"
+},
+{
+"naam": "Het Imdehof",
+"lat": 50.99682,
+"lng": 4.33787,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1513917439"
+},
+{
+"naam": "Poney club le Gwypago",
+"lat": 50.66666,
+"lng": 4.38991,
+"adres": "Chemin de la Maison du Roi 26",
+"website": "https://www.gwypago.com/",
+"wikidata": "",
+"osm": "way/1532720341"
+},
+{
+"naam": "Côté Poney",
+"lat": 50.67441,
+"lng": 4.27676,
+"adres": "2B",
+"website": "https://www.ecurie-cote-poney.be/",
+"wikidata": "",
+"osm": "way/1550560032"
+},
+{
+"naam": "LRV & PC Sint Maarten Merksplas",
+"lat": 51.38233,
+"lng": 4.86377,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1561300849"
+},
+{
+"naam": "Stoeterij Deloof",
+"lat": 51.08405,
+"lng": 3.1187,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1563915455"
+},
+{
+"naam": "Cercle équestre La Canardière",
+"lat": 50.68985,
+"lng": 4.28702,
+"adres": "",
+"website": "https://ce-la-canardiere.webnode.be/",
+"wikidata": "",
+"osm": "way/1550500617"
+}
+]

@@ -1,0 +1,281 @@
+[
+{
+"naam": "Clown Kea City",
+"lat": 50.70499,
+"lng": 4.21018,
+"adres": "",
+"website": "https://www.clownkea.be",
+"wikidata": "",
+"osm": "node/1291413983"
+},
+{
+"naam": "La Ferme Médiévale du Chêne",
+"lat": 50.30664,
+"lng": 4.27291,
+"adres": "",
+"website": "http://www.fermeduchene.be/",
+"wikidata": "",
+"osm": "node/9606371877"
+},
+{
+"naam": "Bobbejaanland",
+"lat": 51.20088,
+"lng": 4.90686,
+"adres": "Olensteenweg 45",
+"website": "https://www.bobbejaanland.be/",
+"wikidata": "Q888402",
+"osm": "way/28059049"
+},
+{
+"naam": "Plopsa Indoor Hasselt",
+"lat": 50.9328,
+"lng": 5.36236,
+"adres": "Gouverneur Verwilghensingel 70",
+"website": "https://www.plopsa.be/plopsa-indoor-hasselt/",
+"wikidata": "",
+"osm": "way/43653497"
+},
+{
+"naam": "Plopsaland Belgium",
+"lat": 51.08133,
+"lng": 2.59975,
+"adres": "De Pannelaan 68",
+"website": "",
+"wikidata": "Q1414854",
+"osm": "way/71333941"
+},
+{
+"naam": "L'Archéosite d'Aubechies",
+"lat": 50.57544,
+"lng": 3.67516,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "relation/1540875"
+},
+{
+"naam": "Mont Mosan",
+"lat": 50.51379,
+"lng": 5.25263,
+"adres": "",
+"website": "https://www.montmosan.be",
+"wikidata": "Q3321963",
+"osm": "way/123794112"
+},
+{
+"naam": "Observatoire Centre Ardenne",
+"lat": 49.81522,
+"lng": 5.39883,
+"adres": "",
+"website": "https://cercles-naturalistes.be/oca",
+"wikidata": "",
+"osm": "way/134128224"
+},
+{
+"naam": "Mega Speelstad",
+"lat": 51.26117,
+"lng": 4.79454,
+"adres": "",
+"website": "",
+"wikidata": "Q3304238",
+"osm": "way/164964995"
+},
+{
+"naam": "Domaine de Palogne",
+"lat": 50.39769,
+"lng": 5.53083,
+"adres": "Rue de la Bouverie 1, 4190 Vieuxville",
+"website": "https://www.palogne.be",
+"wikidata": "",
+"osm": "way/171997737"
+},
+{
+"naam": "Bellewaerde Park",
+"lat": 50.8476,
+"lng": 2.95239,
+"adres": "Meenseweg 497, 8902 Ieper",
+"website": "https://www.bellewaerde.be/",
+"wikidata": "Q1832013",
+"osm": "way/173819493"
+},
+{
+"naam": "Mont Mosan",
+"lat": 50.51387,
+"lng": 5.25238,
+"adres": "",
+"website": "https://www.montmosan.be",
+"wikidata": "Q3321963",
+"osm": "way/123794112"
+},
+{
+"naam": "Mini-Europe",
+"lat": 50.89433,
+"lng": 4.33844,
+"adres": "",
+"website": "https://www.minieurope.be/",
+"wikidata": "Q1067006",
+"osm": "way/208501459"
+},
+{
+"naam": "Familiepark Harry Malter",
+"lat": 51.01665,
+"lng": 3.81966,
+"adres": "",
+"website": "https://www.harrymalter.be/",
+"wikidata": "Q2959739",
+"osm": "way/240935161"
+},
+{
+"naam": "ExploRijck",
+"lat": 50.85966,
+"lng": 5.50975,
+"adres": "Vrankrijk 22",
+"website": "https://www.explorijck.be/",
+"wikidata": "",
+"osm": "way/264828634"
+},
+{
+"naam": "Walibi Belgium",
+"lat": 50.69915,
+"lng": 4.59027,
+"adres": "Boulevard de l'Europe 100, 1300 Wavre",
+"website": "https://www.walibi.be/",
+"wikidata": "Q489313",
+"osm": "way/292839139"
+},
+{
+"naam": "Boudewijn Seapark",
+"lat": 51.18266,
+"lng": 3.21327,
+"adres": "",
+"website": "https://boudewijnseapark.be/",
+"wikidata": "Q2677140",
+"osm": "way/314505987"
+},
+{
+"naam": "Tarzan & Jane",
+"lat": 51.02365,
+"lng": 5.34967,
+"adres": "M. Scheperslaan 183, 3550 Heusden-Zolder",
+"website": "https://tarzanenjane.be/",
+"wikidata": "",
+"osm": "way/511328727"
+},
+{
+"naam": "Domaine provincial du Fourneau Saint-Michel",
+"lat": 50.09144,
+"lng": 5.33445,
+"adres": "",
+"website": "https://www.fourneausaintmichel.be/",
+"wikidata": "",
+"osm": "way/694127343"
+},
+{
+"naam": "Domaine provincial du Fourneau Saint-Michel",
+"lat": 50.09153,
+"lng": 5.33437,
+"adres": "",
+"website": "https://www.fourneausaintmichel.be/",
+"wikidata": "",
+"osm": "way/694127343"
+},
+{
+"naam": "Euro Space Center",
+"lat": 50.00805,
+"lng": 5.22081,
+"adres": "Devant les Hêtres 1, 6890 Transinne",
+"website": "",
+"wikidata": "",
+"osm": "way/712226045"
+},
+{
+"naam": "Imagipark",
+"lat": 50.46891,
+"lng": 3.93551,
+"adres": "",
+"website": "https://www.imagipark.be",
+"wikidata": "",
+"osm": "way/895697472"
+},
+{
+"naam": "Jungle City",
+"lat": 50.6202,
+"lng": 3.38099,
+"adres": "",
+"website": "https://www.jungle-city.be/",
+"wikidata": "",
+"osm": "way/913472516"
+},
+{
+"naam": "Le Labyrinthe de Durbuy",
+"lat": 50.34021,
+"lng": 5.46378,
+"adres": "",
+"website": "https://www.lelabyrinthe.be",
+"wikidata": "",
+"osm": "way/948144807"
+},
+{
+"naam": "Robotland",
+"lat": 51.46426,
+"lng": 4.44889,
+"adres": "",
+"website": "https://robotland.tv/",
+"wikidata": "",
+"osm": "way/952747864"
+},
+{
+"naam": "Imagipark",
+"lat": 50.46886,
+"lng": 3.9353,
+"adres": "",
+"website": "https://www.imagipark.be",
+"wikidata": "",
+"osm": "way/895697472"
+},
+{
+"naam": "Domaine provincial de Chevetogne",
+"lat": 50.22797,
+"lng": 5.14087,
+"adres": "",
+"website": "https://domainedechevetogne.be",
+"wikidata": "Q3034631",
+"osm": "way/896547386"
+},
+{
+"naam": "La Cabriole",
+"lat": 50.58242,
+"lng": 5.01103,
+"adres": "Rue Médart 1",
+"website": "https://lacabriole.be",
+"wikidata": "",
+"osm": "way/974815765"
+},
+{
+"naam": "Malagne – Archéoparc de Rochefort",
+"lat": 50.16305,
+"lng": 5.24019,
+"adres": "Rue du Coirbois 85, 5580 Rochefort",
+"website": "https://www.malagne.be/",
+"wikidata": "",
+"osm": "way/1157691579"
+},
+{
+"naam": "Adventure Valley Durbuy",
+"lat": 50.34288,
+"lng": 5.44995,
+"adres": "",
+"website": "https://www.adventure-valley.be/",
+"wikidata": "Q66313722",
+"osm": "relation/9900443"
+},
+{
+"naam": "Plopsaland Ardennes",
+"lat": 50.39454,
+"lng": 5.87285,
+"adres": "",
+"website": "https://www.plopsa.com/fr/plopsaland-ardennes",
+"wikidata": "",
+"osm": "way/1366078606"
+}
+]

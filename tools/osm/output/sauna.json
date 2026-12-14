@@ -1,0 +1,1163 @@
+[
+{
+"naam": "Lakonia",
+"lat": 51.18454,
+"lng": 4.43639,
+"adres": "Rooiplein 2, 2600 Berchem",
+"website": "https://www.lakonia.be/",
+"wikidata": "",
+"osm": "node/564970106"
+},
+{
+"naam": "Hammam Bains Leopold II",
+"lat": 50.85878,
+"lng": 4.33774,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1356783962"
+},
+{
+"naam": "Aquaplanet De Clou",
+"lat": 51.28117,
+"lng": 4.43776,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1456635373"
+},
+{
+"naam": "Sauna O",
+"lat": 51.03081,
+"lng": 3.66161,
+"adres": "",
+"website": "https://sauna-o.be/",
+"wikidata": "",
+"osm": "node/1651828099"
+},
+{
+"naam": "Helios Sauna",
+"lat": 51.01442,
+"lng": 4.71454,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1707425243"
+},
+{
+"naam": "La Reine Des Sens",
+"lat": 50.78719,
+"lng": 4.49779,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1741811548"
+},
+{
+"naam": "Macho Sauna",
+"lat": 50.84529,
+"lng": 4.34737,
+"adres": "",
+"website": "https://machosauna.be/",
+"wikidata": "",
+"osm": "node/1913175194"
+},
+{
+"naam": "Alcyon",
+"lat": 51.0976,
+"lng": 4.45109,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1988167580"
+},
+{
+"naam": "Aqua Azul",
+"lat": 51.05895,
+"lng": 3.7244,
+"adres": "Drongenhof 2",
+"website": "https://aqua-azul.be/",
+"wikidata": "",
+"osm": "node/2555276331"
+},
+{
+"naam": "Den Heihoek",
+"lat": 51.1823,
+"lng": 3.63865,
+"adres": "ledestraat 41",
+"website": "https://www.delmoor.be/",
+"wikidata": "",
+"osm": "node/2898948596"
+},
+{
+"naam": "Sauna Galven",
+"lat": 51.17042,
+"lng": 5.0053,
+"adres": "",
+"website": "https://www.saunagalven.be",
+"wikidata": "",
+"osm": "node/2998695444"
+},
+{
+"naam": "Cocoon",
+"lat": 51.16149,
+"lng": 4.98115,
+"adres": "",
+"website": "http://www.saunacocoon.net/",
+"wikidata": "",
+"osm": "node/3075506263"
+},
+{
+"naam": "Abiqua",
+"lat": 51.13106,
+"lng": 4.3352,
+"adres": "Sint-Bernardsesteenweg 110",
+"website": "http://www.abiqua.be",
+"wikidata": "",
+"osm": "node/3130995244"
+},
+{
+"naam": "Quadra",
+"lat": 51.24168,
+"lng": 5.16419,
+"adres": "",
+"website": "http://quadrasauna.be/",
+"wikidata": "",
+"osm": "node/3196871211"
+},
+{
+"naam": "Aqua Heaven",
+"lat": 50.88233,
+"lng": 4.70844,
+"adres": "Nerviërsstraat 37, 3000 Leuven",
+"website": "",
+"wikidata": "",
+"osm": "node/3227093483"
+},
+{
+"naam": "La amapola",
+"lat": 51.04378,
+"lng": 5.15587,
+"adres": "Kreniststraat 74, 3583 Beringen",
+"website": "https://www.laamapola.be/",
+"wikidata": "",
+"osm": "node/3791446932"
+},
+{
+"naam": "Olympus",
+"lat": 51.17889,
+"lng": 3.74408,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4232996276"
+},
+{
+"naam": "Leeghof",
+"lat": 51.25785,
+"lng": 3.70958,
+"adres": "",
+"website": "https://www.leeghof.be/",
+"wikidata": "",
+"osm": "node/4546692762"
+},
+{
+"naam": "Thermen  R",
+"lat": 50.9227,
+"lng": 3.14577,
+"adres": "Kaasterstraat",
+"website": "",
+"wikidata": "",
+"osm": "node/4794688737"
+},
+{
+"naam": "Aquarein",
+"lat": 51.17317,
+"lng": 4.74885,
+"adres": "Herentalse steenweg 2, 2280",
+"website": "https://www.aquarein.be",
+"wikidata": "",
+"osm": "way/336708290"
+},
+{
+"naam": "Romantic Dolphin",
+"lat": 51.06734,
+"lng": 5.13717,
+"adres": "Paalseweg 58, 3980 Tessenderlo",
+"website": "http://www.romantic-dolphin.be/",
+"wikidata": "",
+"osm": "node/5137180639"
+},
+{
+"naam": "Urban Spa",
+"lat": 51.0746,
+"lng": 5.14886,
+"adres": "Terlaak 85, 3980 Tessenderlo",
+"website": "https://www.privesaunatessenderlo.be/",
+"wikidata": "",
+"osm": "node/5140804273"
+},
+{
+"naam": "Gidwi",
+"lat": 51.19563,
+"lng": 4.73368,
+"adres": "",
+"website": "https://www.gidwi.be/",
+"wikidata": "",
+"osm": "node/5278640121"
+},
+{
+"naam": "Bath & Barley",
+"lat": 50.84892,
+"lng": 4.35484,
+"adres": "",
+"website": "https://www.bathandbarley.com/",
+"wikidata": "",
+"osm": "node/5301891966"
+},
+{
+"naam": "La Nostra Vita",
+"lat": 51.01619,
+"lng": 5.02049,
+"adres": "Turnhoutsebaan 244, 3294 Molenstede-Diest",
+"website": "https://www.lanostravita.be",
+"wikidata": "",
+"osm": "node/5401344248"
+},
+{
+"naam": "L'Eau Pure",
+"lat": 51.17268,
+"lng": 4.4275,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5502138026"
+},
+{
+"naam": "ZenTopia",
+"lat": 50.73677,
+"lng": 4.23578,
+"adres": "",
+"website": "https://zentopiahalle.be/",
+"wikidata": "",
+"osm": "node/5619008172"
+},
+{
+"naam": "Sauna H2O",
+"lat": 51.08208,
+"lng": 5.09748,
+"adres": "Staatsbaan 133A, 3945 Ham",
+"website": "https://www.ikwilsauna.be",
+"wikidata": "",
+"osm": "node/5682867462"
+},
+{
+"naam": "Wellness Latizo",
+"lat": 51.04257,
+"lng": 5.17834,
+"adres": "Veldstraat 31, 3583 Beringen",
+"website": "https://latizo.be/",
+"wikidata": "",
+"osm": "node/5849540537"
+},
+{
+"naam": "Bora Bora",
+"lat": 51.34962,
+"lng": 4.6756,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5918144451"
+},
+{
+"naam": "Oasis des sens",
+"lat": 50.70677,
+"lng": 3.26087,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6004769465"
+},
+{
+"naam": "Saunshine",
+"lat": 51.04289,
+"lng": 3.72471,
+"adres": "Sint-Amandstraat 40",
+"website": "",
+"wikidata": "",
+"osm": "node/6079614092"
+},
+{
+"naam": "Sauna Miro",
+"lat": 51.03462,
+"lng": 3.21227,
+"adres": "Koolskampstraat 10, 8750 Zwevezele",
+"website": "",
+"wikidata": "",
+"osm": "node/6196082279"
+},
+{
+"naam": "Plunged",
+"lat": 51.0567,
+"lng": 3.73507,
+"adres": "Dampoortstraat 30",
+"website": "https://www.plunged.be/",
+"wikidata": "",
+"osm": "node/6255559988"
+},
+{
+"naam": "Asanti",
+"lat": 51.05438,
+"lng": 3.82147,
+"adres": "Damvalleistraat 31, 9070 Destelbergen",
+"website": "https://asanti.be/",
+"wikidata": "",
+"osm": "node/6258498986"
+},
+{
+"naam": "Eau-bain",
+"lat": 50.88989,
+"lng": 3.60695,
+"adres": "",
+"website": "http://www.eau-bain.be/",
+"wikidata": "",
+"osm": "node/6375488932"
+},
+{
+"naam": "Crocozen",
+"lat": 50.4913,
+"lng": 3.59287,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6481596085"
+},
+{
+"naam": "Oasis",
+"lat": 50.85212,
+"lng": 4.36714,
+"adres": "",
+"website": "https://www.oasis-sauna.be/",
+"wikidata": "",
+"osm": "node/6651589916"
+},
+{
+"naam": "Aquari'hom",
+"lat": 50.63455,
+"lng": 5.57891,
+"adres": "",
+"website": "http://www.aquarihom.be/",
+"wikidata": "",
+"osm": "node/6651604913"
+},
+{
+"naam": "Sauna Sensations",
+"lat": 51.02964,
+"lng": 5.21257,
+"adres": "Rietstraat 2, 3560 Lummen",
+"website": "https://www.sauna-sensations.be/",
+"wikidata": "",
+"osm": "node/6718187107"
+},
+{
+"naam": "Sauna Ostara",
+"lat": 51.1926,
+"lng": 4.09886,
+"adres": "Potterstraat 21, 9170 Sint-Gillis-Waas",
+"website": "https://sauna-ostara.be/",
+"wikidata": "",
+"osm": "node/6759798527"
+},
+{
+"naam": "GoWell",
+"lat": 50.81881,
+"lng": 5.30988,
+"adres": "Langstraat 31, 3830 Berlingen",
+"website": "https://gowell.world/",
+"wikidata": "",
+"osm": "node/6793888008"
+},
+{
+"naam": "Caldare Sauna & Wellness",
+"lat": 51.05644,
+"lng": 3.11549,
+"adres": "Zwevezelestraat, 8820 Torhout",
+"website": "",
+"wikidata": "",
+"osm": "node/6814861022"
+},
+{
+"naam": "Atypique SPA",
+"lat": 50.79798,
+"lng": 3.13043,
+"adres": "",
+"website": "https://www.atypique-spa.com/",
+"wikidata": "",
+"osm": "node/6896632740"
+},
+{
+"naam": "Diva",
+"lat": 51.10497,
+"lng": 2.64446,
+"adres": "Robert Vandammestraat 64, 8670 Koksijde",
+"website": "https://www.wellness-diva.be",
+"wikidata": "",
+"osm": "node/6979771466"
+},
+{
+"naam": "Helios",
+"lat": 51.06488,
+"lng": 3.70945,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6983068708"
+},
+{
+"naam": "Otentik",
+"lat": 50.94582,
+"lng": 3.96188,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7110796992"
+},
+{
+"naam": "Sauwakwa",
+"lat": 50.84429,
+"lng": 3.20683,
+"adres": "Peperstraat 20, 8560 Gullegem",
+"website": "https://sauwakwa.be/",
+"wikidata": "",
+"osm": "node/7179488124"
+},
+{
+"naam": "Roetgen Therme",
+"lat": 50.64623,
+"lng": 6.18475,
+"adres": "Postweg 8, 52159 Roetgen",
+"website": "https://www.roetgen-therme.de/",
+"wikidata": "",
+"osm": "node/7276709196"
+},
+{
+"naam": "Sauna en wellness Karmijn",
+"lat": 50.9737,
+"lng": 5.14011,
+"adres": "Kapelstraat 38C, 3560 Lummen",
+"website": "https://www.saunakarmijn.be/",
+"wikidata": "",
+"osm": "node/7559934240"
+},
+{
+"naam": "Les Lupines",
+"lat": 50.93385,
+"lng": 3.86271,
+"adres": "Nederweg 23, 9521 Sint-Lievens-Houtem",
+"website": "",
+"wikidata": "",
+"osm": "node/8182633740"
+},
+{
+"naam": "Eiland",
+"lat": 50.99437,
+"lng": 3.88678,
+"adres": "",
+"website": "https://www.eiland.be/",
+"wikidata": "",
+"osm": "node/8764506795"
+},
+{
+"naam": "Carpe Diem",
+"lat": 50.99426,
+"lng": 4.83794,
+"adres": "Herseltsesteenweg 49, 3200 Aarschot",
+"website": "https://www.carpe-diem-aarschot.be/",
+"wikidata": "",
+"osm": "node/8923012632"
+},
+{
+"naam": "Privé Sauna Akwa",
+"lat": 50.87137,
+"lng": 4.53771,
+"adres": "",
+"website": "https://www.akwa.be/",
+"wikidata": "",
+"osm": "node/8951135758"
+},
+{
+"naam": "Sané Thermen",
+"lat": 50.80671,
+"lng": 5.46685,
+"adres": "Bilzersteenweg 411, 3700 Tongeren",
+"website": "",
+"wikidata": "",
+"osm": "node/9027007426"
+},
+{
+"naam": "Thermae Grimbergen",
+"lat": 50.93597,
+"lng": 4.36776,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9291315581"
+},
+{
+"naam": "INDOCHINE WELLNESS",
+"lat": 50.88018,
+"lng": 3.44059,
+"adres": "Joannes Huyslaan 35, 8790 Waregem",
+"website": "https://www.indochinewellness.be",
+"wikidata": "",
+"osm": "node/9501854477"
+},
+{
+"naam": "Midsommar sauna",
+"lat": 51.14386,
+"lng": 4.09261,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9633230712"
+},
+{
+"naam": "The Bee Hive",
+"lat": 51.14379,
+"lng": 4.09263,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9633230713"
+},
+{
+"naam": "Thokmay sauna",
+"lat": 51.14391,
+"lng": 4.09211,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9633230714"
+},
+{
+"naam": "La Griffe",
+"lat": 50.84304,
+"lng": 4.35107,
+"adres": "",
+"website": "http://www.saunalagriffe.eu/",
+"wikidata": "",
+"osm": "node/9895743364"
+},
+{
+"naam": "Pairi Daiza Wellness",
+"lat": 50.58313,
+"lng": 3.88449,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9967217679"
+},
+{
+"naam": "L'évasion",
+"lat": 50.85675,
+"lng": 4.35224,
+"adres": "",
+"website": "https://levasion-spa.be/",
+"wikidata": "",
+"osm": "node/10858935647"
+},
+{
+"naam": "Club 3000",
+"lat": 50.83935,
+"lng": 4.3395,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10859987536"
+},
+{
+"naam": "Un Peu d'O",
+"lat": 51.3649,
+"lng": 4.4615,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10878515405"
+},
+{
+"naam": "IJskeldersauna",
+"lat": 50.91638,
+"lng": 4.48111,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10956962869"
+},
+{
+"naam": "4-elementensauna",
+"lat": 50.91644,
+"lng": 4.48102,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10956962872"
+},
+{
+"naam": "Kasteelsauna",
+"lat": 50.91639,
+"lng": 4.4808,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10956962873"
+},
+{
+"naam": "Thermes de l’Espadon",
+"lat": 50.83018,
+"lng": 4.3932,
+"adres": "",
+"website": "https://etterbeeksport.be/les-thermes-de-lespadon/?lang=nl",
+"wikidata": "",
+"osm": "node/10959330742"
+},
+{
+"naam": "Saunate",
+"lat": 50.9761,
+"lng": 3.66292,
+"adres": "Oude Eedstraat 7, 9810 Nazareth",
+"website": "https://saunate.com/",
+"wikidata": "",
+"osm": "node/11056763178"
+},
+{
+"naam": "Good Beer Spa",
+"lat": 50.85023,
+"lng": 4.37141,
+"adres": "",
+"website": "https://goodbeerspa.com/",
+"wikidata": "",
+"osm": "node/11057560858"
+},
+{
+"naam": "Majestic Wellness Center",
+"lat": 50.82441,
+"lng": 4.33031,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11358130175"
+},
+{
+"naam": "Badhuis Lavendula",
+"lat": 51.12222,
+"lng": 3.92626,
+"adres": "Schraagveld 7",
+"website": "https://www.badhuislavendula.be/",
+"wikidata": "",
+"osm": "node/11410443250"
+},
+{
+"naam": "Sayang",
+"lat": 51.11657,
+"lng": 4.33482,
+"adres": "Provinciale Steenweg 453E",
+"website": "https://www.sayangprivesauna.be/",
+"wikidata": "",
+"osm": "node/11457570626"
+},
+{
+"naam": "Wellness Côté Jardin",
+"lat": 50.98594,
+"lng": 3.63431,
+"adres": "Leeuwerikstraat 40",
+"website": "https://www.wellness-cotejardin.be/",
+"wikidata": "",
+"osm": "node/11513909815"
+},
+{
+"naam": "L'eau dix-sept",
+"lat": 50.98683,
+"lng": 3.68631,
+"adres": "Boeregemstraat 17, De Pinte",
+"website": "https://leau-dix-sept.be/",
+"wikidata": "",
+"osm": "node/11556796227"
+},
+{
+"naam": "we-time",
+"lat": 51.0215,
+"lng": 3.75566,
+"adres": "",
+"website": "https://we-time.be",
+"wikidata": "",
+"osm": "node/11556842109"
+},
+{
+"naam": "Club Select",
+"lat": 50.82818,
+"lng": 4.36033,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11583139774"
+},
+{
+"naam": "Le Riad",
+"lat": 50.86584,
+"lng": 4.36832,
+"adres": "",
+"website": "https://www.leriad.eu/",
+"wikidata": "",
+"osm": "node/11596068512"
+},
+{
+"naam": "Arabische sauna",
+"lat": 51.14378,
+"lng": 4.09207,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12074314881"
+},
+{
+"naam": "Panoramasauna",
+"lat": 51.1439,
+"lng": 4.09197,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12074327737"
+},
+{
+"naam": "Hamam",
+"lat": 51.14385,
+"lng": 4.09206,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12074327738"
+},
+{
+"naam": "Romeins badhuis",
+"lat": 51.1438,
+"lng": 4.09228,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12074327739"
+},
+{
+"naam": "Aan Den Oever",
+"lat": 50.8426,
+"lng": 4.6481,
+"adres": "",
+"website": "https://www.aandenoever.be/",
+"wikidata": "",
+"osm": "node/12145732454"
+},
+{
+"naam": "Sileau",
+"lat": 51.17441,
+"lng": 2.91187,
+"adres": "",
+"website": "https://www.sileau.be/",
+"wikidata": "",
+"osm": "node/12244767165"
+},
+{
+"naam": "Hammam Sultana",
+"lat": 50.83681,
+"lng": 4.01921,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12252461677"
+},
+{
+"naam": "WoodWellness",
+"lat": 51.05138,
+"lng": 5.24729,
+"adres": "Koerselsesteenweg 182, 3582 Koersel",
+"website": "https://woodwellness.be/",
+"wikidata": "",
+"osm": "node/12436887607"
+},
+{
+"naam": "Calm Spa",
+"lat": 50.86971,
+"lng": 4.33204,
+"adres": "",
+"website": "https://www.calmspabruxelles.be/",
+"wikidata": "",
+"osm": "node/12567649026"
+},
+{
+"naam": "Sensum Wellness",
+"lat": 51.152,
+"lng": 3.60926,
+"adres": "Stationsstraat 37;37A",
+"website": "https://sensum-wellness.be/",
+"wikidata": "",
+"osm": "node/12601571772"
+},
+{
+"naam": "Saunatopia",
+"lat": 51.14972,
+"lng": 4.46163,
+"adres": "Mechelsesteenweg 154, 2650 Edegem",
+"website": "",
+"wikidata": "",
+"osm": "node/12670781975"
+},
+{
+"naam": "Kajuit37",
+"lat": 51.07376,
+"lng": 3.70903,
+"adres": "9000",
+"website": "https://www.kajuit37.be/",
+"wikidata": "",
+"osm": "node/12734006901"
+},
+{
+"naam": "Saunacenter Elzenhof",
+"lat": 50.90689,
+"lng": 4.90982,
+"adres": "Hazelaarstraat 36, 3391 Meensel-Kiezegem",
+"website": "https://www.saunacenterelzenhof.be/",
+"wikidata": "",
+"osm": "node/12846613168"
+},
+{
+"naam": "Hotel & Wellness Royal Astrid",
+"lat": 51.22611,
+"lng": 2.90696,
+"adres": "Wellingtonstraat 15, 8400 Oostende",
+"website": "https://www.royalastrid.com/",
+"wikidata": "",
+"osm": "node/12944443492"
+},
+{
+"naam": "spades4gents",
+"lat": 51.04092,
+"lng": 3.7104,
+"adres": "Koning Albertlaan 172",
+"website": "https://spades4gents.be/",
+"wikidata": "",
+"osm": "node/13479303201"
+},
+{
+"naam": "Hammam Khmissa",
+"lat": 50.95813,
+"lng": 5.4369,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13650616564"
+},
+{
+"naam": "Aquatron Sauna & Wellness",
+"lat": 50.83402,
+"lng": 5.27127,
+"adres": "Terwouwenstraat 119, 3800 Sint-Truiden",
+"website": "",
+"wikidata": "",
+"osm": "node/14008414410"
+},
+{
+"naam": "Sãrana Wellness",
+"lat": 50.8366,
+"lng": 4.00065,
+"adres": "Bovenhoekstraat 39",
+"website": "https://www.sarana-wellness.be/",
+"wikidata": "",
+"osm": "node/14170454615"
+},
+{
+"naam": "Cajuthi",
+"lat": 51.08775,
+"lng": 3.72546,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/14222535601"
+},
+{
+"naam": "L'amitié",
+"lat": 50.83171,
+"lng": 4.33426,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/14276479602"
+},
+{
+"naam": "Stoom | sociale stadssauna",
+"lat": 51.06991,
+"lng": 3.73466,
+"adres": "Fohrstraat 45, 9000 Gent",
+"website": "https://www.stoom-sauna.be/",
+"wikidata": "",
+"osm": "node/14352286691"
+},
+{
+"naam": "Thermen Londerzeel",
+"lat": 51.03328,
+"lng": 4.30022,
+"adres": "Stuikberg 4, 1840 Londerzeel",
+"website": "",
+"wikidata": "",
+"osm": "way/111804987"
+},
+{
+"naam": "Badhuis Dendermonde",
+"lat": 51.03778,
+"lng": 4.09554,
+"adres": "Sint-Onolfsdijk 6A",
+"website": "",
+"wikidata": "",
+"osm": "way/117480500"
+},
+{
+"naam": "Thermen Dilbeek",
+"lat": 50.86032,
+"lng": 4.27879,
+"adres": "Kattebroekstraat 290",
+"website": "https://www.thermendilbeek.be/",
+"wikidata": "",
+"osm": "way/138024400"
+},
+{
+"naam": "Thermen Katara",
+"lat": 51.1438,
+"lng": 4.09183,
+"adres": "Nieuwe Baan 66",
+"website": "https://www.katara.be/",
+"wikidata": "",
+"osm": "way/157378295"
+},
+{
+"naam": "Noord Zuid",
+"lat": 51.03427,
+"lng": 4.41605,
+"adres": "24",
+"website": "",
+"wikidata": "",
+"osm": "way/168117551"
+},
+{
+"naam": "Primavera",
+"lat": 51.17268,
+"lng": 5.73558,
+"adres": "Weertersteenweg 406, 3640 Molenbeersel",
+"website": "https://www.primavera-sauna.be/",
+"wikidata": "",
+"osm": "way/180683590"
+},
+{
+"naam": "Kuori",
+"lat": 50.86031,
+"lng": 4.27784,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/180867025"
+},
+{
+"naam": "Ayana Wellness",
+"lat": 51.34977,
+"lng": 4.45282,
+"adres": "Kalmthoutsesteenweg 75",
+"website": "https://www.ayanawellness.be/",
+"wikidata": "",
+"osm": "way/368906229"
+},
+{
+"naam": "Hezemeer",
+"lat": 51.11034,
+"lng": 5.02752,
+"adres": "Hezemeer 14, 2430 Laakdal",
+"website": "https://hezemeer.be/",
+"wikidata": "",
+"osm": "way/436450068"
+},
+{
+"naam": "Spa",
+"lat": 51.25787,
+"lng": 5.32002,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/440719625"
+},
+{
+"naam": "Thermen Tadema",
+"lat": 50.74365,
+"lng": 4.20069,
+"adres": "",
+"website": "https://www.thermentadema.be/",
+"wikidata": "",
+"osm": "way/452011431"
+},
+{
+"naam": "Thaise sauna",
+"lat": 51.1443,
+"lng": 4.09237,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/463289955"
+},
+{
+"naam": "Japanse sauna",
+"lat": 51.14395,
+"lng": 4.09115,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/463289956"
+},
+{
+"naam": "Villa Acqua",
+"lat": 51.204,
+"lng": 2.90759,
+"adres": "Pensjagersstraat 28, 8400 Oostende",
+"website": "https://www.villa-aqua.com/",
+"wikidata": "",
+"osm": "way/472682553"
+},
+{
+"naam": "Thermae Boetfort",
+"lat": 50.91614,
+"lng": 4.48133,
+"adres": "",
+"website": "https://www.thermae.com/nl/thermae-boetfort",
+"wikidata": "",
+"osm": "way/503722122"
+},
+{
+"naam": "Pura Vida",
+"lat": 50.77651,
+"lng": 3.02257,
+"adres": "Komenwegelke 34, Wervik",
+"website": "",
+"wikidata": "",
+"osm": "way/687091206"
+},
+{
+"naam": "Ébène-spa",
+"lat": 50.03102,
+"lng": 4.16592,
+"adres": "Rue Gahy 1b, 6590 Momignies",
+"website": "https://ebene-spa.com",
+"wikidata": "",
+"osm": "way/710892490"
+},
+{
+"naam": "La Touareg",
+"lat": 50.64914,
+"lng": 5.59418,
+"adres": "Rue Goswin 24, 4000 Liège",
+"website": "https://la-touareg.be/",
+"wikidata": "",
+"osm": "way/872035487"
+},
+{
+"naam": "Sauna Center Aqua Heaven",
+"lat": 50.90855,
+"lng": 4.38542,
+"adres": "Indringingsweg 1B",
+"website": "https://www.aquaheaven.be/en/brussels/",
+"wikidata": "",
+"osm": "way/892422119"
+},
+{
+"naam": "Senses Cryo",
+"lat": 50.95507,
+"lng": 4.17047,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/903034072"
+},
+{
+"naam": "Finse sauna",
+"lat": 51.14425,
+"lng": 4.09181,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1036494838"
+},
+{
+"naam": "Zonnegloed sauna",
+"lat": 51.14407,
+"lng": 4.09256,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1047614415"
+},
+{
+"naam": "Ranta",
+"lat": 50.86042,
+"lng": 4.27796,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1232582888"
+},
+{
+"naam": "Les Thermes de Spa",
+"lat": 50.49441,
+"lng": 5.86422,
+"adres": "",
+"website": "https://www.thermesdespa.com/",
+"wikidata": "",
+"osm": "way/1280554081"
+},
+{
+"naam": "Sauna",
+"lat": 50.33515,
+"lng": 4.99437,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1310817017"
+},
+{
+"naam": "Sauna Lago Brugge",
+"lat": 51.19242,
+"lng": 3.18246,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1453352647"
+},
+{
+"naam": "Eclipse",
+"lat": 50.86071,
+"lng": 4.27833,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1567555923"
+},
+{
+"naam": "Pirts",
+"lat": 50.86066,
+"lng": 4.27843,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1567764186"
+},
+{
+"naam": "Waer Waters",
+"lat": 50.8769,
+"lng": 4.24462,
+"adres": "Rodenberg 21, 1702 Groot-Bijgaarden",
+"website": "https://www.waerwaters.com/",
+"wikidata": "",
+"osm": "way/1580539136"
+}
+]

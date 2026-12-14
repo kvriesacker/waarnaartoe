@@ -1,0 +1,119 @@
+[
+{
+"naam": "Laser Game Evolution",
+"lat": 50.46102,
+"lng": 3.93517,
+"adres": "Boulevard André Delvaux 1",
+"website": "https://mons.lasergame-evolution.be/",
+"wikidata": "",
+"osm": "node/1748787115"
+},
+{
+"naam": "Laser 3000",
+"lat": 50.88064,
+"lng": 4.71206,
+"adres": "Bondgenotenlaan 122, 3000 Leuven",
+"website": "https://www.laser3000.be/",
+"wikidata": "",
+"osm": "node/4565483753"
+},
+{
+"naam": "Laser Game Mons",
+"lat": 50.46696,
+"lng": 3.92589,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5301052952"
+},
+{
+"naam": "The Zone",
+"lat": 51.03106,
+"lng": 3.70737,
+"adres": "Voskenslaan 135, 9000 Gent",
+"website": "https://www.thezone.be",
+"wikidata": "",
+"osm": "node/5402418240"
+},
+{
+"naam": "Impact Laser shooting",
+"lat": 51.14571,
+"lng": 4.55209,
+"adres": "",
+"website": "http://www.laserimpact.be/lasershooting",
+"wikidata": "",
+"osm": "node/7814035495"
+},
+{
+"naam": "Laser Game Evolution",
+"lat": 50.69819,
+"lng": 4.35787,
+"adres": "",
+"website": "https://braine-l-alleud.lasergame-evolution.be/",
+"wikidata": "",
+"osm": "node/9148459876"
+},
+{
+"naam": "Laser Magic",
+"lat": 50.92341,
+"lng": 4.45235,
+"adres": "Leuvensesteenweg 331, 1800 Vilvoorde",
+"website": "https://lasermagic.be",
+"wikidata": "",
+"osm": "node/10696377429"
+},
+{
+"naam": "Funbase",
+"lat": 50.79951,
+"lng": 4.96551,
+"adres": "Sint-Truidensesteenweg 243, 3300 Tienen",
+"website": "https://fun-base.be/",
+"wikidata": "",
+"osm": "node/11816550340"
+},
+{
+"naam": "Laser Game Evolution",
+"lat": 50.45371,
+"lng": 4.87412,
+"adres": "",
+"website": "https://namur.lasergame-evolution.be/",
+"wikidata": "",
+"osm": "node/12031294569"
+},
+{
+"naam": "Space Fun Games",
+"lat": 50.83379,
+"lng": 4.40119,
+"adres": "",
+"website": "https://www.spacefungame.com/space-fun-games-brussels/",
+"wikidata": "",
+"osm": "node/13036952837"
+},
+{
+"naam": "Bastion3",
+"lat": 50.98314,
+"lng": 5.04373,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13245637389"
+},
+{
+"naam": "Fort Conquest",
+"lat": 50.71698,
+"lng": 4.59731,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/242711461"
+},
+{
+"naam": "Laser Battle",
+"lat": 51.28158,
+"lng": 3.06292,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/809171049"
+}
+]

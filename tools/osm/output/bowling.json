@@ -1,0 +1,524 @@
+[
+{
+"naam": "Bowling Anglo Koekelare",
+"lat": 51.09195,
+"lng": 2.97681,
+"adres": "Ringlaan 33, 8680 Koekelare",
+"website": "https://www.anglo-koekelare.be/",
+"wikidata": "",
+"osm": "node/685626242"
+},
+{
+"naam": "Het Ven",
+"lat": 51.16526,
+"lng": 4.8448,
+"adres": "Vennen 36",
+"website": "https://www.hetven.be/",
+"wikidata": "",
+"osm": "node/1244334642"
+},
+{
+"naam": "Bowling",
+"lat": 50.52323,
+"lng": 5.24087,
+"adres": "Avenue Delchambre 10",
+"website": "",
+"wikidata": "",
+"osm": "node/2845515101"
+},
+{
+"naam": "Bowling 67",
+"lat": 50.65284,
+"lng": 5.9974,
+"adres": "Neutralstraße 912/C, 4710 Lontzen",
+"website": "https://bowling-67.be",
+"wikidata": "",
+"osm": "node/3388904131"
+},
+{
+"naam": "Wima",
+"lat": 51.11818,
+"lng": 4.37397,
+"adres": "Boomsesteenweg 35-37, 2627 Schelle",
+"website": "https://www.wima.be/",
+"wikidata": "",
+"osm": "node/3460281351"
+},
+{
+"naam": "Bowling de Speelberg",
+"lat": 51.06585,
+"lng": 4.68097,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3651280647"
+},
+{
+"naam": "Meirdam",
+"lat": 51.03965,
+"lng": 4.09368,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4938542455"
+},
+{
+"naam": "Le LAB",
+"lat": 50.36819,
+"lng": 4.4699,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4971263771"
+},
+{
+"naam": "Bowling La Barrière",
+"lat": 50.42987,
+"lng": 3.99556,
+"adres": "",
+"website": "https://www.barrierebowling.be",
+"wikidata": "",
+"osm": "node/5303731689"
+},
+{
+"naam": "Bowlingpaleis Lochristi",
+"lat": 51.08967,
+"lng": 3.80733,
+"adres": "Antwerpse Steenweg 98, 9080 Lochristi",
+"website": "https://www.bowlingpaleis.be/",
+"wikidata": "",
+"osm": "node/5777523143"
+},
+{
+"naam": "Le Carré d’As",
+"lat": 50.62725,
+"lng": 5.57068,
+"adres": "Rue Paradis 54, 4000 Liège",
+"website": "",
+"wikidata": "",
+"osm": "node/6183855891"
+},
+{
+"naam": "Bowling De Ring",
+"lat": 50.92912,
+"lng": 3.10793,
+"adres": "Verbrandhofstraat 161",
+"website": "https://bowlingdering.be",
+"wikidata": "",
+"osm": "node/6222896334"
+},
+{
+"naam": "Sport Point",
+"lat": 50.95016,
+"lng": 4.31043,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6325103632"
+},
+{
+"naam": "Bowling",
+"lat": 50.50485,
+"lng": 3.97462,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6481596092"
+},
+{
+"naam": "Le Clovis",
+"lat": 50.63765,
+"lng": 3.35123,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6651310816"
+},
+{
+"naam": "Rozenhof",
+"lat": 51.12656,
+"lng": 3.49287,
+"adres": "",
+"website": "https://www.bowlingrozenhof.be/",
+"wikidata": "",
+"osm": "node/6716801383"
+},
+{
+"naam": "North Sea Bowl",
+"lat": 51.1193,
+"lng": 2.67972,
+"adres": "Leopold II Laan 81A, 8670 Koksijde",
+"website": "",
+"wikidata": "",
+"osm": "node/6979771427"
+},
+{
+"naam": "Circus Bowling",
+"lat": 50.47748,
+"lng": 4.44256,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7717925973"
+},
+{
+"naam": "Bowling Stones Antwerpen",
+"lat": 51.2498,
+"lng": 4.42122,
+"adres": "Noorderlaan 104,104A,104B, 2030",
+"website": "",
+"wikidata": "",
+"osm": "node/8039032004"
+},
+{
+"naam": "The New Cat",
+"lat": 50.93871,
+"lng": 4.03389,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8940828915"
+},
+{
+"naam": "N4 Bowling",
+"lat": 50.23645,
+"lng": 5.30157,
+"adres": "Rue Baschamps 17, 6900 Marche-en-Famenne",
+"website": "",
+"wikidata": "",
+"osm": "node/9341997863"
+},
+{
+"naam": "Buulse Bowling",
+"lat": 51.15543,
+"lng": 4.89656,
+"adres": "Puntstraat 7A",
+"website": "https://www.buulse.be/bowling",
+"wikidata": "",
+"osm": "node/9350087361"
+},
+{
+"naam": "Funbowling",
+"lat": 51.28605,
+"lng": 4.57126,
+"adres": "",
+"website": "https://totalexperience.be/funbowling.html",
+"wikidata": "",
+"osm": "node/9490382377"
+},
+{
+"naam": "Bowling Bruul",
+"lat": 51.16436,
+"lng": 5.04192,
+"adres": "Bel 15",
+"website": "https://www.bowlingbruul.be",
+"wikidata": "",
+"osm": "node/9498152752"
+},
+{
+"naam": "Aiport Bowl",
+"lat": 51.20731,
+"lng": 2.90778,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9645263532"
+},
+{
+"naam": "Torhout Bowling Center",
+"lat": 51.06581,
+"lng": 3.09813,
+"adres": "Oostendestraat 41A, Torhout",
+"website": "",
+"wikidata": "",
+"osm": "node/9792622254"
+},
+{
+"naam": "Delen's Bowling",
+"lat": 51.05179,
+"lng": 4.88131,
+"adres": "Wolfsdonksesteenweg 6, 2230 Herselt",
+"website": "https://delensbowling.be/",
+"wikidata": "",
+"osm": "node/11391654383"
+},
+{
+"naam": "Bowling Stones",
+"lat": 51.20564,
+"lng": 4.48502,
+"adres": "Autolei 113",
+"website": "https://www.bowlingstones.be/bowling-wommelgem-bowlen",
+"wikidata": "",
+"osm": "node/11470403067"
+},
+{
+"naam": "Pool Academy LLN",
+"lat": 50.66946,
+"lng": 4.61508,
+"adres": "Grand-Rue 58, 1348 Louvain-la-Neuve",
+"website": "https://www.poolfiction.be",
+"wikidata": "",
+"osm": "node/12069597163"
+},
+{
+"naam": "Crosly Bowling",
+"lat": 50.84231,
+"lng": 4.35255,
+"adres": "",
+"website": "https://www.crosly.be/",
+"wikidata": "Q123184826",
+"osm": "node/12475401924"
+},
+{
+"naam": "O Schulmarjanne",
+"lat": 50.25981,
+"lng": 6.06886,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12476974329"
+},
+{
+"naam": "Overpoort Bowl",
+"lat": 51.04047,
+"lng": 3.72541,
+"adres": "Overpoortstraat 38",
+"website": "https://www.overpoortbowl.be/",
+"wikidata": "",
+"osm": "node/12702708319"
+},
+{
+"naam": "Café de la Roer",
+"lat": 50.47676,
+"lng": 6.13065,
+"adres": "Rue de Bosfagne 6, 4950 Sourbrodt",
+"website": "https://www.facebook.com/cafedelaroer/",
+"wikidata": "",
+"osm": "node/12800997520"
+},
+{
+"naam": "Pottelberg Bowling",
+"lat": 50.81369,
+"lng": 3.242,
+"adres": "",
+"website": "https://www.bowlingpottelberg.be/",
+"wikidata": "",
+"osm": "node/14214124676"
+},
+{
+"naam": "Acro",
+"lat": 50.81638,
+"lng": 4.90788,
+"adres": "Leuvenselaan 472, 3300 Tienen",
+"website": "https://acrotienen.be/",
+"wikidata": "",
+"osm": "way/104592440"
+},
+{
+"naam": "Sportagon",
+"lat": 51.07554,
+"lng": 5.08763,
+"adres": "Parklaan 5, 3980 Tessenderlo-Ham",
+"website": "https://www.sportagon.be/",
+"wikidata": "",
+"osm": "way/151295968"
+},
+{
+"naam": "Bowl Inn",
+"lat": 51.19308,
+"lng": 3.18382,
+"adres": "Koning Leopold III-Laan 68, 8200 Sint-Andries",
+"website": "https://www.bowlinn.be/",
+"wikidata": "",
+"osm": "way/158738558"
+},
+{
+"naam": "Bowl Inn",
+"lat": 51.31523,
+"lng": 3.14365,
+"adres": "Koning Albert-I-laan 114",
+"website": "https://www.bowlinn.be/NL/Blankenberge.aspx",
+"wikidata": "",
+"osm": "way/161716374"
+},
+{
+"naam": "Bowling Carré d'As Seraing",
+"lat": 50.59409,
+"lng": 5.49209,
+"adres": "Rue des Bas Sarts 212, 4100 Seraing",
+"website": "",
+"wikidata": "",
+"osm": "way/241928620"
+},
+{
+"naam": "Bowling Flash Bowl",
+"lat": 50.40454,
+"lng": 4.4515,
+"adres": "Rue de Montigny 141",
+"website": "",
+"wikidata": "",
+"osm": "way/252364144"
+},
+{
+"naam": "Bowling Delva",
+"lat": 50.87972,
+"lng": 4.34227,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/254636909"
+},
+{
+"naam": "Bowling Leuven",
+"lat": 50.87363,
+"lng": 4.70059,
+"adres": "Naamsestraat 89, 3000 Leuven",
+"website": "",
+"wikidata": "",
+"osm": "way/264232901"
+},
+{
+"naam": "Bowl Inn",
+"lat": 51.00699,
+"lng": 3.62981,
+"adres": "Kortrijksesteenweg 209, 9830 Sint-Martens-Latem",
+"website": "https://latem.bowlinn.be/",
+"wikidata": "",
+"osm": "way/341411320"
+},
+{
+"naam": "Bowling Planet",
+"lat": 51.30105,
+"lng": 4.4093,
+"adres": "Slijkweg 7",
+"website": "",
+"wikidata": "",
+"osm": "way/370581317"
+},
+{
+"naam": "Bowling Joyken",
+"lat": 51.04925,
+"lng": 3.22557,
+"adres": "Hille 71, 8750 Zwevezele",
+"website": "",
+"wikidata": "",
+"osm": "way/374448983"
+},
+{
+"naam": "Bowling - Resto Bowls & Balls",
+"lat": 50.66813,
+"lng": 5.08718,
+"adres": "Rue du Tilleul 1, 4280 Hannut",
+"website": "https://www.bowlingdehannut.com",
+"wikidata": "",
+"osm": "way/374695121"
+},
+{
+"naam": "Bowling Epsilon",
+"lat": 50.90736,
+"lng": 5.42895,
+"adres": "Wijkstraat 39, 3590 Diepenbeek",
+"website": "https://www.bowlingepsilon.be/",
+"wikidata": "",
+"osm": "way/377918164"
+},
+{
+"naam": "Area 53",
+"lat": 51.17681,
+"lng": 4.4586,
+"adres": "Krijgsbaan 53, 2640 Mortsel",
+"website": "",
+"wikidata": "",
+"osm": "way/388017986"
+},
+{
+"naam": "Anglo Bowling",
+"lat": 50.91273,
+"lng": 4.71835,
+"adres": "Pleinstraat 53, 3220 Holsbeek",
+"website": "https://www.anglo-holsbeek.be/",
+"wikidata": "",
+"osm": "way/392492760"
+},
+{
+"naam": "S'pace Tilff (Bowling)",
+"lat": 50.56863,
+"lng": 5.58395,
+"adres": "Avenue Laboulle 15, 4130 Tilff (Esneux)",
+"website": "",
+"wikidata": "",
+"osm": "way/435837030"
+},
+{
+"naam": "Wima",
+"lat": 51.16325,
+"lng": 4.13952,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/505260854"
+},
+{
+"naam": "Anglo Bowling",
+"lat": 51.09772,
+"lng": 4.14007,
+"adres": "Kleinhulst 6, Hamme",
+"website": "https://www.anglo-bowling.be/",
+"wikidata": "",
+"osm": "way/578525832"
+},
+{
+"naam": "Actifun",
+"lat": 50.79774,
+"lng": 3.88411,
+"adres": "Aalstsesteenweg 29",
+"website": "https://actifun.be/",
+"wikidata": "",
+"osm": "way/578638545"
+},
+{
+"naam": "Wima",
+"lat": 51.17019,
+"lng": 4.12585,
+"adres": "Plezantstraat 264",
+"website": "https://wima.be/wima-sint-niklaas-plezantstraat",
+"wikidata": "",
+"osm": "way/692617364"
+},
+{
+"naam": "De goe smete",
+"lat": 50.85659,
+"lng": 2.73371,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/692705043"
+},
+{
+"naam": "Tennessee",
+"lat": 50.7122,
+"lng": 2.88517,
+"adres": "Rue d'Armentières 178/C, 7782 Ploegsteert",
+"website": "",
+"wikidata": "",
+"osm": "way/843880196"
+},
+{
+"naam": "Paraske Bowl",
+"lat": 50.46504,
+"lng": 4.19897,
+"adres": "Rue de la Déportation 73, 7100 La Louvière",
+"website": "",
+"wikidata": "",
+"osm": "way/1192499322"
+},
+{
+"naam": "The Smiles",
+"lat": 51.33955,
+"lng": 3.27277,
+"adres": "Duinenwater 49",
+"website": "https://thesmiles.be/",
+"wikidata": "",
+"osm": "way/1217048343"
+}
+]

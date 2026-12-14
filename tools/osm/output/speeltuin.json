@@ -1,0 +1,830 @@
+[
+{
+"naam": "De Wonderlamp",
+"lat": 51.11934,
+"lng": 3.08666,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1128042584"
+},
+{
+"naam": "Imagipark",
+"lat": 50.46967,
+"lng": 3.93525,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1145115325"
+},
+{
+"naam": "Circus Bruul",
+"lat": 51.16384,
+"lng": 5.04164,
+"adres": "",
+"website": "https://www.circusbruul.be",
+"wikidata": "",
+"osm": "node/1361330373"
+},
+{
+"naam": "'t Berenbos",
+"lat": 51.0037,
+"lng": 3.89719,
+"adres": "Warandelaan 51A, 9230 Wetteren",
+"website": "",
+"wikidata": "",
+"osm": "node/1699334195"
+},
+{
+"naam": "Stardust Park",
+"lat": 50.8091,
+"lng": 4.32556,
+"adres": "",
+"website": "https://www.stardustpark.be/",
+"wikidata": "",
+"osm": "node/2391853825"
+},
+{
+"naam": "The Play Factory",
+"lat": 51.08744,
+"lng": 3.44847,
+"adres": "Stationsstraat 110",
+"website": "https://www.theplayfactory.be/",
+"wikidata": "",
+"osm": "node/3893821523"
+},
+{
+"naam": "Papayoe",
+"lat": 51.17159,
+"lng": 4.4378,
+"adres": "Vredebaan 73, 2640 Mortsel",
+"website": "https://www.papayoe.be/",
+"wikidata": "",
+"osm": "node/3896064435"
+},
+{
+"naam": "La Forêt de Popy",
+"lat": 50.5468,
+"lng": 5.31542,
+"adres": "Chaussée Roosevelt 42, 4540 Amay",
+"website": "https://la-foret-de-popy.be/",
+"wikidata": "",
+"osm": "node/4277829711"
+},
+{
+"naam": "Kids Jungle",
+"lat": 51.20777,
+"lng": 3.42554,
+"adres": "",
+"website": "https://www.kidsjungle.be/",
+"wikidata": "",
+"osm": "node/4333721651"
+},
+{
+"naam": "Fun for kids",
+"lat": 50.65254,
+"lng": 5.67677,
+"adres": "",
+"website": "https://www.funforkidssaive.be/",
+"wikidata": "",
+"osm": "node/4366554190"
+},
+{
+"naam": "De Brigge",
+"lat": 50.92018,
+"lng": 4.0594,
+"adres": "",
+"website": "https://debrigge.be",
+"wikidata": "",
+"osm": "node/4464695615"
+},
+{
+"naam": "New Jump Mons Trampoline Park",
+"lat": 50.49218,
+"lng": 3.97091,
+"adres": "Rue Grande 208 M",
+"website": "https://www.newjumpmons.be",
+"wikidata": "",
+"osm": "node/4762065145"
+},
+{
+"naam": "Mini World",
+"lat": 50.96336,
+"lng": 3.11782,
+"adres": "",
+"website": "https://www.miniworld.be",
+"wikidata": "",
+"osm": "node/5296288629"
+},
+{
+"naam": "Time4kids",
+"lat": 51.11531,
+"lng": 3.95155,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5961386747"
+},
+{
+"naam": "Ballorig",
+"lat": 50.61857,
+"lng": 3.37412,
+"adres": "Avenue de Maire 117, 7500",
+"website": "https://www.ballorig.be/vestigingen/doornik",
+"wikidata": "",
+"osm": "node/6284627631"
+},
+{
+"naam": "Speelmijntje",
+"lat": 50.9817,
+"lng": 5.4917,
+"adres": "3600 Genk",
+"website": "https://speelmijntje.be/genk/",
+"wikidata": "",
+"osm": "node/6924904587"
+},
+{
+"naam": "Les Ouistitis",
+"lat": 50.15423,
+"lng": 4.92134,
+"adres": "Rue de Dinant 348",
+"website": "",
+"wikidata": "",
+"osm": "node/7253685972"
+},
+{
+"naam": "Zouplaboum",
+"lat": 50.12025,
+"lng": 4.97897,
+"adres": "",
+"website": "https://zouplaboum.be/",
+"wikidata": "",
+"osm": "node/7253697043"
+},
+{
+"naam": "Speelmijntje",
+"lat": 50.97787,
+"lng": 5.0434,
+"adres": "Leuvensesteenweg 97A, 3290 Diest",
+"website": "https://speelmijntje.be/diest/",
+"wikidata": "",
+"osm": "node/7632792032"
+},
+{
+"naam": "Kikkerland",
+"lat": 51.32838,
+"lng": 4.60407,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7711802674"
+},
+{
+"naam": "Summer Town",
+"lat": 50.85497,
+"lng": 3.35247,
+"adres": "Neunkirchenplein 1",
+"website": "https://www.summertown.be/",
+"wikidata": "",
+"osm": "node/8224482385"
+},
+{
+"naam": "Buulse Speeltuin",
+"lat": 51.15575,
+"lng": 4.89717,
+"adres": "Puntstraat 7A",
+"website": "https://www.buulse.be/speeltuin",
+"wikidata": "",
+"osm": "node/9350087362"
+},
+{
+"naam": "The Little Gym",
+"lat": 50.72753,
+"lng": 4.39801,
+"adres": "Chaussée de Bruxelles 78B, 1410 Waterloo",
+"website": "https://waterloo.thelittlegym.eu",
+"wikidata": "",
+"osm": "node/9574761119"
+},
+{
+"naam": "The Little Gym",
+"lat": 50.8338,
+"lng": 4.40101,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9574761130"
+},
+{
+"naam": "The Little Gym",
+"lat": 50.80481,
+"lng": 4.35648,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9574761131"
+},
+{
+"naam": "Rainbow Kids",
+"lat": 50.82043,
+"lng": 4.41102,
+"adres": "",
+"website": "https://www.rainbowkids.eu/",
+"wikidata": "",
+"osm": "node/9671757554"
+},
+{
+"naam": "Huppel De Pup",
+"lat": 50.79137,
+"lng": 3.13948,
+"adres": "Noordstraat 50A, 8930 Menen",
+"website": "",
+"wikidata": "",
+"osm": "node/9741037905"
+},
+{
+"naam": "De Speelloft",
+"lat": 50.87166,
+"lng": 3.61048,
+"adres": "Westerring 45, 9700 Oudenaarde",
+"website": "",
+"wikidata": "",
+"osm": "node/10568027976"
+},
+{
+"naam": "Foumi le Pirate",
+"lat": 50.48054,
+"lng": 4.18035,
+"adres": "Rue du Chemin de Fer 6, 7100 La Louvière",
+"website": "https://www.foumilepirate.be/",
+"wikidata": "",
+"osm": "node/11144703014"
+},
+{
+"naam": "Uhoo",
+"lat": 50.88151,
+"lng": 4.40696,
+"adres": "",
+"website": "https://www.uhoo.eu/",
+"wikidata": "",
+"osm": "node/11145908458"
+},
+{
+"naam": "'t Stadsboerderijtje",
+"lat": 50.84885,
+"lng": 3.60183,
+"adres": "",
+"website": "https://www.stadsboerderijtje.be/",
+"wikidata": "",
+"osm": "node/11209538812"
+},
+{
+"naam": "Airworld",
+"lat": 51.08861,
+"lng": 4.27088,
+"adres": "Klein-Mechelen 13B",
+"website": "https://www.airworld.be/",
+"wikidata": "",
+"osm": "node/11284423497"
+},
+{
+"naam": "Speelmijntje",
+"lat": 51.08944,
+"lng": 3.8064,
+"adres": "",
+"website": "https://www.speelmijntje.be/lochristi",
+"wikidata": "",
+"osm": "node/11343293749"
+},
+{
+"naam": "Hello Kids",
+"lat": 50.54039,
+"lng": 5.46124,
+"adres": "",
+"website": "https://hello-kids.org/",
+"wikidata": "",
+"osm": "node/11413768614"
+},
+{
+"naam": "'t Mierennest",
+"lat": 51.09752,
+"lng": 4.13082,
+"adres": "Sint Jansstraat 9",
+"website": "https://mierennest.be/",
+"wikidata": "",
+"osm": "node/11495720784"
+},
+{
+"naam": "Ballorig",
+"lat": 50.8613,
+"lng": 3.32346,
+"adres": "Gentsesteenweg 106, 8530 Harelbeke",
+"website": "https://www.ballorig.be/harelbeke",
+"wikidata": "",
+"osm": "node/11626614483"
+},
+{
+"naam": "Hopsiepops",
+"lat": 50.85215,
+"lng": 2.74301,
+"adres": "Europalaan 5",
+"website": "http://www.hopsiepops.be/",
+"wikidata": "",
+"osm": "node/12087652623"
+},
+{
+"naam": "Burapark",
+"lat": 51.01523,
+"lng": 3.11306,
+"adres": "Bruggesteenweg 2",
+"website": "https://burapark.be",
+"wikidata": "",
+"osm": "node/12311512341"
+},
+{
+"naam": "Pretpot",
+"lat": 51.03282,
+"lng": 4.36044,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12956464530"
+},
+{
+"naam": "Studio Flamingo",
+"lat": 51.00611,
+"lng": 3.88768,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12989093613"
+},
+{
+"naam": "Planet Kid's",
+"lat": 50.85191,
+"lng": 4.50635,
+"adres": "Grote Geeststraat 10",
+"website": "https://www.planetkids.be/",
+"wikidata": "",
+"osm": "node/13279669618"
+},
+{
+"naam": "De Speelerij",
+"lat": 50.92797,
+"lng": 4.04873,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13294305298"
+},
+{
+"naam": "SV002 Paravitam (LesScouts)",
+"lat": 50.68606,
+"lng": 4.7163,
+"adres": "Avenue du Ronvau 8",
+"website": "",
+"wikidata": "",
+"osm": "node/13365909402"
+},
+{
+"naam": "Het Ravottorium",
+"lat": 51.1287,
+"lng": 3.32364,
+"adres": "Hubert d'Ydewallestraat 17, 8730 Beernem",
+"website": "https://www.ravottorium.be",
+"wikidata": "",
+"osm": "node/13428281560"
+},
+{
+"naam": "Speelmijntje",
+"lat": 50.80323,
+"lng": 3.105,
+"adres": "",
+"website": "https://www.speelmijntje.be/menen/",
+"wikidata": "",
+"osm": "node/13598970382"
+},
+{
+"naam": "Lego Discovery Centre Brussels",
+"lat": 50.87863,
+"lng": 4.37242,
+"adres": "",
+"website": "https://www.legodiscoverycentre.com/brussels/",
+"wikidata": "",
+"osm": "node/13622947129"
+},
+{
+"naam": "AvonTUURKE",
+"lat": 50.79298,
+"lng": 3.16145,
+"adres": "Pont Neufstraat 140",
+"website": "https://www.accousanimatie.be/attracties/avontuurke-5000-m2-speelplezier-binnen-en-buiten/",
+"wikidata": "",
+"osm": "node/13630788485"
+},
+{
+"naam": "Ballorig",
+"lat": 50.74594,
+"lng": 3.23567,
+"adres": "",
+"website": "https://www.ballorig.be/vestigingen/mouscron",
+"wikidata": "",
+"osm": "node/13723978654"
+},
+{
+"naam": "Ballorig",
+"lat": 50.93451,
+"lng": 4.03491,
+"adres": "",
+"website": "https://www.ballorig.be/vestigingen/aalst",
+"wikidata": "",
+"osm": "node/13724005863"
+},
+{
+"naam": "Ballorig",
+"lat": 51.20255,
+"lng": 2.9029,
+"adres": "",
+"website": "https://www.ballorig.be/vestigingen/oostende",
+"wikidata": "",
+"osm": "node/13724010716"
+},
+{
+"naam": "Ballorig",
+"lat": 51.07418,
+"lng": 3.72307,
+"adres": "",
+"website": "https://www.ballorig.be/vestigingen/gent",
+"wikidata": "",
+"osm": "node/13724014039"
+},
+{
+"naam": "Ballorig",
+"lat": 50.80255,
+"lng": 5.05248,
+"adres": "",
+"website": "https://www.ballorig.be/vestigingen/linter",
+"wikidata": "",
+"osm": "node/13724022341"
+},
+{
+"naam": "Kids’ Jungle Village",
+"lat": 50.48457,
+"lng": 4.8551,
+"adres": "",
+"website": "https://www.bowlingnamur.be/kidsjunglevillage/",
+"wikidata": "",
+"osm": "node/13794351622"
+},
+{
+"naam": "Super",
+"lat": 50.86584,
+"lng": 4.34601,
+"adres": "",
+"website": "https://superplay.be/",
+"wikidata": "",
+"osm": "node/13806865408"
+},
+{
+"naam": "Speelmijntje",
+"lat": 51.17037,
+"lng": 4.49005,
+"adres": "Oudebaan 10, 2530 Boechout",
+"website": "https://speelmijntje.be/boechout/",
+"wikidata": "",
+"osm": "node/13814302125"
+},
+{
+"naam": "Le Repaire des Arsouilles",
+"lat": 50.41505,
+"lng": 4.49438,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13817011817"
+},
+{
+"naam": "City Kids",
+"lat": 50.83695,
+"lng": 4.36202,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/14132872597"
+},
+{
+"naam": "Nicoland",
+"lat": 50.26731,
+"lng": 4.93158,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/14175195120"
+},
+{
+"naam": "Baluba",
+"lat": 51.12821,
+"lng": 5.50463,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/11290311"
+},
+{
+"naam": "Kinderland",
+"lat": 51.20193,
+"lng": 4.91148,
+"adres": "",
+"website": "https://www.bobbejaanland.be/ontdek/themagebieden/kinderland",
+"wikidata": "Q47495229",
+"osm": "way/28058903"
+},
+{
+"naam": "De Snepkens",
+"lat": 51.07147,
+"lng": 4.8777,
+"adres": "Provinciebaan 42, 2230 Herselt",
+"website": "https://www.desnepkens.be/",
+"wikidata": "",
+"osm": "way/89700020"
+},
+{
+"naam": "The Little Gym",
+"lat": 50.73418,
+"lng": 4.58841,
+"adres": "Avenue Lavoisier 16A, 1300 Wavre",
+"website": "https://wavre.thelittlegym.eu/",
+"wikidata": "",
+"osm": "way/95414968"
+},
+{
+"naam": "La Repaire des Arsouilles",
+"lat": 50.45342,
+"lng": 4.64333,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/108191934"
+},
+{
+"naam": "Minijones",
+"lat": 50.49204,
+"lng": 5.0909,
+"adres": "Rue de la Papeterie 20, 5300 Andenne",
+"website": "",
+"wikidata": "",
+"osm": "way/112061651"
+},
+{
+"naam": "Beverland",
+"lat": 51.10498,
+"lng": 5.79016,
+"adres": "Sportlaan 25, 3680",
+"website": "https://www.beverlandmaaseik.be/",
+"wikidata": "",
+"osm": "way/133031396"
+},
+{
+"naam": "Joepie",
+"lat": 51.11947,
+"lng": 4.18868,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/140075108"
+},
+{
+"naam": "Discovery Bay",
+"lat": 51.25589,
+"lng": 5.32097,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/141754189"
+},
+{
+"naam": "De Kloek",
+"lat": 51.16766,
+"lng": 4.71636,
+"adres": "Lierse steenweg 92A, 2280 Grobbendonk",
+"website": "https://dekloek.be/",
+"wikidata": "",
+"osm": "way/143136889"
+},
+{
+"naam": "Willie's Speeltuin",
+"lat": 51.08211,
+"lng": 2.59966,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/233432636"
+},
+{
+"naam": "Kids Adventure",
+"lat": 50.97943,
+"lng": 3.52925,
+"adres": "Bisschopstraat 6, 9800 Deinze",
+"website": "https://kidsadventure.be/",
+"wikidata": "",
+"osm": "way/261910049"
+},
+{
+"naam": "Bobo's Indoor",
+"lat": 51.18262,
+"lng": 3.21231,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/314316808"
+},
+{
+"naam": "Spelemee",
+"lat": 51.0135,
+"lng": 4.19078,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/351616083"
+},
+{
+"naam": "Flipperland",
+"lat": 51.06329,
+"lng": 4.90295,
+"adres": "Drie Eikenstraat 20",
+"website": "https://www.flipperland.be/",
+"wikidata": "",
+"osm": "way/359961707"
+},
+{
+"naam": "Speelvillage",
+"lat": 50.99115,
+"lng": 5.70088,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/364980451"
+},
+{
+"naam": "Den Deugeniet",
+"lat": 51.30013,
+"lng": 4.40948,
+"adres": "Leugenberg 189,189A",
+"website": "https://dendeugeniet.be/",
+"wikidata": "",
+"osm": "way/370553374"
+},
+{
+"naam": "L'ile aux enfants",
+"lat": 50.41966,
+"lng": 4.4669,
+"adres": "Rue du Spirou 6",
+"website": "",
+"wikidata": "",
+"osm": "way/372871363"
+},
+{
+"naam": "Conquesta",
+"lat": 50.89046,
+"lng": 2.8707,
+"adres": "Oostkaai 80, 8904 Ieper",
+"website": "https://www.conquesta.be/",
+"wikidata": "",
+"osm": "way/381200857"
+},
+{
+"naam": "Au Château Magique",
+"lat": 50.69438,
+"lng": 4.57851,
+"adres": "Rue des prés 31",
+"website": "https://www.auchateaumagique.be",
+"wikidata": "",
+"osm": "way/532592998"
+},
+{
+"naam": "Speelpunt",
+"lat": 50.81727,
+"lng": 3.33287,
+"adres": "Bekaertstraat 4, 8550 Zwevegem",
+"website": "https://www.speelpunt.be/",
+"wikidata": "",
+"osm": "way/556289954"
+},
+{
+"naam": "Mared Indoor",
+"lat": 50.18198,
+"lng": 6.01955,
+"adres": "Quartier des Artisans 2",
+"website": "",
+"wikidata": "",
+"osm": "way/680287480"
+},
+{
+"naam": "De Toverplaneet",
+"lat": 51.20526,
+"lng": 3.20055,
+"adres": "Legeweg 88",
+"website": "https://detoverplaneet.be/",
+"wikidata": "",
+"osm": "way/749126429"
+},
+{
+"naam": "FunnyDay",
+"lat": 50.94663,
+"lng": 3.95969,
+"adres": "Gentsesteenweg 362B",
+"website": "",
+"wikidata": "",
+"osm": "way/760795792"
+},
+{
+"naam": "New Ratatouille",
+"lat": 50.87482,
+"lng": 3.30995,
+"adres": "Bavikhovedorp 17, 8531 Harelbeke",
+"website": "https://newratatouille.be/",
+"wikidata": "",
+"osm": "way/817821827"
+},
+{
+"naam": "Kids Fantasy Land",
+"lat": 50.77571,
+"lng": 4.32691,
+"adres": "Alsembergsesteenweg 51",
+"website": "",
+"wikidata": "",
+"osm": "way/854273048"
+},
+{
+"naam": "Pirouette",
+"lat": 50.45933,
+"lng": 4.88364,
+"adres": "Chaussée de Liège 159, 5100 Jambes",
+"website": "https://www.pirouette.be/",
+"wikidata": "",
+"osm": "way/1041464567"
+},
+{
+"naam": "Speelz",
+"lat": 51.05405,
+"lng": 3.8218,
+"adres": "Damvalleistraat 31, 9070 Destelbergen",
+"website": "https://www.speelz.be/",
+"wikidata": "",
+"osm": "way/1072633679"
+},
+{
+"naam": "Park Mini-Jones",
+"lat": 50.52866,
+"lng": 4.62906,
+"adres": "Chaussée de Gembloux 60, 5140 Tongrinne",
+"website": "https://www.mini-jones.be/",
+"wikidata": "",
+"osm": "way/1091864560"
+},
+{
+"naam": "De Kom",
+"lat": 50.99451,
+"lng": 4.74921,
+"adres": "",
+"website": "https://de-kom.be/",
+"wikidata": "",
+"osm": "way/1169738055"
+},
+{
+"naam": "Booba City",
+"lat": 50.40607,
+"lng": 4.26503,
+"adres": "Chaussée de Mons 56b, 6150 Anderlues",
+"website": "",
+"wikidata": "",
+"osm": "way/1202731221"
+},
+{
+"naam": "Park Mini-Jones",
+"lat": 50.48439,
+"lng": 4.19832,
+"adres": "Avenue de Wallonie 13, 7100 La Louvière",
+"website": "https://www.minijones-lalouviere.be/",
+"wikidata": "",
+"osm": "way/1273533605"
+},
+{
+"naam": "Kids Moments",
+"lat": 50.83898,
+"lng": 4.2177,
+"adres": "IJsbergstraat 2, 1703 Schepdaal",
+"website": "",
+"wikidata": "",
+"osm": "way/1442289549"
+},
+{
+"naam": "Kabouterland",
+"lat": 51.32798,
+"lng": 4.67309,
+"adres": "",
+"website": "https://www.kabouterland.be/",
+"wikidata": "",
+"osm": "way/1582840990"
+}
+]

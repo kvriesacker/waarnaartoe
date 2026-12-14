@@ -1,0 +1,173 @@
+[
+{
+"naam": "SuperJump",
+"lat": 51.14914,
+"lng": 4.96257,
+"adres": "Antwerpseweg 69",
+"website": "https://www.superjump.be",
+"wikidata": "",
+"osm": "node/6412771805"
+},
+{
+"naam": "You Jump",
+"lat": 51.251,
+"lng": 3.20247,
+"adres": "Blankenbergse Steenweg 420",
+"website": "https://www.trampolinepark.be/nl/locaties/brugge",
+"wikidata": "",
+"osm": "node/7237685778"
+},
+{
+"naam": "kojump",
+"lat": 50.53989,
+"lng": 5.45531,
+"adres": "Route du Condroz 221, 4120 Neupré",
+"website": "https://kojump.be/",
+"wikidata": "",
+"osm": "node/7997200369"
+},
+{
+"naam": "Waza",
+"lat": 50.80586,
+"lng": 4.39489,
+"adres": "",
+"website": "https://www.wazapark.com/",
+"wikidata": "",
+"osm": "node/9420251676"
+},
+{
+"naam": "Jump XL",
+"lat": 50.8738,
+"lng": 4.34474,
+"adres": "",
+"website": "https://jump-xl.com/",
+"wikidata": "",
+"osm": "node/9642979515"
+},
+{
+"naam": "Galaxy Jump",
+"lat": 50.61376,
+"lng": 4.1406,
+"adres": "Rue de la Bienfaisance 6b, 7090 Braine-le-Comte",
+"website": "https://www.galaxyjump.org/",
+"wikidata": "",
+"osm": "node/11181989756"
+},
+{
+"naam": "Sky Z Park",
+"lat": 50.84433,
+"lng": 4.32321,
+"adres": "",
+"website": "https://www.skyzpark.be/",
+"wikidata": "",
+"osm": "node/11611649244"
+},
+{
+"naam": "kojump",
+"lat": 50.57437,
+"lng": 4.70306,
+"adres": "Rue des Orchidées 21",
+"website": "https://kojump.be/fr/parcs/kojump-gembloux/",
+"wikidata": "",
+"osm": "node/11725511398"
+},
+{
+"naam": "B-Bounce",
+"lat": 51.08829,
+"lng": 4.27122,
+"adres": "",
+"website": "https://bbounce.be/",
+"wikidata": "",
+"osm": "node/12095473077"
+},
+{
+"naam": "Kojump",
+"lat": 50.68965,
+"lng": 4.41134,
+"adres": "Chaussée de Louvain 56B",
+"website": "https://kojump.com/fr-be/waterloo/",
+"wikidata": "",
+"osm": "node/12461093814"
+},
+{
+"naam": "You Jump!",
+"lat": 50.48457,
+"lng": 4.19186,
+"adres": "Boulevard Michel Debauque 8, 7100 La Louvière",
+"website": "",
+"wikidata": "",
+"osm": "node/12463561198"
+},
+{
+"naam": "JumpSky",
+"lat": 50.92824,
+"lng": 4.04863,
+"adres": "Erembodegemstraat 31, 9300 Aalst",
+"website": "",
+"wikidata": "",
+"osm": "node/13294305299"
+},
+{
+"naam": "B-Bounce",
+"lat": 51.17312,
+"lng": 4.15562,
+"adres": "Singel 9C",
+"website": "https://www.bbounce.be/",
+"wikidata": "",
+"osm": "node/13423455094"
+},
+{
+"naam": "You Jump",
+"lat": 50.84825,
+"lng": 3.19582,
+"adres": "Driemasten 33",
+"website": "https://www.trampolinepark.be/nl/locaties/kortrijk",
+"wikidata": "",
+"osm": "way/85254366"
+},
+{
+"naam": "You Jump",
+"lat": 51.23828,
+"lng": 2.93923,
+"adres": "Fortstraat 128B, 8400 Oostende",
+"website": "https://www.trampolinepark.be/nl/locaties/oostende",
+"wikidata": "",
+"osm": "way/111331220"
+},
+{
+"naam": "JumpSky Lochristi",
+"lat": 51.09741,
+"lng": 3.83257,
+"adres": "Koning-Albertlaan 2",
+"website": "https://jumpsky.be/trampolineparken/lochristi/",
+"wikidata": "",
+"osm": "way/157437369"
+},
+{
+"naam": "Air Jump",
+"lat": 50.62188,
+"lng": 3.37663,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/766904366"
+},
+{
+"naam": "You Jump",
+"lat": 50.93407,
+"lng": 5.36367,
+"adres": "",
+"website": "https://www.trampolinepark.be/nl/locaties/hasselt",
+"wikidata": "",
+"osm": "way/822859809"
+},
+{
+"naam": "You Jump!",
+"lat": 50.4844,
+"lng": 4.19152,
+"adres": "Boulevard Michel Debauque 8, 7100 La Louvière",
+"website": "",
+"wikidata": "",
+"osm": "way/1458081628"
+}
+]

@@ -1,0 +1,677 @@
+[
+{
+"naam": "Bomb Squad",
+"lat": 50.84446,
+"lng": 4.3552,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4039122420"
+},
+{
+"naam": "Mystery Bag Brussels",
+"lat": 50.84572,
+"lng": 4.34803,
+"adres": "",
+"website": "https://www.mysterybag.be/",
+"wikidata": "",
+"osm": "node/4361635919"
+},
+{
+"naam": "Challenge Lab",
+"lat": 50.84863,
+"lng": 4.3554,
+"adres": "",
+"website": "https://challengelabexperience.com/bruxelles/en/",
+"wikidata": "",
+"osm": "node/4418285611"
+},
+{
+"naam": "Exit Room",
+"lat": 50.87903,
+"lng": 4.70662,
+"adres": "Monseigneur Ladeuzeplein 11, 3000 Leuven",
+"website": "https://escaperoom.be/",
+"wikidata": "",
+"osm": "node/4545326582"
+},
+{
+"naam": "Immersion",
+"lat": 50.84846,
+"lng": 4.36417,
+"adres": "",
+"website": "https://vr-immersion.be",
+"wikidata": "",
+"osm": "node/4633408988"
+},
+{
+"naam": "Escape Room Hintlabyrinth",
+"lat": 51.0216,
+"lng": 4.1074,
+"adres": "Sint-Gillislaan 6, 9200 Sint-Gillis-bij-Dendermonde",
+"website": "",
+"wikidata": "",
+"osm": "node/4938542470"
+},
+{
+"naam": "Escape Hotel: Escape Room",
+"lat": 51.164,
+"lng": 5.02103,
+"adres": "Molseweg 2",
+"website": "https://escapehotel.be/",
+"wikidata": "",
+"osm": "node/5266295621"
+},
+{
+"naam": "60 minutes",
+"lat": 50.84453,
+"lng": 4.35424,
+"adres": "",
+"website": "https://60minutes.be/",
+"wikidata": "",
+"osm": "node/5547611019"
+},
+{
+"naam": "Antwerp Clue",
+"lat": 51.22785,
+"lng": 4.40722,
+"adres": "Godefriduskaai 28, 2000",
+"website": "https://www.antwerpclue.be",
+"wikidata": "",
+"osm": "node/5793429953"
+},
+{
+"naam": "Escape Hunt",
+"lat": 50.83073,
+"lng": 4.35795,
+"adres": "",
+"website": "https://escapehunt.com/",
+"wikidata": "",
+"osm": "node/6001006100"
+},
+{
+"naam": "Get Out Bruxelles",
+"lat": 50.844,
+"lng": 4.35353,
+"adres": "",
+"website": "https://bruxelles.getout.be/",
+"wikidata": "",
+"osm": "node/6172912329"
+},
+{
+"naam": "GET OUT !",
+"lat": 50.62808,
+"lng": 5.57145,
+"adres": "",
+"website": "https://getoutliege.be/",
+"wikidata": "",
+"osm": "node/6482282583"
+},
+{
+"naam": "The Missing Link",
+"lat": 51.14724,
+"lng": 4.95938,
+"adres": "Antwerpseweg 79A",
+"website": "https://themissinglinkescape.be/",
+"wikidata": "",
+"osm": "node/6514191155"
+},
+{
+"naam": "Senza Quest",
+"lat": 51.21329,
+"lng": 4.39762,
+"adres": "",
+"website": "https://www.senzaquest.be/",
+"wikidata": "",
+"osm": "node/6545772770"
+},
+{
+"naam": "Le Manoir",
+"lat": 50.60727,
+"lng": 3.39389,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6651435021"
+},
+{
+"naam": "Escape Rush",
+"lat": 50.81958,
+"lng": 4.38893,
+"adres": "",
+"website": "https://escaperush.com/",
+"wikidata": "",
+"osm": "node/6716272356"
+},
+{
+"naam": "Tesscape",
+"lat": 51.06972,
+"lng": 5.11896,
+"adres": "Hulsterweg 85, 3980 Tessenderlo",
+"website": "https://www.tesscape.be/",
+"wikidata": "",
+"osm": "node/7181886988"
+},
+{
+"naam": "Escaping Antwerp",
+"lat": 51.2191,
+"lng": 4.39919,
+"adres": "",
+"website": "https://www.escapingrooms.be/en/locaties/antwerpen",
+"wikidata": "",
+"osm": "node/7236288097"
+},
+{
+"naam": "De Gouden Kooi - experience",
+"lat": 51.02612,
+"lng": 4.47589,
+"adres": "Haverwerf 7, 2800 Mechelen",
+"website": "",
+"wikidata": "",
+"osm": "node/7606685506"
+},
+{
+"naam": "Let Me Out",
+"lat": 50.84979,
+"lng": 4.3661,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7606685507"
+},
+{
+"naam": "The Sphere",
+"lat": 50.74435,
+"lng": 4.45594,
+"adres": "Chaussée de Bruxelles 135 A",
+"website": "",
+"wikidata": "",
+"osm": "node/7606685508"
+},
+{
+"naam": "Dr Bibber Escape Room",
+"lat": 50.90107,
+"lng": 4.27835,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7612532807"
+},
+{
+"naam": "Escaperoom Antwerp",
+"lat": 51.2677,
+"lng": 4.7165,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7612547340"
+},
+{
+"naam": "Escape Room Leuven",
+"lat": 50.8748,
+"lng": 4.71275,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7612553945"
+},
+{
+"naam": "Magic Escape",
+"lat": 50.86309,
+"lng": 4.36426,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7612572544"
+},
+{
+"naam": "Great Escape by Kinepolis",
+"lat": 50.88135,
+"lng": 4.71171,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7612582866"
+},
+{
+"naam": "Escape Game by Activitiz",
+"lat": 50.84616,
+"lng": 4.41709,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7612585422"
+},
+{
+"naam": "Escape House Leuven",
+"lat": 50.88461,
+"lng": 4.71174,
+"adres": "",
+"website": "https://www.escape-house.be/homepage-leuven/",
+"wikidata": "",
+"osm": "node/7612588131"
+},
+{
+"naam": "Escape 60' chrono",
+"lat": 50.69379,
+"lng": 4.40437,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7612591198"
+},
+{
+"naam": "De Gouden Kooi",
+"lat": 51.02645,
+"lng": 4.4756,
+"adres": "Haverwerf 8",
+"website": "https://degoudenkooi.be/",
+"wikidata": "",
+"osm": "node/7656882163"
+},
+{
+"naam": "Amazing Escape",
+"lat": 51.21356,
+"lng": 3.21781,
+"adres": "",
+"website": "https://amazingescape.be/",
+"wikidata": "",
+"osm": "node/8931277303"
+},
+{
+"naam": "Koezio",
+"lat": 50.87882,
+"lng": 4.37206,
+"adres": "",
+"website": "https://koezio.co/parcs/koezio-bruxelles",
+"wikidata": "",
+"osm": "node/9056320861"
+},
+{
+"naam": "Escape-Fort Liezele",
+"lat": 51.06665,
+"lng": 4.28464,
+"adres": "Fortbaan 2, 2870 Puurs-Sint-Amands",
+"website": "https://escapefortliezele.be/",
+"wikidata": "",
+"osm": "node/9233489742"
+},
+{
+"naam": "Trapped in Houthalen",
+"lat": 51.03068,
+"lng": 5.37411,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9416020908"
+},
+{
+"naam": "Escape Room Mons",
+"lat": 50.45195,
+"lng": 3.94177,
+"adres": "Boulevard Gendebien 13",
+"website": "https://www.escaperoommons.be",
+"wikidata": "",
+"osm": "node/9426822295"
+},
+{
+"naam": "The Box",
+"lat": 51.0662,
+"lng": 3.69997,
+"adres": "Palinghuizen 77",
+"website": "https://www.thebox.gent/",
+"wikidata": "",
+"osm": "node/9621843504"
+},
+{
+"naam": "The Gamepost",
+"lat": 50.91788,
+"lng": 3.21327,
+"adres": "Baron de Pélichystraat 1, 8870 Izegem",
+"website": "https://www.thegamepost.be/contact",
+"wikidata": "",
+"osm": "node/9646871703"
+},
+{
+"naam": "Escape Hotel Beveren",
+"lat": 51.19909,
+"lng": 4.22469,
+"adres": "",
+"website": "https://escapehotelbeveren.be/",
+"wikidata": "",
+"osm": "node/9668482690"
+},
+{
+"naam": "Escape Cruise",
+"lat": 50.21489,
+"lng": 4.83097,
+"adres": "",
+"website": "https://escape-cruise.be/en/",
+"wikidata": "",
+"osm": "node/9950829898"
+},
+{
+"naam": "Escape Room - Time's Up Genk",
+"lat": 50.96652,
+"lng": 5.50358,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10134939770"
+},
+{
+"naam": "One Hour",
+"lat": 49.85396,
+"lng": 5.43504,
+"adres": "Chaussée de Recogne 40, 6840 Neufchâteau",
+"website": "https://onehour.be",
+"wikidata": "",
+"osm": "node/10209472038"
+},
+{
+"naam": "Enygma",
+"lat": 50.84239,
+"lng": 4.35102,
+"adres": "",
+"website": "https://www.enygma.be/",
+"wikidata": "",
+"osm": "node/10677820061"
+},
+{
+"naam": "Escape Room Genk",
+"lat": 50.9664,
+"lng": 5.49926,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10706839963"
+},
+{
+"naam": "De Kraakfabriek",
+"lat": 51.22675,
+"lng": 4.40908,
+"adres": "Oudeleeuwenrui 60, 2000",
+"website": "https://kraakfabriek.be/",
+"wikidata": "",
+"osm": "node/10779278337"
+},
+{
+"naam": "Cube Zero",
+"lat": 51.05572,
+"lng": 3.72864,
+"adres": "",
+"website": "https://cubezero.be",
+"wikidata": "",
+"osm": "node/10908021210"
+},
+{
+"naam": "Escape House Emerantia",
+"lat": 50.87435,
+"lng": 4.71174,
+"adres": "",
+"website": "https://escapehouse-emerantia.be",
+"wikidata": "",
+"osm": "node/10959537628"
+},
+{
+"naam": "Next Level",
+"lat": 51.05287,
+"lng": 3.72318,
+"adres": "Sint-Niklaasstraat 27A",
+"website": "https://nextlevelgames.be/",
+"wikidata": "",
+"osm": "node/10964927034"
+},
+{
+"naam": "Level Up",
+"lat": 51.03791,
+"lng": 3.72658,
+"adres": "Normaalschoolstraat 11",
+"website": "https://levelupgent.com/",
+"wikidata": "",
+"osm": "node/10964930464"
+},
+{
+"naam": "Escape Room Namur",
+"lat": 50.46294,
+"lng": 4.8846,
+"adres": "Avenue Prince de Liège 96, 5100 Jambes",
+"website": "https://www.escapenamur.be/",
+"wikidata": "",
+"osm": "node/11123575929"
+},
+{
+"naam": "Funbase",
+"lat": 50.79951,
+"lng": 4.96551,
+"adres": "Sint-Truidensesteenweg 243, 3300 Tienen",
+"website": "https://fun-base.be/",
+"wikidata": "",
+"osm": "node/11816550340"
+},
+{
+"naam": "Bomb Squad",
+"lat": 50.84472,
+"lng": 4.35979,
+"adres": "",
+"website": "https://brussels.bombsquad.games/",
+"wikidata": "",
+"osm": "node/12012107212"
+},
+{
+"naam": "Dystopia",
+"lat": 50.82314,
+"lng": 4.38696,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12116643383"
+},
+{
+"naam": "Escape Room Hasselt",
+"lat": 50.93216,
+"lng": 5.33421,
+"adres": "Thonissenlaan 23, 3500 Hasselt",
+"website": "https://escapehasselt.be/",
+"wikidata": "",
+"osm": "node/12194392950"
+},
+{
+"naam": "Escape room Peer",
+"lat": 51.08191,
+"lng": 5.45814,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12492210580"
+},
+{
+"naam": "Escape room Bree",
+"lat": 51.14177,
+"lng": 5.59563,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12512231553"
+},
+{
+"naam": "Exit Games Gent",
+"lat": 51.04743,
+"lng": 3.72533,
+"adres": "Bagattenstraat 132",
+"website": "https://www.exitgames.be/escape-room-gent",
+"wikidata": "",
+"osm": "node/12571263741"
+},
+{
+"naam": "Escape Room Tournai",
+"lat": 50.61284,
+"lng": 3.39427,
+"adres": "Boulevard des Nerviens 28, 7500 Tournai",
+"website": "https://www.escapetournai.be/",
+"wikidata": "",
+"osm": "node/12638433910"
+},
+{
+"naam": "Case Mystère",
+"lat": 50.66886,
+"lng": 4.61669,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13024303712"
+},
+{
+"naam": "Sensas",
+"lat": 50.82899,
+"lng": 4.35982,
+"adres": "",
+"website": "https://sensas-experience.com/bruxelles/",
+"wikidata": "",
+"osm": "node/13205285429"
+},
+{
+"naam": "Puzzle Escape",
+"lat": 51.22842,
+"lng": 2.91173,
+"adres": "Karel Janssenslaan 2",
+"website": "",
+"wikidata": "",
+"osm": "node/13272304782"
+},
+{
+"naam": "Escaperoom",
+"lat": 51.17066,
+"lng": 5.53831,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13667103612"
+},
+{
+"naam": "Nicky’s Escaperoom",
+"lat": 50.81349,
+"lng": 5.17648,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13699303976"
+},
+{
+"naam": "Exit Games Antwerpen",
+"lat": 51.22788,
+"lng": 4.40724,
+"adres": "Godefriduskaai 28, 2000 Antwerpen",
+"website": "https://www.exitgames.be/escape-room-antwerpen",
+"wikidata": "",
+"osm": "node/13926617487"
+},
+{
+"naam": "Exit Games Brugge",
+"lat": 51.20672,
+"lng": 3.21626,
+"adres": "Hoefijzerlaan 17",
+"website": "https://www.exitgames.be/escape-room-brugge",
+"wikidata": "",
+"osm": "node/13926617488"
+},
+{
+"naam": "Exit Games Kortrijk",
+"lat": 50.81504,
+"lng": 3.24457,
+"adres": "Engelse Wandeling 2",
+"website": "https://www.exitgames.be/escape-room-kortrijk",
+"wikidata": "",
+"osm": "node/13926617489"
+},
+{
+"naam": "Exit Games Sint-Truiden",
+"lat": 50.81582,
+"lng": 5.18125,
+"adres": "Stapelstraat 45, 3800 Sint-Truiden",
+"website": "https://www.exitgames.be/escape-room-sinttruiden",
+"wikidata": "",
+"osm": "node/13926617490"
+},
+{
+"naam": "District 21",
+"lat": 51.085,
+"lng": 4.37943,
+"adres": "Hoek 120",
+"website": "https://www.district21.be/",
+"wikidata": "",
+"osm": "way/182011669"
+},
+{
+"naam": "The Right Escape",
+"lat": 50.63753,
+"lng": 5.56263,
+"adres": "Rue Louvrex 4, 4000 Liège",
+"website": "https://therightescape.com/",
+"wikidata": "",
+"osm": "way/188609283"
+},
+{
+"naam": "3910 seconds Escape Room",
+"lat": 51.22839,
+"lng": 5.43492,
+"adres": "Heerstraat 4, 3910",
+"website": "https://3910seconds.be",
+"wikidata": "",
+"osm": "way/194461429"
+},
+{
+"naam": "Exit Games Mol",
+"lat": 51.19037,
+"lng": 5.11691,
+"adres": "Statiestraat 71-71A, 2400 Mol",
+"website": "https://www.exitgames.be/escape-room-mol",
+"wikidata": "",
+"osm": "way/228359260"
+},
+{
+"naam": "Exit Games Leuven",
+"lat": 50.87465,
+"lng": 4.71307,
+"adres": "Blijde-Inkomststraat 113",
+"website": "https://www.exitgames.be/escape-room-leuven",
+"wikidata": "",
+"osm": "way/385947827"
+},
+{
+"naam": "Keywi",
+"lat": 50.65552,
+"lng": 5.56518,
+"adres": "Rue du Limbourg 1, 4000 Liège",
+"website": "https://www.keywi-escapegame.be/",
+"wikidata": "",
+"osm": "way/406997294"
+},
+{
+"naam": "Enigma Lock",
+"lat": 50.44363,
+"lng": 4.85709,
+"adres": "Rue des Houblonnières 36, 5000 Namur",
+"website": "https://www.enigmalock.be/",
+"wikidata": "",
+"osm": "way/476897686"
+},
+{
+"naam": "Smart Escape Rooms",
+"lat": 50.72952,
+"lng": 4.29899,
+"adres": "Kerkstraat 39, 1653 Dworp",
+"website": "https://www.smartescaperooms.be/",
+"wikidata": "",
+"osm": "way/755137306"
+},
+{
+"naam": "Plong",
+"lat": 50.81272,
+"lng": 3.35334,
+"adres": "",
+"website": "https://escapeplong.be/",
+"wikidata": "",
+"osm": "way/995604012"
+}
+]

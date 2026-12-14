@@ -1,0 +1,227 @@
+[
+{
+"naam": "Aqua Mundo",
+"lat": 51.12658,
+"lng": 5.50573,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12645942562"
+},
+{
+"naam": "Aquafun Subtropisch Zwembad",
+"lat": 51.1319,
+"lng": 2.71422,
+"adres": "Kinderlaan 77;79, 8670 Koksijde",
+"website": "",
+"wikidata": "",
+"osm": "way/161910830"
+},
+{
+"naam": "Bobo's Aquasplash",
+"lat": 51.18242,
+"lng": 3.21396,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/174179536"
+},
+{
+"naam": "Aquadroom",
+"lat": 51.10162,
+"lng": 5.78895,
+"adres": "Sportlaan 10, 3680 Maaseik",
+"website": "https://aquadroom.be/",
+"wikidata": "",
+"osm": "way/183348479"
+},
+{
+"naam": "Subtropisch Zwembad Hengelhoef",
+"lat": 51.01402,
+"lng": 5.46881,
+"adres": "Hengelhoefdreef 1",
+"website": "",
+"wikidata": "",
+"osm": "way/199749744"
+},
+{
+"naam": "Kikmolen waterparadijs",
+"lat": 50.95383,
+"lng": 5.65985,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/221136296"
+},
+{
+"naam": "Aqua Mundo",
+"lat": 50.29314,
+"lng": 5.91254,
+"adres": "Rue de la Grotte 12, 6690 Vielsalm",
+"website": "",
+"wikidata": "",
+"osm": "way/222387705"
+},
+{
+"naam": "Openluchtzwembad Wilhelm Tell",
+"lat": 51.02792,
+"lng": 5.59937,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/224176151"
+},
+{
+"naam": "Maupertuus",
+"lat": 50.8563,
+"lng": 5.3238,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/225026539"
+},
+{
+"naam": "Zwembad 't Soete Dal",
+"lat": 50.92695,
+"lng": 5.55518,
+"adres": "",
+"website": "https://www.zwembadtsoetedal.com/",
+"wikidata": "",
+"osm": "way/237782598"
+},
+{
+"naam": "Aqualibi",
+"lat": 50.70094,
+"lng": 4.59361,
+"adres": "",
+"website": "",
+"wikidata": "Q2170137",
+"osm": "way/292792703"
+},
+{
+"naam": "Openluchtzwembad",
+"lat": 50.78591,
+"lng": 5.45024,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/360337119"
+},
+{
+"naam": "Openluchtzwembad Terlaemen",
+"lat": 50.99646,
+"lng": 5.25664,
+"adres": "Kerkstraat 110, 3550 Heusden-Zolder",
+"website": "https://www.heusden-zolder.be/zwembad-terlaemen",
+"wikidata": "",
+"osm": "way/380655764"
+},
+{
+"naam": "Plopsaqua De Panne",
+"lat": 51.08194,
+"lng": 2.60135,
+"adres": "De Pannelaan 68, 8660 De Panne",
+"website": "https://www.plopsaqua.be",
+"wikidata": "Q17636865",
+"osm": "way/406998109"
+},
+{
+"naam": "Lago Abdijkaai",
+"lat": 50.83436,
+"lng": 3.27348,
+"adres": "",
+"website": "https://www.lago.be/kortrijk-abdijkaai",
+"wikidata": "",
+"osm": "way/601140024"
+},
+{
+"naam": "LAGO Eupen Wetzlarbad",
+"lat": 50.61369,
+"lng": 6.0463,
+"adres": "Hütte 56, 4700 Eupen",
+"website": "https://www.lago.be/eupen",
+"wikidata": "",
+"osm": "way/667954583"
+},
+{
+"naam": "Bellewaerde Aquapark",
+"lat": 50.84667,
+"lng": 2.94813,
+"adres": "",
+"website": "https://aquapark.bellewaerde.be",
+"wikidata": "",
+"osm": "way/729114503"
+},
+{
+"naam": "Plopsaqua Hannut-Landen",
+"lat": 50.7071,
+"lng": 5.08029,
+"adres": "Rue de Landen 187, 4280 Hannut",
+"website": "https://www.plopsaquahannutlanden.be",
+"wikidata": "",
+"osm": "way/884125602"
+},
+{
+"naam": "Heidestrand",
+"lat": 50.9882,
+"lng": 5.31529,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/951283500"
+},
+{
+"naam": "Goolderheide",
+"lat": 51.17391,
+"lng": 5.53779,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1115225961"
+},
+{
+"naam": "Zwembad Jocomo",
+"lat": 50.90645,
+"lng": 5.63204,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1290732436"
+},
+{
+"naam": "Aquafun Sunparks Kempense Meren",
+"lat": 51.21666,
+"lng": 5.18711,
+"adres": "Postelsesteenweg 100",
+"website": "",
+"wikidata": "",
+"osm": "relation/13620682"
+},
+{
+"naam": "'t Wilgenhof",
+"lat": 51.22536,
+"lng": 5.55626,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1313513488"
+},
+{
+"naam": "Aqua Mundo",
+"lat": 51.25778,
+"lng": 5.32072,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1455185448"
+},
+{
+"naam": "Aquamundo",
+"lat": 51.28311,
+"lng": 3.06349,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1455212031"
+}
+]

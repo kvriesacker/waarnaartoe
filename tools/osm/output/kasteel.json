@@ -1,0 +1,722 @@
+[
+{
+"naam": "Ruines du Château de Beaufort",
+"lat": 50.51762,
+"lng": 5.1937,
+"adres": "",
+"website": "",
+"wikidata": "Q15939987",
+"osm": "node/8647461046"
+},
+{
+"naam": "Blankaart",
+"lat": 50.9838,
+"lng": 2.8713,
+"adres": "Iepersteenweg 56",
+"website": "",
+"wikidata": "Q66364704",
+"osm": "way/40587449"
+},
+{
+"naam": "Château des Thermes",
+"lat": 50.59048,
+"lng": 5.63205,
+"adres": "Rue Hauster 9, 4050 Chaudfontaine",
+"website": "",
+"wikidata": "",
+"osm": "way/44829629"
+},
+{
+"naam": "Hof de Draeck",
+"lat": 50.75591,
+"lng": 5.87548,
+"adres": "Hoofstraat 15",
+"website": "",
+"wikidata": "Q1923735",
+"osm": "way/46969293"
+},
+{
+"naam": "Château de Ronchinne",
+"lat": 50.35502,
+"lng": 4.92935,
+"adres": "Ronchinne 25, 5330 Maillen",
+"website": "https://www.domainederonchinne.be/",
+"wikidata": "Q109038719",
+"osm": "way/75078058"
+},
+{
+"naam": "Kasteel Le Paige",
+"lat": 51.18608,
+"lng": 4.83781,
+"adres": "Nederrij 135",
+"website": "",
+"wikidata": "Q22342892",
+"osm": "way/88800717"
+},
+{
+"naam": "Château de Bouillon",
+"lat": 49.79286,
+"lng": 5.0655,
+"adres": "",
+"website": "",
+"wikidata": "Q567525",
+"osm": "way/93662137"
+},
+{
+"naam": "Château de Fagnolle",
+"lat": 50.10943,
+"lng": 4.56555,
+"adres": "Rue de l'Hospiteaux 8",
+"website": "",
+"wikidata": "Q5429426",
+"osm": "way/94543971"
+},
+{
+"naam": "Hof Ter Linden",
+"lat": 51.15979,
+"lng": 4.43945,
+"adres": "Drie Eikenstraat 3, Edegem",
+"website": "https://www.kempenslandschap.be/nl/over-kempens-landschap/domeinen/landgoederen/hof-ter-linden",
+"wikidata": "Q15939971",
+"osm": "way/96707229"
+},
+{
+"naam": "Kasteel van Ordingen",
+"lat": 50.8141,
+"lng": 5.23355,
+"adres": "Ordingen-Dorp 50",
+"website": "https://nl.kasteelvanordingen.be/",
+"wikidata": "Q2430575",
+"osm": "way/103592066"
+},
+{
+"naam": "De Tuilerieën",
+"lat": 51.20627,
+"lng": 3.22685,
+"adres": "Dijver 7, 8000 Brugge",
+"website": "",
+"wikidata": "Q102500126",
+"osm": "way/108094650"
+},
+{
+"naam": "Château de Dalhem",
+"lat": 50.71712,
+"lng": 5.72021,
+"adres": "Rue du Bourgmestre Henri Francotte 66",
+"website": "https://www.chateaudedalhem.be/",
+"wikidata": "",
+"osm": "way/108721356"
+},
+{
+"naam": "Musée de la pierre",
+"lat": 50.61488,
+"lng": 3.79503,
+"adres": "Chaussée de Mons 419, 7810 Maffle",
+"website": "https://museedelapierre.lescollections.be/",
+"wikidata": "",
+"osm": "way/115408638"
+},
+{
+"naam": "Kasteel Ravenhof",
+"lat": 51.35367,
+"lng": 4.38606,
+"adres": "Oud Broek 6, Stabroek",
+"website": "",
+"wikidata": "Q2097967",
+"osm": "way/115489539"
+},
+{
+"naam": "Château de Bouillon",
+"lat": 49.79286,
+"lng": 5.06549,
+"adres": "",
+"website": "",
+"wikidata": "Q567525",
+"osm": "way/93662137"
+},
+{
+"naam": "Le Nautilus",
+"lat": 50.58533,
+"lng": 3.88843,
+"adres": "",
+"website": "",
+"wikidata": "Q15939978",
+"osm": "way/119682802"
+},
+{
+"naam": "Kasteel Puyenbrug",
+"lat": 51.149,
+"lng": 3.86616,
+"adres": "Puyenbrug 5",
+"website": "",
+"wikidata": "Q2801241",
+"osm": "way/125141492"
+},
+{
+"naam": "Schloss Groß Weims",
+"lat": 50.65039,
+"lng": 6.04218,
+"adres": "Weimser Straße 52, 4701 Eupen",
+"website": "http://schlossweims.be",
+"wikidata": "Q15992132",
+"osm": "way/129241468"
+},
+{
+"naam": "Kasteel Solhof",
+"lat": 51.13744,
+"lng": 4.39381,
+"adres": "",
+"website": "",
+"wikidata": "Q108729880",
+"osm": "way/135267397"
+},
+{
+"naam": "Villa Coppin",
+"lat": 50.88559,
+"lng": 4.4717,
+"adres": "Vilvoordelaan 2, 1930 Zaventem",
+"website": "",
+"wikidata": "",
+"osm": "way/135730559"
+},
+{
+"naam": "Arnold Vander Haeghen",
+"lat": 51.05151,
+"lng": 3.72121,
+"adres": "Veldstraat 82",
+"website": "",
+"wikidata": "Q2032787",
+"osm": "way/140966622"
+},
+{
+"naam": "Château de Limelette",
+"lat": 50.68138,
+"lng": 4.58595,
+"adres": "Rue Charles Dubois 87",
+"website": "",
+"wikidata": "",
+"osm": "way/162568959"
+},
+{
+"naam": "Gîte Kaleo Wanne",
+"lat": 50.35434,
+"lng": 5.92062,
+"adres": "Wanne 30, 4980 Trois-Ponts",
+"website": "https://www.kaleo-asbl.be/fr/gites/wanne/",
+"wikidata": "",
+"osm": "way/165879769"
+},
+{
+"naam": "Kasteelhof 't Hooghe",
+"lat": 50.84661,
+"lng": 2.94608,
+"adres": "Meenseweg 481, 8902 Ieper",
+"website": "https://www.hotelkasteelhofthooghe.be/",
+"wikidata": "",
+"osm": "way/171672578"
+},
+{
+"naam": "Ferme du Château de Tahier",
+"lat": 50.42658,
+"lng": 5.22301,
+"adres": "Chemin de Saint-Fontaine 200",
+"website": "https://fermeduchateaudetahier.be",
+"wikidata": "",
+"osm": "way/173585115"
+},
+{
+"naam": "Kasteel d'Ursel",
+"lat": 51.10481,
+"lng": 4.27141,
+"adres": "Wolfgang d'Urselstraat 9, 2880 Hingene",
+"website": "",
+"wikidata": "Q18654901",
+"osm": "way/190900891"
+},
+{
+"naam": "Tour de Moriensart",
+"lat": 50.66591,
+"lng": 4.50678,
+"adres": "",
+"website": "",
+"wikidata": "Q2967815",
+"osm": "way/202189674"
+},
+{
+"naam": "Château de Farnières",
+"lat": 50.3108,
+"lng": 5.87986,
+"adres": "Farnières 4",
+"website": "https://www.farnieres.be/",
+"wikidata": "Q24704035",
+"osm": "relation/2414720"
+},
+{
+"naam": "Kasteel van Lozer",
+"lat": 50.91646,
+"lng": 3.563,
+"adres": "Kasteelstraat 36",
+"website": "https://www.lozerkasteel.be/",
+"wikidata": "Q73283697",
+"osm": "way/204690791"
+},
+{
+"naam": "Château Cortils",
+"lat": 50.69587,
+"lng": 5.74343,
+"adres": "",
+"website": "https://www.chateaucortils.com/",
+"wikidata": "Q47518160",
+"osm": "way/211111227"
+},
+{
+"naam": "Château Charles",
+"lat": 50.56287,
+"lng": 5.79568,
+"adres": "Chalsèche 4",
+"website": "",
+"wikidata": "",
+"osm": "way/212789530"
+},
+{
+"naam": "Gruuthusemuseum",
+"lat": 51.205,
+"lng": 3.22491,
+"adres": "Dijver 17C, 8000 Brugge",
+"website": "https://www.museabrugge.be/bezoek-onze-musea/onze-musea-en-monumenten/gruuthusemuseum",
+"wikidata": "Q1108949",
+"osm": "way/221477841"
+},
+{
+"naam": "Château de Looz",
+"lat": 50.81077,
+"lng": 5.28358,
+"adres": "Kasteelstraat 10",
+"website": "",
+"wikidata": "",
+"osm": "way/223102133"
+},
+{
+"naam": "Maison des Arts",
+"lat": 50.85961,
+"lng": 4.37001,
+"adres": "",
+"website": "http://lamaisondesarts.be/",
+"wikidata": "",
+"osm": "way/227681451"
+},
+{
+"naam": "Château de Namur",
+"lat": 50.45479,
+"lng": 4.85554,
+"adres": "Avenue de l'Ermitage 1, 5000 Namur",
+"website": "http://www.chateaudenamur.com/homepage",
+"wikidata": "",
+"osm": "way/241556029"
+},
+{
+"naam": "Château de la Châtaigneraie",
+"lat": 50.583,
+"lng": 5.44145,
+"adres": "Chaussée de Ramioul 19",
+"website": "https://www.cwac.be",
+"wikidata": "",
+"osm": "way/249265082"
+},
+{
+"naam": "Château de Mirwart",
+"lat": 50.05467,
+"lng": 5.25781,
+"adres": "",
+"website": "",
+"wikidata": "Q2969909",
+"osm": "way/258171708"
+},
+{
+"naam": "Château comtal de Rochefort",
+"lat": 50.15486,
+"lng": 5.22044,
+"adres": "",
+"website": "",
+"wikidata": "Q2240603",
+"osm": "way/284995231"
+},
+{
+"naam": "Palais d'Egmont - Egmontpaleis",
+"lat": 50.83879,
+"lng": 4.35734,
+"adres": "",
+"website": "",
+"wikidata": "Q2429651",
+"osm": "relation/3502984"
+},
+{
+"naam": "Château de la Brulôtte",
+"lat": 50.52951,
+"lng": 3.97954,
+"adres": "",
+"website": "https://brulotte.be/",
+"wikidata": "",
+"osm": "way/303526787"
+},
+{
+"naam": "Hotel Chaityfontaine",
+"lat": 50.54019,
+"lng": 5.75478,
+"adres": "Chaityfontaine 8",
+"website": "https://chaityfontaine.eu/",
+"wikidata": "",
+"osm": "way/306754641"
+},
+{
+"naam": "Ten Torre",
+"lat": 51.19366,
+"lng": 3.31133,
+"adres": "Ten Torre 11",
+"website": "https://www.tentorre.be/",
+"wikidata": "Q96953878",
+"osm": "way/318784539"
+},
+{
+"naam": "Château des Montys",
+"lat": 50.39923,
+"lng": 5.93471,
+"adres": "Haute Levée 8",
+"website": "",
+"wikidata": "",
+"osm": "way/322273095"
+},
+{
+"naam": "Museum Hof van Busleyden",
+"lat": 51.03114,
+"lng": 4.4824,
+"adres": "Frederik de Merodestraat 65, 2800 Mechelen",
+"website": "https://www.hofvanbusleyden.be/",
+"wikidata": "Q55712714",
+"osm": "way/323237340"
+},
+{
+"naam": "château-ferme de Sterpigny",
+"lat": 50.1847,
+"lng": 5.88413,
+"adres": "Sterpigny 18-19, 6673 Gouvy",
+"website": "https://www.manoirsterpigny.be/",
+"wikidata": "",
+"osm": "way/339122230"
+},
+{
+"naam": "Château du Bois d'Arlon",
+"lat": 49.6528,
+"lng": 5.74737,
+"adres": "Route de Virton 354, 6700 Arlon",
+"website": "http://www.chateau-arlon.be/fr/",
+"wikidata": "Q65127687",
+"osm": "way/358685367"
+},
+{
+"naam": "Le Château de Rendeux",
+"lat": 50.23523,
+"lng": 5.50469,
+"adres": "Rue de Hotton 10, 6987 Rendeux",
+"website": "https://www.chateau-rendeux.be",
+"wikidata": "",
+"osm": "way/371693169"
+},
+{
+"naam": "Waterburcht Pietersheim",
+"lat": 50.89847,
+"lng": 5.66588,
+"adres": "Waterstraat 54",
+"website": "https://www.visitlanaken.be/waterburcht",
+"wikidata": "Q56642190",
+"osm": "way/384769713"
+},
+{
+"naam": "Château de Bonne-Espérance",
+"lat": 50.52113,
+"lng": 5.26938,
+"adres": "Rue Bonne Espérance 37",
+"website": "https://chateau-de-bonne-esperance.be",
+"wikidata": "Q2968591",
+"osm": "way/392284629"
+},
+{
+"naam": "Château-ferme de Noedelange",
+"lat": 49.58538,
+"lng": 5.84638,
+"adres": "Rue de Noedlange 1, 6791 Guerlange",
+"website": "",
+"wikidata": "",
+"osm": "way/445150820"
+},
+{
+"naam": "Château de la Brulôtte",
+"lat": 50.5295,
+"lng": 3.97953,
+"adres": "",
+"website": "https://brulotte.be/",
+"wikidata": "",
+"osm": "way/303526787"
+},
+{
+"naam": "Gravensteen",
+"lat": 51.05718,
+"lng": 3.72075,
+"adres": "Sint-Veerleplein 11",
+"website": "https://historischehuizen.stad.gent/nl/gravensteen",
+"wikidata": "Q1543972",
+"osm": "way/493778720"
+},
+{
+"naam": "Château de Rolley",
+"lat": 50.03782,
+"lng": 5.6824,
+"adres": "Rue de Rolley 9",
+"website": "https://chateauderolley.be",
+"wikidata": "Q130859548",
+"osm": "way/507546065"
+},
+{
+"naam": "Châtelet de Barbençon",
+"lat": 50.22102,
+"lng": 4.28609,
+"adres": "Allée du Château 2",
+"website": "",
+"wikidata": "",
+"osm": "way/548782598"
+},
+{
+"naam": "Kasteelhoeve De Spycker",
+"lat": 51.22666,
+"lng": 3.26922,
+"adres": "Spijkerswegel 13",
+"website": "https://hoevedespijker.be/",
+"wikidata": "",
+"osm": "way/556336961"
+},
+{
+"naam": "Castel de Pont-à-Lesse",
+"lat": 50.22413,
+"lng": 4.91238,
+"adres": "Pont-à-Lesse 36, 5500 Anseremme",
+"website": "https://www.casteldepontalesse.be/",
+"wikidata": "",
+"osm": "way/609499904"
+},
+{
+"naam": "Château-ferme de Pondrôme",
+"lat": 50.09808,
+"lng": 5.01026,
+"adres": "Rue de Wellin 78",
+"website": "https://www.chateaufermedepondrome.be/",
+"wikidata": "",
+"osm": "way/625162683"
+},
+{
+"naam": "Ferme Château de Dourbes",
+"lat": 50.08924,
+"lng": 4.59089,
+"adres": "Rue Auxiliaire 4",
+"website": "https://www.dourbes.com/",
+"wikidata": "",
+"osm": "way/667758900"
+},
+{
+"naam": "Château de Deulin",
+"lat": 50.30284,
+"lng": 5.40104,
+"adres": "Rue du Château 8",
+"website": "https://www.chateaudedeulin.be/",
+"wikidata": "Q3655578",
+"osm": "relation/6967342"
+},
+{
+"naam": "Château d'Herbeumont.",
+"lat": 49.77658,
+"lng": 5.23303,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "relation/8439171"
+},
+{
+"naam": "Château de la Saulinière",
+"lat": 50.62635,
+"lng": 3.39863,
+"adres": "Rue du Saulchoir 50, 7540 Kain",
+"website": "https://chateaudelasauliniere.be",
+"wikidata": "",
+"osm": "way/715693819"
+},
+{
+"naam": "Château de Goyet",
+"lat": 50.44652,
+"lng": 5.00612,
+"adres": "Rue de Mozet 7, 5340 Goyet",
+"website": "https://chateau-goyet.be/fr/hebergement/",
+"wikidata": "",
+"osm": "way/741270453"
+},
+{
+"naam": "Gravenhof",
+"lat": 50.73341,
+"lng": 4.29417,
+"adres": "Alsembergsesteenweg 676",
+"website": "http://www.gravenhof.be/",
+"wikidata": "Q102831794",
+"osm": "way/754611449"
+},
+{
+"naam": "Château de Ramegnies",
+"lat": 50.65091,
+"lng": 3.33924,
+"adres": "Rue Norbert Bouzin 7",
+"website": "",
+"wikidata": "",
+"osm": "way/807725299"
+},
+{
+"naam": "Manoir de Grand-Mont",
+"lat": 50.24627,
+"lng": 5.05845,
+"adres": "Rue Grandmont 39",
+"website": "",
+"wikidata": "",
+"osm": "way/814277367"
+},
+{
+"naam": "Château Beausaint",
+"lat": 50.16933,
+"lng": 5.54945,
+"adres": "Rue du Taillet 3, 6980 Beausaint",
+"website": "https://www.chateaubeausaint.be/",
+"wikidata": "",
+"osm": "way/827889060"
+},
+{
+"naam": "Palais Royal - Koninklijk Paleis",
+"lat": 50.84198,
+"lng": 4.36243,
+"adres": "",
+"website": "https://www.monarchie.be/en/heritage/royal-palace-of-brussels",
+"wikidata": "Q635307",
+"osm": "relation/3299902"
+},
+{
+"naam": "Château de Vignée",
+"lat": 50.15783,
+"lng": 5.07483,
+"adres": "Rue de Montainpré 27-29",
+"website": "https://www.chateaudevignee.be/",
+"wikidata": "",
+"osm": "way/1091789434"
+},
+{
+"naam": "Kasteel van Gaasbeek",
+"lat": 50.79653,
+"lng": 4.19707,
+"adres": "",
+"website": "https://www.kasteelvangaasbeek.be/",
+"wikidata": "Q287806",
+"osm": "way/1160005917"
+},
+{
+"naam": "Château-ferme d'Opprebais",
+"lat": 50.68266,
+"lng": 4.79665,
+"adres": "Place 10",
+"website": "",
+"wikidata": "Q7098651",
+"osm": "way/1235654192"
+},
+{
+"naam": "Château de Walhain",
+"lat": 50.61386,
+"lng": 4.69487,
+"adres": "",
+"website": "",
+"wikidata": "Q2971056",
+"osm": "way/1269147078"
+},
+{
+"naam": "Château-Domaine de Mozet",
+"lat": 50.44149,
+"lng": 4.9829,
+"adres": "Rue du Tronquoy 2, 5340",
+"website": "http://www.mozet.be",
+"wikidata": "",
+"osm": "relation/13344029"
+},
+{
+"naam": "Hof ter Welle",
+"lat": 51.20787,
+"lng": 4.25046,
+"adres": "",
+"website": "",
+"wikidata": "Q63349292",
+"osm": "relation/15900193"
+},
+{
+"naam": "Château de Franchimont",
+"lat": 50.52764,
+"lng": 5.82415,
+"adres": "Allée du Château 17, 4910 Theux",
+"website": "https://chateau-franchimont.be",
+"wikidata": "Q1011789",
+"osm": "relation/17885242"
+},
+{
+"naam": "Centre protestant Tourne-Bride",
+"lat": 50.33445,
+"lng": 4.23107,
+"adres": "Rue Chevesne 95, 6542 Sars-la-Buissière",
+"website": "http://tourne-bride.wifeo.com/",
+"wikidata": "",
+"osm": "way/1375364256"
+},
+{
+"naam": "Château de Lausprelle",
+"lat": 50.36947,
+"lng": 4.52376,
+"adres": "Rue de Moncheret 215",
+"website": "https://chateaudelausprelle.be",
+"wikidata": "",
+"osm": "way/1413331934"
+},
+{
+"naam": "Château Lognay",
+"lat": 50.65736,
+"lng": 5.76295,
+"adres": "Rue Lescours 65",
+"website": "",
+"wikidata": "",
+"osm": "way/1558589881"
+},
+{
+"naam": "Château Cardinal",
+"lat": 50.35263,
+"lng": 5.45763,
+"adres": "Rue des Récollectines 1, 6940 Durbuy",
+"website": "",
+"wikidata": "",
+"osm": "way/1561432756"
+},
+{
+"naam": "Le Château Féodal",
+"lat": 50.1821,
+"lng": 5.57644,
+"adres": "",
+"website": "https://www.chateaudelaroche.be",
+"wikidata": "Q2969578",
+"osm": "relation/17950927"
+},
+{
+"naam": "Citadelle de Dinant",
+"lat": 50.2618,
+"lng": 4.91328,
+"adres": "Citadelle 1, 5500 Dinant",
+"website": "",
+"wikidata": "Q2974385",
+"osm": "relation/1432379"
+}
+]

@@ -1,0 +1,1001 @@
+[
+{
+"naam": "UGC",
+"lat": 51.21837,
+"lng": 4.41753,
+"adres": "",
+"website": "https://www.ugc.be/cinemaAction!execute.action?id=3&page=7",
+"wikidata": "Q37936340",
+"osm": "node/247528899"
+},
+{
+"naam": "Acinapolis",
+"lat": 50.45373,
+"lng": 4.87371,
+"adres": "Rue de la Gare Fleurie 16, 5100 Jambes",
+"website": "",
+"wikidata": "",
+"osm": "node/299392166"
+},
+{
+"naam": "Le Parc",
+"lat": 50.64617,
+"lng": 5.60277,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/333751183"
+},
+{
+"naam": "Cinéma Nova",
+"lat": 50.84834,
+"lng": 4.35609,
+"adres": "",
+"website": "https://www.nova-cinema.org/",
+"wikidata": "Q2364244",
+"osm": "node/350654302"
+},
+{
+"naam": "Ciné Centre",
+"lat": 50.71172,
+"lng": 4.52099,
+"adres": "",
+"website": "http://lightsinthecity.be/rixensart/",
+"wikidata": "Q37951712",
+"osm": "node/389938252"
+},
+{
+"naam": "Imagix Mons",
+"lat": 50.46161,
+"lng": 3.93568,
+"adres": "Boulevard André Delvaux 1",
+"website": "",
+"wikidata": "Q37951660",
+"osm": "node/451616217"
+},
+{
+"naam": "Lumière",
+"lat": 51.21037,
+"lng": 3.22141,
+"adres": "Sint-Jakobsstraat 36, Brugge",
+"website": "https://lumiere-brugge.be/",
+"wikidata": "Q37940653",
+"osm": "node/471848434"
+},
+{
+"naam": "Sphinx",
+"lat": 51.05373,
+"lng": 3.7216,
+"adres": "Sint-Michielshelling 3",
+"website": "https://www.sphinx-cinema.be/",
+"wikidata": "Q37940563",
+"osm": "node/602681357"
+},
+{
+"naam": "Cinema ZED - STUK",
+"lat": 50.8738,
+"lng": 4.6991,
+"adres": "Naamsestraat",
+"website": "https://www.cinemazed.be",
+"wikidata": "Q13468209",
+"osm": "node/659808356"
+},
+{
+"naam": "Caméo",
+"lat": 50.44196,
+"lng": 4.60813,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/671562781"
+},
+{
+"naam": "Pathé",
+"lat": 50.98178,
+"lng": 5.49173,
+"adres": "",
+"website": "https://www.pathe.be/nl/bioscopen/cinema-pathe-genk",
+"wikidata": "Q37943021",
+"osm": "node/718769250"
+},
+{
+"naam": "Plaza Arlon",
+"lat": 49.68514,
+"lng": 5.81324,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/851200777"
+},
+{
+"naam": "UGC cinema's",
+"lat": 51.23181,
+"lng": 5.30827,
+"adres": "Adelbergpark 2, 3920 Lommel",
+"website": "https://www.ugc.be/lommel",
+"wikidata": "",
+"osm": "node/961464665"
+},
+{
+"naam": "Studio Rubens",
+"lat": 51.21589,
+"lng": 4.32915,
+"adres": "",
+"website": "",
+"wikidata": "Q37951891",
+"osm": "node/994795370"
+},
+{
+"naam": "Cartoon's",
+"lat": 51.22154,
+"lng": 4.39804,
+"adres": "Kaasstraat 4-6, 2000",
+"website": "https://cinemacartoons.be",
+"wikidata": "Q23374687",
+"osm": "node/1087916196"
+},
+{
+"naam": "Cinema",
+"lat": 50.62495,
+"lng": 6.03138,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1100567191"
+},
+{
+"naam": "corso",
+"lat": 50.27998,
+"lng": 6.12971,
+"adres": "Bahnhofstraße 14",
+"website": "",
+"wikidata": "",
+"osm": "node/1131381442"
+},
+{
+"naam": "Ciné-Chaplin",
+"lat": 50.07604,
+"lng": 4.54798,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1189484466"
+},
+{
+"naam": "Plaza Arthouse Cinema",
+"lat": 50.45533,
+"lng": 3.95344,
+"adres": "Rue de Nimy 12",
+"website": "",
+"wikidata": "Q3392146",
+"osm": "node/1261448214"
+},
+{
+"naam": "UGC",
+"lat": 51.31651,
+"lng": 4.95132,
+"adres": "Graatakker 99, 2300 Turnhout",
+"website": "https://www.ugc.be/cinema.html?id=5",
+"wikidata": "Q37951810",
+"osm": "node/1312811591"
+},
+{
+"naam": "Cinéma Palace",
+"lat": 50.64054,
+"lng": 5.57004,
+"adres": "",
+"website": "",
+"wikidata": "Q37939035",
+"osm": "node/1314990065"
+},
+{
+"naam": "Budascoop",
+"lat": 50.83046,
+"lng": 3.2648,
+"adres": "",
+"website": "",
+"wikidata": "Q2536765",
+"osm": "node/1463890655"
+},
+{
+"naam": "Scala",
+"lat": 50.40636,
+"lng": 6.25774,
+"adres": "Fliederweg 2, 4760 Büllingen",
+"website": "",
+"wikidata": "",
+"osm": "node/1565040167"
+},
+{
+"naam": "Feestpaleis",
+"lat": 50.93785,
+"lng": 4.03212,
+"adres": "",
+"website": "",
+"wikidata": "Q37935484",
+"osm": "node/1629902699"
+},
+{
+"naam": "Cinés Wellington",
+"lat": 50.71679,
+"lng": 4.39903,
+"adres": "Chaussée de Bruxelles 165",
+"website": "https://www.cineswellington.com/",
+"wikidata": "Q37951864",
+"osm": "node/1639224239"
+},
+{
+"naam": "Kinepolis Leuven",
+"lat": 50.88133,
+"lng": 4.71186,
+"adres": "Bondgenotenlaan 145-149, 3000 Leuven",
+"website": "",
+"wikidata": "Q37937146",
+"osm": "node/1673813388"
+},
+{
+"naam": "Caméo",
+"lat": 50.46671,
+"lng": 4.86375,
+"adres": "Rue des Carmes 49, 5000 Namur",
+"website": "https://www.grignoux.be/",
+"wikidata": "Q134941733",
+"osm": "node/1828370054"
+},
+{
+"naam": "Le Foyer",
+"lat": 49.72317,
+"lng": 5.61841,
+"adres": "Place Saint-Étienne 6, 6723 Habay-la-Vieille",
+"website": "https://www.cinelefoyer.net",
+"wikidata": "Q37943043",
+"osm": "node/1915842086"
+},
+{
+"naam": "Cinéma communal",
+"lat": 50.39608,
+"lng": 3.78015,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2318883453"
+},
+{
+"naam": "Cinéma Les Variétés",
+"lat": 50.69848,
+"lng": 5.25901,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2447176691"
+},
+{
+"naam": "UGC Toison d'Or",
+"lat": 50.83779,
+"lng": 4.36103,
+"adres": "",
+"website": "https://www.ugc.be/cinema.html?id=1",
+"wikidata": "",
+"osm": "node/2460607991"
+},
+{
+"naam": "Cine Paris",
+"lat": 50.85327,
+"lng": 4.35498,
+"adres": "",
+"website": "",
+"wikidata": "Q37980271",
+"osm": "node/2620469593"
+},
+{
+"naam": "Cinéma Galeries",
+"lat": 50.8475,
+"lng": 4.35453,
+"adres": "",
+"website": "https://www.galeries.be",
+"wikidata": "Q2973104",
+"osm": "node/3118693270"
+},
+{
+"naam": "Ciné Espace",
+"lat": 49.68518,
+"lng": 5.81325,
+"adres": "Rue de Diekirch, 6700 Arlon",
+"website": "https://www.cine-espace.be/",
+"wikidata": "Q37942607",
+"osm": "node/3419411156"
+},
+{
+"naam": "Moviemills",
+"lat": 50.43194,
+"lng": 6.02797,
+"adres": "Avenue de la Libération 1a",
+"website": "",
+"wikidata": "",
+"osm": "node/3826097358"
+},
+{
+"naam": "CINEMATEK",
+"lat": 50.8441,
+"lng": 4.36014,
+"adres": "",
+"website": "https://cinematek.be",
+"wikidata": "Q2419294",
+"osm": "node/3860518453"
+},
+{
+"naam": "Cinéma Aventure",
+"lat": 50.84836,
+"lng": 4.35284,
+"adres": "",
+"website": "https://www.cinema-aventure.be/",
+"wikidata": "Q37980119",
+"osm": "node/3886068595"
+},
+{
+"naam": "Centre Culturel d'Amay",
+"lat": 50.54883,
+"lng": 5.31715,
+"adres": "Rue Entre-Deux-Tours 3, 4540 Amay",
+"website": "http://www.ccamay.be/",
+"wikidata": "",
+"osm": "node/3992901957"
+},
+{
+"naam": "Filmhuis Klappei",
+"lat": 51.22115,
+"lng": 4.42907,
+"adres": "",
+"website": "https://www.klappei.be",
+"wikidata": "",
+"osm": "node/4666184981"
+},
+{
+"naam": "Pathé Louvain-la-Neuve",
+"lat": 50.66912,
+"lng": 4.61153,
+"adres": "Grand Place 55",
+"website": "https://www.pathe.be/fr/cinemas/cinema-pathe-louvain-la-neuve",
+"wikidata": "",
+"osm": "node/4874240440"
+},
+{
+"naam": "Cinema Lumière",
+"lat": 51.20906,
+"lng": 4.38772,
+"adres": "Waalsekaai 47",
+"website": "https://www.lumiere-antwerpen.be",
+"wikidata": "",
+"osm": "node/5118534122"
+},
+{
+"naam": "Walkino",
+"lat": 51.14222,
+"lng": 5.59615,
+"adres": "",
+"website": "",
+"wikidata": "Q37942660",
+"osm": "node/5443248687"
+},
+{
+"naam": "The Roxy Theatre",
+"lat": 51.05723,
+"lng": 5.27236,
+"adres": "Pieter Vanhoudtstraat 39, 3582 Beringen",
+"website": "https://theroxytheatre.be/",
+"wikidata": "Q37942362",
+"osm": "node/5809027379"
+},
+{
+"naam": "Ciné SHAPE",
+"lat": 50.50458,
+"lng": 3.97499,
+"adres": "",
+"website": "",
+"wikidata": "Q37941577",
+"osm": "node/6481595958"
+},
+{
+"naam": "Sexy World",
+"lat": 51.05643,
+"lng": 3.74204,
+"adres": "",
+"website": "https://www.sexy-world.be/",
+"wikidata": "",
+"osm": "node/6613025400"
+},
+{
+"naam": "Nos Loisirs",
+"lat": 49.55451,
+"lng": 5.53309,
+"adres": "",
+"website": "https://www.cinepatria.be",
+"wikidata": "",
+"osm": "node/8146857418"
+},
+{
+"naam": "Ciné Patria",
+"lat": 49.56804,
+"lng": 5.53377,
+"adres": "",
+"website": "https://www.cinepatria.be",
+"wikidata": "Q37951839",
+"osm": "node/8184277805"
+},
+{
+"naam": "Le Forum",
+"lat": 50.60801,
+"lng": 3.38006,
+"adres": "",
+"website": "https://www.cinenews.be/fr/cinema/forum-tournai/",
+"wikidata": "",
+"osm": "node/8569648785"
+},
+{
+"naam": "Bioscoop Cinema Cameo",
+"lat": 50.81255,
+"lng": 5.18724,
+"adres": "",
+"website": "https://www.cameo.be",
+"wikidata": "",
+"osm": "node/8602982770"
+},
+{
+"naam": "Cinema Lumière",
+"lat": 51.03011,
+"lng": 4.48196,
+"adres": "Frederik de Merodestraat 28, 2800 Mechelen",
+"website": "https://lumiere-mechelen.be/",
+"wikidata": "",
+"osm": "node/9160452317"
+},
+{
+"naam": "ArtCinema OFFoff",
+"lat": 51.05897,
+"lng": 3.72212,
+"adres": "Lange Steenstraat 14",
+"website": "https://offoff.be/",
+"wikidata": "",
+"osm": "node/9208730518"
+},
+{
+"naam": "RITCS",
+"lat": 50.85022,
+"lng": 4.34595,
+"adres": "",
+"website": "https://www.cinemaritcs.be/",
+"wikidata": "",
+"osm": "node/9666181075"
+},
+{
+"naam": "Hoff Open Air Cinema",
+"lat": 51.06808,
+"lng": 3.72263,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10139550221"
+},
+{
+"naam": "Kinograph",
+"lat": 50.82678,
+"lng": 4.3729,
+"adres": "",
+"website": "https://kinograph.brussels",
+"wikidata": "Q109943620",
+"osm": "node/10564757836"
+},
+{
+"naam": "Club 3000",
+"lat": 50.83942,
+"lng": 4.33951,
+"adres": "",
+"website": "",
+"wikidata": "Q37995277",
+"osm": "node/10859987534"
+},
+{
+"naam": "KASKcinema",
+"lat": 51.04459,
+"lng": 3.71481,
+"adres": "Godshuizenlaan 4, 9000 Gent",
+"website": "https://www.kaskcinema.be/",
+"wikidata": "",
+"osm": "node/11018735448"
+},
+{
+"naam": "Cinéma Stuart",
+"lat": 50.47512,
+"lng": 4.18618,
+"adres": "Rue Sylvain Guyaux 16, 7100 La Louvière",
+"website": "https://www.cinemastuart.be/",
+"wikidata": "",
+"osm": "node/11032712801"
+},
+{
+"naam": "Salle de Projection",
+"lat": 50.5394,
+"lng": 5.7491,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11508137841"
+},
+{
+"naam": "Cinema Walburg",
+"lat": 51.25178,
+"lng": 5.54749,
+"adres": "Kerkstraat 28, 3930 Hamont-Achel",
+"website": "",
+"wikidata": "",
+"osm": "node/11513565213"
+},
+{
+"naam": "Plaza",
+"lat": 50.26653,
+"lng": 5.44805,
+"adres": "Rue Simon 14, 6990 Hotton",
+"website": "",
+"wikidata": "Q37943068",
+"osm": "node/12161593138"
+},
+{
+"naam": "Cine Mangiare",
+"lat": 51.06161,
+"lng": 3.70164,
+"adres": "",
+"website": "https://www.cinemangiare.be/",
+"wikidata": "",
+"osm": "node/12464992390"
+},
+{
+"naam": "Le Stockel",
+"lat": 50.84105,
+"lng": 4.46581,
+"adres": "",
+"website": "https://lightsinthecity.be/",
+"wikidata": "Q37982707",
+"osm": "node/12501798460"
+},
+{
+"naam": "Cine-Aalst Palace",
+"lat": 50.93889,
+"lng": 4.03217,
+"adres": "",
+"website": "https://www.cine-aalst.be/",
+"wikidata": "",
+"osm": "node/13348896935"
+},
+{
+"naam": "Cinemaximiliaan",
+"lat": 50.84836,
+"lng": 4.32966,
+"adres": "",
+"website": "https://cinemaximiliaan.org/",
+"wikidata": "Q112964606",
+"osm": "node/13587465013"
+},
+{
+"naam": "Le Totem",
+"lat": 49.92647,
+"lng": 5.38325,
+"adres": "",
+"website": "https://cinema.letotem.be/",
+"wikidata": "",
+"osm": "node/13669869265"
+},
+{
+"naam": "Studio Skoop",
+"lat": 51.04878,
+"lng": 3.73391,
+"adres": "Sint-Annaplein 63, 9000",
+"website": "https://www.studioskoop.be/",
+"wikidata": "Q37940575",
+"osm": "node/13990309901"
+},
+{
+"naam": "Ciné4",
+"lat": 50.59765,
+"lng": 4.32176,
+"adres": "",
+"website": "https://www.cine4.be/",
+"wikidata": "",
+"osm": "node/14365439903"
+},
+{
+"naam": "UGC Cinema'S Antwerpen",
+"lat": 51.21836,
+"lng": 4.41754,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/14416866901"
+},
+{
+"naam": "Kinepolis",
+"lat": 50.92972,
+"lng": 5.36881,
+"adres": "Via Media 1",
+"website": "https://kinepolis.com/be-nl/",
+"wikidata": "",
+"osm": "way/23586877"
+},
+{
+"naam": "Kinepolis",
+"lat": 50.89568,
+"lng": 4.33771,
+"adres": "Boulevard du Centenaire - Eeuwfeestlaan 20",
+"website": "",
+"wikidata": "",
+"osm": "way/24391892"
+},
+{
+"naam": "Kinepolis",
+"lat": 50.67024,
+"lng": 5.5547,
+"adres": "",
+"website": "",
+"wikidata": "Q37938992",
+"osm": "way/28663752"
+},
+{
+"naam": "Imagibraine",
+"lat": 50.66859,
+"lng": 4.37856,
+"adres": "Boulevard de France 1A",
+"website": "https://kinepolis.be",
+"wikidata": "",
+"osm": "way/29310267"
+},
+{
+"naam": "Cinéma Sauvenière",
+"lat": 50.64342,
+"lng": 5.5685,
+"adres": "",
+"website": "",
+"wikidata": "Q3226937",
+"osm": "way/37607245"
+},
+{
+"naam": "Churchill",
+"lat": 50.64125,
+"lng": 5.57006,
+"adres": "Rue du Mouton Blanc 20, 4000 Liège",
+"website": "",
+"wikidata": "Q37938939",
+"osm": "way/37607246"
+},
+{
+"naam": "UGC Cinema's Mechelen",
+"lat": 51.02555,
+"lng": 4.49802,
+"adres": "Spuibeekstraat 5;7",
+"website": "https://www.ugc.be/cinema.html?id=4",
+"wikidata": "Q37951644",
+"osm": "way/45824968"
+},
+{
+"naam": "Kinepolis",
+"lat": 51.22302,
+"lng": 2.89674,
+"adres": "Koningin Astridlaan 12, 8400 Oostende",
+"website": "https://kinepolis.be/nl/bioscopen/kinepolis-oostende/info/",
+"wikidata": "Q37937658",
+"osm": "way/57687894"
+},
+{
+"naam": "Kinepolis Kortrijk",
+"lat": 50.8056,
+"lng": 3.27526,
+"adres": "President Kennedylaan 100, 8500 Kortrijk",
+"website": "https://kinepolis.be/nl/bioscopen/kinepolis-kortrijk/info/",
+"wikidata": "Q37938660",
+"osm": "way/88351246"
+},
+{
+"naam": "Kinepolis",
+"lat": 51.17948,
+"lng": 3.20212,
+"adres": "Koning Albert I-laan 200, 8200 Sint-Michiels",
+"website": "https://kinepolis.be/nl/theaters/kinepolis-brugge",
+"wikidata": "Q37940667",
+"osm": "way/92035675"
+},
+{
+"naam": "Cityscoop Roeselare",
+"lat": 50.94628,
+"lng": 3.13036,
+"adres": "Gasstraat 25, 8800",
+"website": "",
+"wikidata": "Q37951719",
+"osm": "way/131396049"
+},
+{
+"naam": "Cinéma Vendôme",
+"lat": 50.83747,
+"lng": 4.36292,
+"adres": "",
+"website": "http://www.cinema-vendome.be/",
+"wikidata": "Q37994468",
+"osm": "way/139078530"
+},
+{
+"naam": "Varietes",
+"lat": 51.13296,
+"lng": 4.56838,
+"adres": "Antwerpsestraat 48, 2500 Lier",
+"website": "",
+"wikidata": "",
+"osm": "way/140032217"
+},
+{
+"naam": "Studio Geel",
+"lat": 51.16085,
+"lng": 4.98548,
+"adres": "Werft 30",
+"website": "https://studio-geel.be",
+"wikidata": "",
+"osm": "way/142890291"
+},
+{
+"naam": "Imagix Tournai",
+"lat": 50.61505,
+"lng": 3.38568,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/146256326"
+},
+{
+"naam": "Cinépointcom Marche",
+"lat": 50.22986,
+"lng": 5.34239,
+"adres": "Rue Notre-Dame de Grâces 2, 6900 Marche-en-Famenne",
+"website": "",
+"wikidata": "Q37951628",
+"osm": "way/158026120"
+},
+{
+"naam": "Kinepolis Antwerpen",
+"lat": 51.24578,
+"lng": 4.41644,
+"adres": "Groenendaallaan 394, 2030 Antwerpen",
+"website": "https://kinepolis.be/nl/bioscopen/kinepolis-antwerpen",
+"wikidata": "Q1890782",
+"osm": "way/164083888"
+},
+{
+"naam": "UGC Cinema’s Aarschot",
+"lat": 50.98233,
+"lng": 4.83994,
+"adres": "Demervallei 4, 3200 Aarschot",
+"website": "https://www.ugc.be/cinema.html?id=6",
+"wikidata": "Q37935526",
+"osm": "way/184906704"
+},
+{
+"naam": "Kinepolis Gent",
+"lat": 51.04072,
+"lng": 3.73055,
+"adres": "Ter Platen 12, 9000 Gent",
+"website": "https://www.kinepolis.be/nl/bioscopen/kinepolis-gent/info/",
+"wikidata": "Q37940529",
+"osm": "way/210985926"
+},
+{
+"naam": "UGC De Brouckère",
+"lat": 50.85178,
+"lng": 4.35201,
+"adres": "",
+"website": "https://www.ugc.be/cinema.html?id=2",
+"wikidata": "Q3547186",
+"osm": "way/243559712"
+},
+{
+"naam": "Cinema Koksijde",
+"lat": 51.11125,
+"lng": 2.62907,
+"adres": "Ter Duinenlaan 51, 8670 Koksijde",
+"website": "https://cinemakoksijde.be/nl",
+"wikidata": "Q37951472",
+"osm": "way/255027240"
+},
+{
+"naam": "Ciné Versailles",
+"lat": 50.39281,
+"lng": 5.92922,
+"adres": "Rue Hottonruy 3",
+"website": "https://www.cineversailles.be/",
+"wikidata": "",
+"osm": "way/323665741"
+},
+{
+"naam": "Cinéma l'Etoile",
+"lat": 50.72488,
+"lng": 4.86801,
+"adres": "Grand'Place 40, 1370 Jodoigne",
+"website": "https://lightsinthecity.be/jodoigne/",
+"wikidata": "",
+"osm": "way/474025034"
+},
+{
+"naam": "Ciné Le Parc",
+"lat": 50.40808,
+"lng": 4.44645,
+"adres": "Rue de Montigny 56;58, 6000 Charleroi",
+"website": "",
+"wikidata": "Q37940160",
+"osm": "way/474357352"
+},
+{
+"naam": "Quai 10",
+"lat": 50.40625,
+"lng": 4.441,
+"adres": "Quai Arthur Rimbaud 10, 6000 Charleroi",
+"website": "https://www.quai10.be",
+"wikidata": "",
+"osm": "way/474357353"
+},
+{
+"naam": "Cinema ZED - Vesalius",
+"lat": 50.87501,
+"lng": 4.70831,
+"adres": "Andreas Vesaliusstraat 9C, 3000 Leuven",
+"website": "https://www.cinemazed.be",
+"wikidata": "Q64485821",
+"osm": "way/535160619"
+},
+{
+"naam": "Cinéma de Gedinne",
+"lat": 49.97877,
+"lng": 4.93677,
+"adres": "Rue de la Croisette 11, 5575 Gedinne",
+"website": "https://www.cine-gedinne.be",
+"wikidata": "",
+"osm": "way/612158412"
+},
+{
+"naam": "Atrium57 - Centre Culturel",
+"lat": 50.56353,
+"lng": 4.6934,
+"adres": "Rue du Moulin 55, 5030 Gembloux",
+"website": "https://atrium57.be",
+"wikidata": "",
+"osm": "way/620890440"
+},
+{
+"naam": "Pathé cinéma",
+"lat": 50.59322,
+"lng": 5.84806,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/654484005"
+},
+{
+"naam": "Cinema Rio",
+"lat": 51.27174,
+"lng": 3.03553,
+"adres": "Monicastraat 11, 8420 De Haan",
+"website": "https://cinemario.be/",
+"wikidata": "Q37942925",
+"osm": "way/675711261"
+},
+{
+"naam": "Cinema Victoria",
+"lat": 50.97902,
+"lng": 5.49025,
+"adres": "Vennestraat 114, 3600 Genk",
+"website": "",
+"wikidata": "",
+"osm": "way/854991504"
+},
+{
+"naam": "Cinema Focus",
+"lat": 50.77648,
+"lng": 3.8866,
+"adres": "Zonnebloemstraat 7",
+"website": "",
+"wikidata": "Q37943028",
+"osm": "way/901088419"
+},
+{
+"naam": "Cinéma For&ver - Bioscoop For&ver",
+"lat": 50.74239,
+"lng": 3.20453,
+"adres": "Rue de la Marlière 27-31",
+"website": "https://www.cinemaforever.be",
+"wikidata": "",
+"osm": "way/930760918"
+},
+{
+"naam": "Netwerk Aalst",
+"lat": 50.94221,
+"lng": 4.04263,
+"adres": "Houtkaai 15, Aalst",
+"website": "https://www.netwerkaalst.be/",
+"wikidata": "",
+"osm": "way/944964709"
+},
+{
+"naam": "Cinema Central",
+"lat": 50.8369,
+"lng": 4.01985,
+"adres": "Lavendelstraat 25, 9400 Ninove",
+"website": "https://cinemacentral.be/",
+"wikidata": "Q37951688",
+"osm": "way/1037220761"
+},
+{
+"naam": "Imagix",
+"lat": 50.52308,
+"lng": 5.24102,
+"adres": "Avenue Delchambre 8, 4500 Huy",
+"website": "",
+"wikidata": "",
+"osm": "way/1157860552"
+},
+{
+"naam": "Cinema Albert",
+"lat": 51.01868,
+"lng": 4.1113,
+"adres": "Sint-Gillislaan 90",
+"website": "https://www.cinema-albert.be/",
+"wikidata": "",
+"osm": "way/1231354508"
+},
+{
+"naam": "Pathé",
+"lat": 51.17227,
+"lng": 4.14736,
+"adres": "",
+"website": "https://www.pathe.be/nl/bioscopen/cinema-pathe-sint-niklaas",
+"wikidata": "",
+"osm": "way/1247354432"
+},
+{
+"naam": "Bouillon-Cine",
+"lat": 49.79521,
+"lng": 5.06801,
+"adres": "Rue du Nord 1",
+"website": "https://www.bouilloncine.be",
+"wikidata": "",
+"osm": "way/1298755602"
+},
+{
+"naam": "Pathé Charleroi",
+"lat": 50.41901,
+"lng": 4.4596,
+"adres": "Grand'Rue 141",
+"website": "https://www.pathe.be/fr/cinemas/ville/charleroi",
+"wikidata": "",
+"osm": "way/1315679461"
+},
+{
+"naam": "L'Écran",
+"lat": 50.63111,
+"lng": 3.77502,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1318333396"
+},
+{
+"naam": "Palace",
+"lat": 50.84792,
+"lng": 4.34827,
+"adres": "",
+"website": "https://cinema-palace.be",
+"wikidata": "Q3225153",
+"osm": "way/1334658369"
+},
+{
+"naam": "Pathé",
+"lat": 51.00097,
+"lng": 5.70601,
+"adres": "Zetellaan 72-74, Maasmechelen",
+"website": "https://www.pathe.be/nl/bioscopen/cinema-pathe-maasmechelen",
+"wikidata": "Q37951612",
+"osm": "way/1454003160"
+}
+]

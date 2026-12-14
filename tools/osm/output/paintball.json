@@ -1,0 +1,218 @@
+[
+{
+"naam": "Paintball Sniper Zone",
+"lat": 50.43731,
+"lng": 6.07926,
+"adres": "Route du Barrage",
+"website": "https://www.sniper-zone.be",
+"wikidata": "",
+"osm": "node/3120690886"
+},
+{
+"naam": "Paintball experience",
+"lat": 50.25779,
+"lng": 4.95914,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3957876056"
+},
+{
+"naam": "Land'ventures",
+"lat": 50.45169,
+"lng": 4.99201,
+"adres": "",
+"website": "https://www.landventures.be/",
+"wikidata": "",
+"osm": "node/4018231334"
+},
+{
+"naam": "Gaume Paintball",
+"lat": 49.62108,
+"lng": 5.69904,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5072136252"
+},
+{
+"naam": "Paintball.be",
+"lat": 50.64983,
+"lng": 5.62537,
+"adres": "Rue du Gay Village 12b, 4020 Bressoux",
+"website": "",
+"wikidata": "",
+"osm": "node/6879581509"
+},
+{
+"naam": "Paintball Valley",
+"lat": 50.8063,
+"lng": 3.33782,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1340811468"
+},
+{
+"naam": "Paint Ball Nivelles",
+"lat": 50.60371,
+"lng": 4.31153,
+"adres": "Chemin de Grambais 2, 1410 Nivelles",
+"website": "https://www.paintball.be/",
+"wikidata": "",
+"osm": "node/9289721764"
+},
+{
+"naam": "Paintball Oostkamp",
+"lat": 51.15335,
+"lng": 3.24512,
+"adres": "Stationsstraat 150, 8020 Oostkamp",
+"website": "",
+"wikidata": "",
+"osm": "node/10705197055"
+},
+{
+"naam": "Paintball Fauvillers",
+"lat": 49.85246,
+"lng": 5.68292,
+"adres": "",
+"website": "http://paintball-fauvillers.be",
+"wikidata": "",
+"osm": "node/10887131341"
+},
+{
+"naam": "EVA",
+"lat": 50.60184,
+"lng": 5.34734,
+"adres": "Chaussée verte 96",
+"website": "https://www.eva.gg",
+"wikidata": "",
+"osm": "node/11104920093"
+},
+{
+"naam": "Paint Ball Area",
+"lat": 49.95455,
+"lng": 5.21534,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/151882514"
+},
+{
+"naam": "Paintball Happening",
+"lat": 51.12451,
+"lng": 5.26181,
+"adres": "Romain Defeuterstraat 36, 3970 Leopoldsburg",
+"website": "https://paintballhappening.be/",
+"wikidata": "",
+"osm": "way/223029220"
+},
+{
+"naam": "Play City Paintball",
+"lat": 50.94751,
+"lng": 5.51207,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/236868769"
+},
+{
+"naam": "Paintbalzone",
+"lat": 51.03407,
+"lng": 5.42674,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/256245603"
+},
+{
+"naam": "Paintbalzone",
+"lat": 51.03412,
+"lng": 5.4265,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/256245603"
+},
+{
+"naam": "Paintball Battlefield",
+"lat": 50.99827,
+"lng": 3.1182,
+"adres": "",
+"website": "https://www.paintballbattlefield.be/",
+"wikidata": "",
+"osm": "way/317681069"
+},
+{
+"naam": "BOMM Paintball",
+"lat": 50.99186,
+"lng": 5.69969,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/612085697"
+},
+{
+"naam": "Agimont Adventure",
+"lat": 50.1643,
+"lng": 4.78896,
+"adres": "Rue de Vodelée 1",
+"website": "https://agimont.be/",
+"wikidata": "",
+"osm": "way/743626402"
+},
+{
+"naam": "Paintball de Jallet",
+"lat": 50.44696,
+"lng": 5.1962,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1026218060"
+},
+{
+"naam": "Paintball BW",
+"lat": 50.65652,
+"lng": 4.65857,
+"adres": "",
+"website": "https://www.paintball-bw.be",
+"wikidata": "",
+"osm": "way/1070552234"
+},
+{
+"naam": "Paintball Kattenbroek",
+"lat": 51.14999,
+"lng": 4.4242,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1254192642"
+},
+{
+"naam": "Fireball Paintball",
+"lat": 50.50943,
+"lng": 4.88529,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1266203651"
+},
+{
+"naam": "Paintball BW",
+"lat": 50.6564,
+"lng": 4.65836,
+"adres": "",
+"website": "https://www.paintball-bw.be",
+"wikidata": "",
+"osm": "way/1070552234"
+},
+{
+"naam": "Sniper Zone",
+"lat": 50.43542,
+"lng": 6.07912,
+"adres": "",
+"website": "https://www.sniper-zone.be/",
+"wikidata": "",
+"osm": "way/1352877789"
+}
+]

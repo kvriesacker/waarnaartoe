@@ -1,0 +1,992 @@
+[
+{
+"naam": "Parcours 'La Marache'",
+"lat": 50.6915,
+"lng": 4.45268,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/405143030"
+},
+{
+"naam": "Parcours 'Le Lion'",
+"lat": 50.69348,
+"lng": 4.44105,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/405144629"
+},
+{
+"naam": "Parcours 'Le Bois Héros'",
+"lat": 50.69003,
+"lng": 4.44495,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/405144932"
+},
+{
+"naam": "Taxa Golf",
+"lat": 51.30375,
+"lng": 4.93541,
+"adres": "Steenweg op Tielen 43",
+"website": "https://taxagolf.be/",
+"wikidata": "",
+"osm": "node/676854298"
+},
+{
+"naam": "Green Valley Boerengolf",
+"lat": 50.7511,
+"lng": 5.8652,
+"adres": "Varnstraat 13, 3793 Voeren",
+"website": "https://www.greenvalley.be/",
+"wikidata": "",
+"osm": "node/12097635842"
+},
+{
+"naam": "Golf de Rigenée",
+"lat": 50.56319,
+"lng": 4.52215,
+"adres": "",
+"website": "",
+"wikidata": "Q2048762",
+"osm": "way/13887373"
+},
+{
+"naam": "Golf La Bruyère",
+"lat": 50.54515,
+"lng": 4.50072,
+"adres": "Rue de Jumerée 1, 1495 Sart-Dames-Avelines",
+"website": "",
+"wikidata": "",
+"osm": "way/14330830"
+},
+{
+"naam": "Drie Eycken",
+"lat": 51.15237,
+"lng": 4.41414,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/22921640"
+},
+{
+"naam": "Cleydael Golf en Country Club",
+"lat": 51.14168,
+"lng": 4.35881,
+"adres": "",
+"website": "https://cleydael.be/",
+"wikidata": "",
+"osm": "way/22976831"
+},
+{
+"naam": "Brasschaat Open Golf & Country Club",
+"lat": 51.29392,
+"lng": 4.51864,
+"adres": "Miksebaan 248, 2930 Brasschaat",
+"website": "https://brasschaatgolf.be/en",
+"wikidata": "",
+"osm": "way/23126488"
+},
+{
+"naam": "Golf de Sept-Fontaines",
+"lat": 50.71886,
+"lng": 4.33995,
+"adres": "Chaussée d'Alsemberg - Eigenbrakelse Steenweg 1021",
+"website": "https://www.golf7fontaines.be/",
+"wikidata": "Q1830155",
+"osm": "way/23192237"
+},
+{
+"naam": "Golf de l'Empereur",
+"lat": 50.63602,
+"lng": 4.474,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/23237129"
+},
+{
+"naam": "Golf d'Hulencourt",
+"lat": 50.63506,
+"lng": 4.39156,
+"adres": "",
+"website": "",
+"wikidata": "Q2372472",
+"osm": "way/23299382"
+},
+{
+"naam": "Royal Waterloo Golf Club",
+"lat": 50.69462,
+"lng": 4.44497,
+"adres": "",
+"website": "",
+"wikidata": "Q932873",
+"osm": "way/23441367"
+},
+{
+"naam": "Royal Antwerp Golf Club",
+"lat": 51.34017,
+"lng": 4.46993,
+"adres": "Torenlei 1A, 2950",
+"website": "https://www.ragc.be",
+"wikidata": "",
+"osm": "way/23521878"
+},
+{
+"naam": "Royal Amicale Anderlecht Golf Club",
+"lat": 50.8229,
+"lng": 4.26572,
+"adres": "",
+"website": "https://www.golf-anderlecht.com/",
+"wikidata": "Q2034179",
+"osm": "way/23609680"
+},
+{
+"naam": "Prairie à l'avion",
+"lat": 50.68336,
+"lng": 4.61174,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/24637883"
+},
+{
+"naam": "Golfclub Beveren",
+"lat": 51.26034,
+"lng": 4.28333,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/25211613"
+},
+{
+"naam": "Golf Château de la Tournette",
+"lat": 50.6246,
+"lng": 4.29477,
+"adres": "",
+"website": "",
+"wikidata": "Q2602922",
+"osm": "way/27416448"
+},
+{
+"naam": "Golf Club de Pierpont",
+"lat": 50.55447,
+"lng": 4.43786,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/27667955"
+},
+{
+"naam": "Brabantse Golf",
+"lat": 50.91617,
+"lng": 4.467,
+"adres": "",
+"website": "https://www.brabantsegolf.be/",
+"wikidata": "",
+"osm": "way/29063843"
+},
+{
+"naam": "Royal Golf Club of Belgium",
+"lat": 50.81533,
+"lng": 4.49067,
+"adres": "",
+"website": "",
+"wikidata": "Q2236392",
+"osm": "way/30626698"
+},
+{
+"naam": "Brabantse Golf - Putting",
+"lat": 50.91411,
+"lng": 4.47414,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/31096328"
+},
+{
+"naam": "Golf du Château de la Bawette",
+"lat": 50.72946,
+"lng": 4.60132,
+"adres": "",
+"website": "",
+"wikidata": "Q2846622",
+"osm": "way/31265560"
+},
+{
+"naam": "Parcours Arenberg",
+"lat": 50.68378,
+"lng": 4.04401,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/32237231"
+},
+{
+"naam": "The National",
+"lat": 50.84208,
+"lng": 4.5198,
+"adres": "",
+"website": "",
+"wikidata": "Q30742631",
+"osm": "way/32429915"
+},
+{
+"naam": "Golf Club Steenpoel",
+"lat": 50.84165,
+"lng": 4.24723,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/32430346"
+},
+{
+"naam": "Golf Park Tervuren",
+"lat": 50.82007,
+"lng": 4.53652,
+"adres": "Hertswegenstraat 59, 3080 Tervuren",
+"website": "https://www.golfparktervuren.be/",
+"wikidata": "",
+"osm": "way/32430431"
+},
+{
+"naam": "Golf du Bercuit",
+"lat": 50.72122,
+"lng": 4.67623,
+"adres": "",
+"website": "",
+"wikidata": "Q2492208",
+"osm": "way/32431615"
+},
+{
+"naam": "Brussels Golf Club",
+"lat": 50.79421,
+"lng": 4.39556,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/32493420"
+},
+{
+"naam": "Royal Latem Golf Club",
+"lat": 51.01622,
+"lng": 3.61852,
+"adres": "",
+"website": "",
+"wikidata": "Q3445974",
+"osm": "way/39121255"
+},
+{
+"naam": "Golf & Businessclub Kampenhout",
+"lat": 50.93779,
+"lng": 4.58171,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/42264343"
+},
+{
+"naam": "Westgolf",
+"lat": 51.15435,
+"lng": 2.75624,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/42411347"
+},
+{
+"naam": "De Wijnvelden",
+"lat": 51.04899,
+"lng": 4.56068,
+"adres": "Bergstraat 74, 2681 Onze-Lieve-Vrouw-Waver",
+"website": "",
+"wikidata": "",
+"osm": "way/45360077"
+},
+{
+"naam": "Golf Club Puurs",
+"lat": 51.04993,
+"lng": 4.33007,
+"adres": "Schaafstraat 31, 2870 Breendonk",
+"website": "https://www.golfpuurs.be",
+"wikidata": "",
+"osm": "way/56140903"
+},
+{
+"naam": "Wellington Golf",
+"lat": 51.22216,
+"lng": 2.89856,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/57919718"
+},
+{
+"naam": "Koninklijke Limburg Golf Club",
+"lat": 51.02096,
+"lng": 5.4338,
+"adres": "",
+"website": "https://klgc.be/",
+"wikidata": "",
+"osm": "way/59038300"
+},
+{
+"naam": "Golf Club d'Andenne",
+"lat": 50.48406,
+"lng": 5.06886,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/74977377"
+},
+{
+"naam": "Mergelhof",
+"lat": 50.75642,
+"lng": 5.94736,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/77552268"
+},
+{
+"naam": "Championship Course",
+"lat": 50.85295,
+"lng": 5.64483,
+"adres": "",
+"website": "https://www.internationalgolfmaastricht.com",
+"wikidata": "",
+"osm": "way/80364892"
+},
+{
+"naam": "Royal Zoute Golf Club",
+"lat": 51.34463,
+"lng": 3.30155,
+"adres": "",
+"website": "",
+"wikidata": "Q2007620",
+"osm": "way/87967602"
+},
+{
+"naam": "Golf Lille",
+"lat": 51.28138,
+"lng": 4.82935,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/92246044"
+},
+{
+"naam": "Steenhoven Country Club",
+"lat": 51.29044,
+"lng": 5.22083,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/93135835"
+},
+{
+"naam": "Royal Golf Club des Fagnes",
+"lat": 50.50917,
+"lng": 5.87307,
+"adres": "",
+"website": "https://golfdespa.be/",
+"wikidata": "",
+"osm": "way/96336907"
+},
+{
+"naam": "Krokkebaas",
+"lat": 51.0007,
+"lng": 4.21169,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/97942184"
+},
+{
+"naam": "Krokkebaas",
+"lat": 51.0017,
+"lng": 4.2109,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/97942187"
+},
+{
+"naam": "De Kluizen",
+"lat": 50.93302,
+"lng": 4.08556,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/97963168"
+},
+{
+"naam": "Golf de Rougemont",
+"lat": 50.38815,
+"lng": 4.86558,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/99505769"
+},
+{
+"naam": "Approach Golf Zoute",
+"lat": 51.35523,
+"lng": 3.30764,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/107173342"
+},
+{
+"naam": "Golfclub Drie Eycken Ranst",
+"lat": 51.16622,
+"lng": 4.57091,
+"adres": "Ranstsesteenweg 86, 2520 Ranst",
+"website": "https://ranst.drieeycken.be/",
+"wikidata": "",
+"osm": "way/112152279"
+},
+{
+"naam": "Avernas Golf Club",
+"lat": 50.69511,
+"lng": 5.06786,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/112599619"
+},
+{
+"naam": "Golf & Countryclub De Palingbeek",
+"lat": 50.80897,
+"lng": 2.9181,
+"adres": "",
+"website": "",
+"wikidata": "Q13644834",
+"osm": "way/113816645"
+},
+{
+"naam": "Royal Golf Club du Hainaut",
+"lat": 50.50152,
+"lng": 3.92154,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/114458148"
+},
+{
+"naam": "Golf d'Hulencourt",
+"lat": 50.63501,
+"lng": 4.39103,
+"adres": "",
+"website": "",
+"wikidata": "Q2372472",
+"osm": "way/23299382"
+},
+{
+"naam": "Royal Amicale Anderlecht Golf Club",
+"lat": 50.82291,
+"lng": 4.26548,
+"adres": "",
+"website": "https://www.golf-anderlecht.com/",
+"wikidata": "Q2034179",
+"osm": "way/23609680"
+},
+{
+"naam": "Prairie à l'avion",
+"lat": 50.68344,
+"lng": 4.6115,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/24637883"
+},
+{
+"naam": "Golf du Château de la Bawette",
+"lat": 50.72955,
+"lng": 4.60107,
+"adres": "",
+"website": "",
+"wikidata": "Q2846622",
+"osm": "way/31265560"
+},
+{
+"naam": "Royal Latem Golf Club",
+"lat": 51.01621,
+"lng": 3.61842,
+"adres": "",
+"website": "",
+"wikidata": "Q3445974",
+"osm": "way/39121255"
+},
+{
+"naam": "Wellington Golf",
+"lat": 51.22209,
+"lng": 2.89842,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/57919718"
+},
+{
+"naam": "Royal Zoute Golf Club",
+"lat": 51.34465,
+"lng": 3.30144,
+"adres": "",
+"website": "",
+"wikidata": "Q2007620",
+"osm": "way/87967602"
+},
+{
+"naam": "Golf de Rougemont",
+"lat": 50.38806,
+"lng": 4.8654,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/99505769"
+},
+{
+"naam": "Approach Golf Zoute",
+"lat": 51.35527,
+"lng": 3.30748,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/107173342"
+},
+{
+"naam": "Kempense Golfclub",
+"lat": 51.21626,
+"lng": 5.19677,
+"adres": "",
+"website": "https://www.kempensegolf.be/",
+"wikidata": "",
+"osm": "way/118180337"
+},
+{
+"naam": "Rinkven",
+"lat": 51.28088,
+"lng": 4.57727,
+"adres": "Sint-Jobsteenweg 120, Schilde",
+"website": "",
+"wikidata": "Q14278933",
+"osm": "way/122078117"
+},
+{
+"naam": "Mont garni Golf Club",
+"lat": 50.50354,
+"lng": 3.8189,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/122299820"
+},
+{
+"naam": "Golf & Businessclub Kampenhout",
+"lat": 50.93297,
+"lng": 4.57703,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/136319224"
+},
+{
+"naam": "Winge Golf & Country Club",
+"lat": 50.91169,
+"lng": 4.87158,
+"adres": "",
+"website": "",
+"wikidata": "Q14520097",
+"osm": "way/138759437"
+},
+{
+"naam": "Golf de Gomzé",
+"lat": 50.54192,
+"lng": 5.68318,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/139901646"
+},
+{
+"naam": "Koksijde Golf Ter Hille",
+"lat": 51.11107,
+"lng": 2.6958,
+"adres": "Hof ter Hillestraat 2, 8670 Koksijde",
+"website": "https://www.koksijdegolfterhille.be",
+"wikidata": "Q2845029",
+"osm": "way/177525761"
+},
+{
+"naam": "Antwerp Golf School",
+"lat": 51.14254,
+"lng": 4.36976,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/183193548"
+},
+{
+"naam": "Golf & Country Club Oudenaarde",
+"lat": 50.82262,
+"lng": 3.55328,
+"adres": "Kortrijkstraat 52, 9790 Wortegem-Petegem",
+"website": "https://www.golfoudenaarde.be/",
+"wikidata": "Q3110147",
+"osm": "way/187966218"
+},
+{
+"naam": "Ieper Open Golf",
+"lat": 50.86632,
+"lng": 2.89156,
+"adres": "Dehemlaan 24, 8900 Ieper",
+"website": "https://www.ieperopengolf.be/",
+"wikidata": "",
+"osm": "way/197541243"
+},
+{
+"naam": "Mont garni Golf Club",
+"lat": 50.50349,
+"lng": 3.81866,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/122299820"
+},
+{
+"naam": "Waregem Golf",
+"lat": 50.88079,
+"lng": 3.46707,
+"adres": "",
+"website": "https://www.waregemgolf.be/",
+"wikidata": "",
+"osm": "relation/10742548"
+},
+{
+"naam": "Ieper Open Golf",
+"lat": 50.86631,
+"lng": 2.89144,
+"adres": "Dehemlaan 24, 8900 Ieper",
+"website": "https://www.ieperopengolf.be/",
+"wikidata": "",
+"osm": "way/197541243"
+},
+{
+"naam": "Golf Découverte Virton",
+"lat": 49.55765,
+"lng": 5.54138,
+"adres": "Fontaine de Solumont 24, 6762 Saint-Mard",
+"website": "",
+"wikidata": "",
+"osm": "way/203756793"
+},
+{
+"naam": "Millennium Golf",
+"lat": 51.05396,
+"lng": 5.15537,
+"adres": "Donckstraat 30, 3583 Paal",
+"website": "https://www.millenniumgolf.be/",
+"wikidata": "Q2142097",
+"osm": "way/220452968"
+},
+{
+"naam": "Homeclub ATGolf Vlaanderen",
+"lat": 51.05317,
+"lng": 5.03808,
+"adres": "Zavelberg 8, 3980 Tessenderlo",
+"website": "https://www.atgolf.be/",
+"wikidata": "",
+"osm": "way/221013250"
+},
+{
+"naam": "Flanders Nippon Golf & Business Club Hasselt",
+"lat": 50.93512,
+"lng": 5.37408,
+"adres": "",
+"website": "https://www.flandersnippongolf.be/",
+"wikidata": "",
+"osm": "way/230343241"
+},
+{
+"naam": "Parcours Brunehaut",
+"lat": 50.69054,
+"lng": 4.05161,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/275854809"
+},
+{
+"naam": "Royal Ostend Golfclub",
+"lat": 51.26448,
+"lng": 3.00362,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "relation/9426552"
+},
+{
+"naam": "Golf de Falnuée",
+"lat": 50.50399,
+"lng": 4.66355,
+"adres": "rue Emile Pirson 55, 5032 Mazy",
+"website": "https://www.golf-hotel-falnuee.com/",
+"wikidata": "Q2186263",
+"osm": "way/316420475"
+},
+{
+"naam": "De Krikskens",
+"lat": 51.328,
+"lng": 4.88628,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/332563038"
+},
+{
+"naam": "Mini golf",
+"lat": 50.56959,
+"lng": 4.17107,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/354861762"
+},
+{
+"naam": "Golfclub Witbos",
+"lat": 51.12915,
+"lng": 4.84568,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/796472411"
+},
+{
+"naam": "Golf de Liège-Bernalmont",
+"lat": 50.66272,
+"lng": 5.60641,
+"adres": "Rue de Bernalmont 2, Liège",
+"website": "http://bernalmont.mygolf.be/",
+"wikidata": "",
+"osm": "relation/4264443"
+},
+{
+"naam": "Golfclub Witbos",
+"lat": 51.12913,
+"lng": 4.84549,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/376067476"
+},
+{
+"naam": "Golf Puyenbroeck",
+"lat": 51.15405,
+"lng": 3.88784,
+"adres": "Craenendam 5, 9185 Wachtebeke",
+"website": "https://oost-vlaanderen.be/ontspannen/recreatiedomeinen/puyenbroeck/sporten/golf-puyenbroeck.html",
+"wikidata": "",
+"osm": "relation/18517184"
+},
+{
+"naam": "Royal Golf Club Sart Tilman",
+"lat": 50.57141,
+"lng": 5.55727,
+"adres": "",
+"website": "",
+"wikidata": "Q1950990",
+"osm": "way/459858402"
+},
+{
+"naam": "Driving Range",
+"lat": 51.26235,
+"lng": 4.28382,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/532716894"
+},
+{
+"naam": "Ternesse Golf & Country Club",
+"lat": 51.21671,
+"lng": 4.50398,
+"adres": "",
+"website": "",
+"wikidata": "Q14469392",
+"osm": "way/551263712"
+},
+{
+"naam": "Nuclea Golf Club",
+"lat": 51.21309,
+"lng": 5.08064,
+"adres": "",
+"website": "https://www.golfclubnuclea.be",
+"wikidata": "",
+"osm": "way/587295576"
+},
+{
+"naam": "Wase Golf",
+"lat": 51.22453,
+"lng": 4.08703,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "relation/8881988"
+},
+{
+"naam": "La Chapelle",
+"lat": 50.68287,
+"lng": 5.9388,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/771629735"
+},
+{
+"naam": "Les Viviers",
+"lat": 50.68527,
+"lng": 5.93509,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/771634170"
+},
+{
+"naam": "Charlemagne",
+"lat": 50.68932,
+"lng": 5.94224,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/771657040"
+},
+{
+"naam": "Golfclub Gent",
+"lat": 51.04508,
+"lng": 3.64226,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/829459214"
+},
+{
+"naam": "Damme Golf en Country Club",
+"lat": 51.21844,
+"lng": 3.34448,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "relation/11028144"
+},
+{
+"naam": "ClubHouse RGCH",
+"lat": 50.50658,
+"lng": 3.92707,
+"adres": "Rue de la Verrerie 2, 7050 Erbisœul",
+"website": "",
+"wikidata": "",
+"osm": "way/1274697862"
+},
+{
+"naam": "Royal Golf Club du Château Royal d'Ardenne",
+"lat": 50.19937,
+"lng": 5.01167,
+"adres": "",
+"website": "",
+"wikidata": "Q2087505",
+"osm": "relation/1632728"
+},
+{
+"naam": "Ragnies Golf Club",
+"lat": 50.30651,
+"lng": 4.29334,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "relation/15618826"
+},
+{
+"naam": "Naxhelet Golf & Country Club",
+"lat": 50.54548,
+"lng": 5.19999,
+"adres": "Rue Naxhelet, 4520 Wanze",
+"website": "https://naxhelet.be",
+"wikidata": "",
+"osm": "relation/17500849"
+},
+{
+"naam": "Keerbergen Golf Club",
+"lat": 51.00336,
+"lng": 4.67251,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "relation/17807608"
+},
+{
+"naam": "Golf du Haras",
+"lat": 50.56389,
+"lng": 5.83085,
+"adres": "",
+"website": "https://www.golfduharas.be/",
+"wikidata": "",
+"osm": "relation/17825536"
+},
+{
+"naam": "Five Nations Golf Club",
+"lat": 50.3449,
+"lng": 5.34851,
+"adres": "",
+"website": "https://www.golfdurbuy.be/",
+"wikidata": "",
+"osm": "way/1381184479"
+},
+{
+"naam": "Golf de Durbuy",
+"lat": 50.33812,
+"lng": 5.498,
+"adres": "",
+"website": "https://www.golfdurbuy.be/",
+"wikidata": "",
+"osm": "way/1429987329"
+},
+{
+"naam": "Parkland",
+"lat": 49.64841,
+"lng": 5.75051,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1430869436"
+},
+{
+"naam": "Heathland",
+"lat": 49.64522,
+"lng": 5.74001,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1430881322"
+},
+{
+"naam": "Limburg Course",
+"lat": 50.85647,
+"lng": 5.64675,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1435906539"
+},
+{
+"naam": "Pro1golf",
+"lat": 50.17871,
+"lng": 4.34794,
+"adres": "",
+"website": "https://www.pro1golfdeslacs.be/",
+"wikidata": "",
+"osm": "relation/18566447"
+}
+]

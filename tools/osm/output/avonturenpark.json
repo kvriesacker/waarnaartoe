@@ -1,0 +1,74 @@
+[
+{
+"naam": "Hoge touwen Parcours",
+"lat": 50.83993,
+"lng": 3.58232,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3818652125"
+},
+{
+"naam": "Lage touwen parcours",
+"lat": 50.83971,
+"lng": 3.58347,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3818652441"
+},
+{
+"naam": "survive-all",
+"lat": 50.77561,
+"lng": 5.63994,
+"adres": "",
+"website": "https://www.survive-all.com",
+"wikidata": "",
+"osm": "way/386559313"
+},
+{
+"naam": "Aventure Parc",
+"lat": 50.71763,
+"lng": 4.5958,
+"adres": "Rue Sainte Anne 154",
+"website": "https://www.aventureparc.be/",
+"wikidata": "",
+"osm": "way/448107113"
+},
+{
+"naam": "Aventure Parc",
+"lat": 50.71743,
+"lng": 4.59558,
+"adres": "Rue Sainte Anne 154",
+"website": "https://www.aventureparc.be/",
+"wikidata": "",
+"osm": "way/448107113"
+},
+{
+"naam": "Parcours aventure",
+"lat": 50.59517,
+"lng": 5.43982,
+"adres": "Rue Houlbouse",
+"website": "",
+"wikidata": "",
+"osm": "way/493359720"
+},
+{
+"naam": "Forestia",
+"lat": 50.51078,
+"lng": 5.77821,
+"adres": "Rue du Parc, 4910 Theux",
+"website": "https://forestia.be/",
+"wikidata": "Q3077211",
+"osm": "relation/18382017"
+},
+{
+"naam": "Touwenparcours Heibrand",
+"lat": 51.28998,
+"lng": 4.66745,
+"adres": "Wijngaardstraat 30, 2390 Westmalle",
+"website": "https://chiro.be/themagroep-samen-doen/avontuur/hoog-touwenparcours",
+"wikidata": "",
+"osm": "way/1495728882"
+}
+]

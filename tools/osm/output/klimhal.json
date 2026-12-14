@@ -1,0 +1,677 @@
+[
+{
+"naam": "Gustaaf Klimt",
+"lat": 51.33219,
+"lng": 4.94672,
+"adres": "",
+"website": "https://gustaafklimt.be/",
+"wikidata": "",
+"osm": "node/268791755"
+},
+{
+"naam": "Klimzaal Blok",
+"lat": 51.18024,
+"lng": 4.35033,
+"adres": "IJskelderstraat 12/1, 2660 Hoboken",
+"website": "https://klimzaalblok.be/",
+"wikidata": "",
+"osm": "node/997895864"
+},
+{
+"naam": "Boulder",
+"lat": 50.90365,
+"lng": 4.66817,
+"adres": "Persilstraat 51E, 3020 Herent",
+"website": "https://www.boulder.one/",
+"wikidata": "",
+"osm": "node/1142938954"
+},
+{
+"naam": "Espace Grimpe",
+"lat": 50.40127,
+"lng": 4.4778,
+"adres": "Chaussée de Charleroi 26, 6061",
+"website": "",
+"wikidata": "",
+"osm": "node/1323514750"
+},
+{
+"naam": "Klimmuur Renaat Muys",
+"lat": 51.08818,
+"lng": 4.24523,
+"adres": "",
+"website": "https://www.bvkb.be/klimzaal/",
+"wikidata": "",
+"osm": "node/1747384459"
+},
+{
+"naam": "Escalade Terres-Neuves",
+"lat": 50.84255,
+"lng": 4.34758,
+"adres": "",
+"website": "https://terresneuves.be/",
+"wikidata": "",
+"osm": "node/1807481954"
+},
+{
+"naam": "Klimzaal Balance",
+"lat": 51.04122,
+"lng": 3.74455,
+"adres": "Louis Van Houttestraat 109, 9050",
+"website": "https://www.klimzaalbalance.be/",
+"wikidata": "",
+"osm": "node/3600049715"
+},
+{
+"naam": "Klimcentrum Alpamayo",
+"lat": 51.06835,
+"lng": 5.22292,
+"adres": "be-MINE 21, 3582 Beringen",
+"website": "https://www.alpamayo.be/",
+"wikidata": "",
+"osm": "node/4680619688"
+},
+{
+"naam": "Klimmuur Sportoase Philipssite",
+"lat": 50.86837,
+"lng": 4.71125,
+"adres": "",
+"website": "https://www.sportoase.be/nl/blog/klimmuur-sportoase-philipssite-leuven",
+"wikidata": "",
+"osm": "node/5082413373"
+},
+{
+"naam": "Klimzaal De Stordeur",
+"lat": 50.89935,
+"lng": 4.70751,
+"adres": "Aarschotsesteenweg 112, 3012 Wilsele",
+"website": "https://www.destordeur.be/",
+"wikidata": "",
+"osm": "node/5318620643"
+},
+{
+"naam": "The Wall",
+"lat": 50.43304,
+"lng": 6.02905,
+"adres": "Avenue de la Libération 1",
+"website": "",
+"wikidata": "",
+"osm": "node/5766591167"
+},
+{
+"naam": "Brussels Monkeys Climbing",
+"lat": 50.85984,
+"lng": 4.32452,
+"adres": "",
+"website": "https://www.brusselsmonkeysclimbing.com",
+"wikidata": "",
+"osm": "node/6341180087"
+},
+{
+"naam": "Petite Île",
+"lat": 50.83162,
+"lng": 4.32195,
+"adres": "",
+"website": "https://petite-ile.be/",
+"wikidata": "",
+"osm": "node/6478876100"
+},
+{
+"naam": "Klimzaal Stadium Coupure",
+"lat": 51.0511,
+"lng": 3.70895,
+"adres": "Coupure Links 625",
+"website": "https://stadiumcoupure.stadium.be/nl/aanbod/muurklimmen",
+"wikidata": "",
+"osm": "node/6756971888"
+},
+{
+"naam": "Stone Age",
+"lat": 50.85097,
+"lng": 4.45895,
+"adres": "",
+"website": "https://stone-age.be/",
+"wikidata": "",
+"osm": "node/6757136727"
+},
+{
+"naam": "Klim.T.",
+"lat": 51.30863,
+"lng": 4.94773,
+"adres": "Steenweg op Zevendonk 18/2, 2300 Turnhout",
+"website": "http://www.klimt.be/",
+"wikidata": "",
+"osm": "node/6757157336"
+},
+{
+"naam": "Rhino Boulder Gym",
+"lat": 51.05485,
+"lng": 3.69936,
+"adres": "Kaarderijstraat 69",
+"website": "https://www.rhinobouldergym.com/",
+"wikidata": "",
+"osm": "node/7677181304"
+},
+{
+"naam": "Fraxinus Aventure",
+"lat": 50.50028,
+"lng": 5.74727,
+"adres": "",
+"website": "http://www.fraxinus-aventure.be/",
+"wikidata": "",
+"osm": "node/7821986569"
+},
+{
+"naam": "Crux Bouldergym",
+"lat": 50.94315,
+"lng": 5.16096,
+"adres": "Ursulinenstraat 1, 3540 Herk-de-Stad",
+"website": "https://cruxbouldergym.be/",
+"wikidata": "",
+"osm": "node/8074049222"
+},
+{
+"naam": "Klimkaffee Mechelen",
+"lat": 51.02398,
+"lng": 4.49319,
+"adres": "Douaneplein 8",
+"website": "https://klimkaffee.be/mechelen/",
+"wikidata": "",
+"osm": "node/8446981178"
+},
+{
+"naam": "Arkose Canal",
+"lat": 50.86773,
+"lng": 4.35795,
+"adres": "",
+"website": "https://arkose.com/canal",
+"wikidata": "",
+"osm": "node/8936044474"
+},
+{
+"naam": "Klimmuur Ronse",
+"lat": 50.73526,
+"lng": 3.58779,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9103405670"
+},
+{
+"naam": "À Bloc",
+"lat": 50.85658,
+"lng": 4.40965,
+"adres": "",
+"website": "https://abloc.brussels/",
+"wikidata": "",
+"osm": "node/9229565878"
+},
+{
+"naam": "BlackBoxBoulder",
+"lat": 50.81538,
+"lng": 3.24582,
+"adres": "Engelse Wandeling 2",
+"website": "https://blackboxboulder.be/",
+"wikidata": "",
+"osm": "node/9328103323"
+},
+{
+"naam": "Klimkaffee Herentals",
+"lat": 51.17208,
+"lng": 4.79917,
+"adres": "Lierseweg 317E",
+"website": "https://klimkaffee.be/herentals/",
+"wikidata": "",
+"osm": "node/9377547998"
+},
+{
+"naam": "VTC de Mixx - klimzaal",
+"lat": 51.06037,
+"lng": 4.88043,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9521108252"
+},
+{
+"naam": "Le Camp de Base",
+"lat": 50.82165,
+"lng": 4.38095,
+"adres": "",
+"website": "https://www.lecampdebase.be/",
+"wikidata": "",
+"osm": "node/9756792191"
+},
+{
+"naam": "Maniak Charleroi",
+"lat": 50.41621,
+"lng": 4.43918,
+"adres": "",
+"website": "https://charleroi.maniak.club/",
+"wikidata": "",
+"osm": "node/10181145050"
+},
+{
+"naam": "Belgium Boulder City",
+"lat": 50.63387,
+"lng": 5.87243,
+"adres": "",
+"website": "https://www.bouldercity.be/",
+"wikidata": "",
+"osm": "node/10309164696"
+},
+{
+"naam": "City Lizard",
+"lat": 51.17336,
+"lng": 4.15282,
+"adres": "Singel 5A",
+"website": "https://www.citylizard.be/",
+"wikidata": "",
+"osm": "node/10615378061"
+},
+{
+"naam": "Maniak Padoue",
+"lat": 50.8277,
+"lng": 4.33194,
+"adres": "",
+"website": "https://padoue.maniak.club/",
+"wikidata": "",
+"osm": "node/10998267989"
+},
+{
+"naam": "Boulderzaal The Island",
+"lat": 51.23855,
+"lng": 4.42137,
+"adres": "Natiestraat 2, 2060",
+"website": "https://boulderzaaltheisland.be/",
+"wikidata": "",
+"osm": "node/11080838318"
+},
+{
+"naam": "Klimkaffee Oudenburg",
+"lat": 51.19172,
+"lng": 2.98429,
+"adres": "Groenedijkstraat 5A, 8460 Oudenburg",
+"website": "https://klimkaffee.net",
+"wikidata": "",
+"osm": "node/11202409701"
+},
+{
+"naam": "Maniak Braine-l'Alleud",
+"lat": 50.68887,
+"lng": 4.38838,
+"adres": "",
+"website": "https://braine.maniak.club/",
+"wikidata": "",
+"osm": "node/11241099460"
+},
+{
+"naam": "Monk bouldergym",
+"lat": 50.92845,
+"lng": 5.3393,
+"adres": "Sint-Jozefsstraat 10",
+"website": "https://monk.nl/hasselt/",
+"wikidata": "",
+"osm": "node/11247664128"
+},
+{
+"naam": "Pink Peaks",
+"lat": 50.91695,
+"lng": 4.34662,
+"adres": "Antwerpselaan 1, 1853 Grimbergen",
+"website": "https://www.pinkpeaks.be/",
+"wikidata": "",
+"osm": "node/11261398867"
+},
+{
+"naam": "Hall9",
+"lat": 50.94149,
+"lng": 4.43314,
+"adres": "",
+"website": "https://hall9.be",
+"wikidata": "",
+"osm": "node/11662424386"
+},
+{
+"naam": "Beest Boulders",
+"lat": 51.23401,
+"lng": 4.40346,
+"adres": "Rijnkaai 2",
+"website": "https://beestboulders.com/vestigingen/beest-boulders-antwerpen/",
+"wikidata": "",
+"osm": "node/12127523990"
+},
+{
+"naam": "Klimax 4",
+"lat": 51.04895,
+"lng": 4.3272,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12340805304"
+},
+{
+"naam": "Peace & Bloc",
+"lat": 50.22061,
+"lng": 5.3289,
+"adres": "",
+"website": "https://www.peace-and-bloc.be/",
+"wikidata": "",
+"osm": "node/12348475668"
+},
+{
+"naam": "Itinéraires AMO",
+"lat": 50.82769,
+"lng": 4.34739,
+"adres": "",
+"website": "https://www.itineraires-amo.be/ecole-descalade/",
+"wikidata": "",
+"osm": "node/12630417253"
+},
+{
+"naam": "Isatis - salle d'escalade",
+"lat": 50.62345,
+"lng": 5.59553,
+"adres": "Avenue Albert 1er 111, 4030 Liège",
+"website": "https://sallesescaladeliege.be/",
+"wikidata": "",
+"osm": "node/12765543010"
+},
+{
+"naam": "Klimzaal Arsenaal",
+"lat": 51.03169,
+"lng": 3.75769,
+"adres": "Brusselsesteenweg 602",
+"website": "https://www.klimzaalarsenaal.be/",
+"wikidata": "",
+"osm": "node/13286276673"
+},
+{
+"naam": "Boulder Gare Maritime",
+"lat": 50.86431,
+"lng": 4.34431,
+"adres": "",
+"website": "https://www.bldrmaritime.be/",
+"wikidata": "",
+"osm": "node/13462748057"
+},
+{
+"naam": "Boulderzaal Topo",
+"lat": 50.80679,
+"lng": 4.9369,
+"adres": "",
+"website": "https://www.topotienen.be/",
+"wikidata": "",
+"osm": "node/13537071501"
+},
+{
+"naam": "Le camp d'approche",
+"lat": 50.83148,
+"lng": 4.38008,
+"adres": "",
+"website": "https://www.lecampdebase.be/lecampdapproche/",
+"wikidata": "",
+"osm": "node/13725079587"
+},
+{
+"naam": "Basilic Experience",
+"lat": 50.61966,
+"lng": 5.56834,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/14321437982"
+},
+{
+"naam": "Kletterfels Kelmis",
+"lat": 50.70741,
+"lng": 6.01543,
+"adres": "",
+"website": "https://www.dav-aachen.de/einrichtungen/kletterfels",
+"wikidata": "",
+"osm": "way/54514598"
+},
+{
+"naam": "Klimax",
+"lat": 51.04837,
+"lng": 4.32711,
+"adres": "",
+"website": "https://www.bvkb.be/",
+"wikidata": "",
+"osm": "way/102216876"
+},
+{
+"naam": "Arkose",
+"lat": 50.82122,
+"lng": 4.34492,
+"adres": "",
+"website": "https://arkose.com/",
+"wikidata": "",
+"osm": "way/111626895"
+},
+{
+"naam": "Face Nord",
+"lat": 50.45896,
+"lng": 3.97675,
+"adres": "Chemin du Chêne aux Haies 2, 7000 Mons",
+"website": "https://facenord.be",
+"wikidata": "",
+"osm": "way/150126036"
+},
+{
+"naam": "Olympia",
+"lat": 50.93709,
+"lng": 5.31294,
+"adres": "Kuringersteenweg 242",
+"website": "https://www.klimmuurolympia.be/",
+"wikidata": "",
+"osm": "way/160504881"
+},
+{
+"naam": "Roc Evasion Escalade",
+"lat": 50.45892,
+"lng": 4.87847,
+"adres": "Rue d'Enhaive 142, 5100 Jambes",
+"website": "",
+"wikidata": "",
+"osm": "way/164618130"
+},
+{
+"naam": "L'Escale",
+"lat": 49.68593,
+"lng": 5.82471,
+"adres": "Avenue de Mersch 20, 6700 Arlon",
+"website": "https://lescalearlon.eu/",
+"wikidata": "",
+"osm": "way/201506703"
+},
+{
+"naam": "Klimzaal Bleau",
+"lat": 51.0494,
+"lng": 3.68103,
+"adres": "Campinglaan 2",
+"website": "https://www.klimzaalbleau.be/",
+"wikidata": "Q109882139",
+"osm": "way/244696078"
+},
+{
+"naam": "New Rock",
+"lat": 50.81425,
+"lng": 4.41724,
+"adres": "",
+"website": "https://newrockescalade.be/",
+"wikidata": "",
+"osm": "way/260251624"
+},
+{
+"naam": "Onyx Boulder",
+"lat": 51.21046,
+"lng": 3.24814,
+"adres": "Maalse Steenweg 130",
+"website": "https://onyxboulder.com/",
+"wikidata": "",
+"osm": "way/293116430"
+},
+{
+"naam": "Carriere Dieupart",
+"lat": 50.47391,
+"lng": 5.68497,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/307493415"
+},
+{
+"naam": "Top Rock",
+"lat": 50.62321,
+"lng": 5.58874,
+"adres": "Rue de Spa 1, 4020 Liège",
+"website": "https://www.toprock.be",
+"wikidata": "",
+"osm": "way/311091888"
+},
+{
+"naam": "Zone Evasion Escalade",
+"lat": 50.49932,
+"lng": 4.80229,
+"adres": "Chaussée de la Gare 1A",
+"website": "",
+"wikidata": "",
+"osm": "way/311823911"
+},
+{
+"naam": "Wallstreet",
+"lat": 51.23131,
+"lng": 4.44353,
+"adres": "Van Duyststraat 14-16, 2100",
+"website": "https://www.klimzaalwallstreet.be/",
+"wikidata": "",
+"osm": "way/386207387"
+},
+{
+"naam": "Klimax 2",
+"lat": 51.04854,
+"lng": 4.32706,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/458815055"
+},
+{
+"naam": "Klimax 3",
+"lat": 51.04829,
+"lng": 4.32689,
+"adres": "",
+"website": "https://www.bvkb.be/klimzaal/",
+"wikidata": "",
+"osm": "way/458815056"
+},
+{
+"naam": "Klimmuur",
+"lat": 50.93588,
+"lng": 5.35842,
+"adres": "",
+"website": "https://www.canyonteamvlaanderen.be/ctv/buitenmuur-in-hasselt/",
+"wikidata": "",
+"osm": "way/516115395"
+},
+{
+"naam": "Salle de bloc l'Éléphant",
+"lat": 50.62277,
+"lng": 5.59656,
+"adres": "Avenue Albert 1er 89, 4030 Grivegnée",
+"website": "http://www.lelephant.be",
+"wikidata": "",
+"osm": "way/726166781"
+},
+{
+"naam": "Klimmuur De Kijkuit",
+"lat": 51.13343,
+"lng": 3.3399,
+"adres": "",
+"website": "https://dekijkuit.be/activiteiten/klimmuur/",
+"wikidata": "",
+"osm": "way/726978207"
+},
+{
+"naam": "Klimzaal Den Oosthoek",
+"lat": 51.0928,
+"lng": 2.61156,
+"adres": "Sportlaan 2",
+"website": "https://www.depanne.be/klimzaal",
+"wikidata": "",
+"osm": "way/746099483"
+},
+{
+"naam": "Maniak Nivelles",
+"lat": 50.61993,
+"lng": 4.33019,
+"adres": "Avenue Jean Monnet 13, 1400 Nivelles",
+"website": "https://nivelles.maniak.club",
+"wikidata": "",
+"osm": "way/751571657"
+},
+{
+"naam": "BeBloc",
+"lat": 50.45004,
+"lng": 4.87495,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/798786090"
+},
+{
+"naam": "Klimzaal Banzai",
+"lat": 50.94342,
+"lng": 4.04163,
+"adres": "Pierre Corneliskaai 10,12",
+"website": "https://klimzaalbanzai.be",
+"wikidata": "",
+"osm": "way/951638411"
+},
+{
+"naam": "Entre Ciel et Terre",
+"lat": 50.67025,
+"lng": 4.60037,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/976473884"
+},
+{
+"naam": "Geckotank",
+"lat": 50.64974,
+"lng": 5.58586,
+"adres": "Rue Hennet 6, 4020 Liège",
+"website": "https://www.geckotank.be/",
+"wikidata": "",
+"osm": "way/1070348301"
+},
+{
+"naam": "Walden Boulder",
+"lat": 51.07394,
+"lng": 3.72318,
+"adres": "Hurstweg 8",
+"website": "https://walden.gent/",
+"wikidata": "",
+"osm": "way/1342938145"
+},
+{
+"naam": "Transfo Climbing",
+"lat": 50.81191,
+"lng": 3.35271,
+"adres": "Transfostraat 30",
+"website": "https://transfoclimbing.be/",
+"wikidata": "",
+"osm": "way/1417438450"
+},
+{
+"naam": "Klimzaal Sport Vlaanderen Julien Saelens",
+"lat": 51.2061,
+"lng": 3.24306,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1537206702"
+}
+]

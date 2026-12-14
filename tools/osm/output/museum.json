@@ -1,0 +1,8183 @@
+[
+{
+"naam": "Museum Dr. Guislain",
+"lat": 51.06685,
+"lng": 3.70332,
+"adres": "Jozef Guislainstraat 43, 9000",
+"website": "https://www.museumdrguislain.be/",
+"wikidata": "Q2934898",
+"osm": "node/204761338"
+},
+{
+"naam": "Steenbakkerijmuseum 't Geleeg - site Steenbakkerij Frateur",
+"lat": 51.09451,
+"lng": 4.34737,
+"adres": "Noeveren 196, Boom",
+"website": "http://www.geleeg.be/",
+"wikidata": "",
+"osm": "node/247268491"
+},
+{
+"naam": "Autoworld",
+"lat": 50.83946,
+"lng": 4.39355,
+"adres": "",
+"website": "https://www.autoworld.be",
+"wikidata": "Q2277238",
+"osm": "node/251316200"
+},
+{
+"naam": "Musée Art & Histoire - Museum Kunst & Geschiedenis",
+"lat": 50.83935,
+"lng": 4.39208,
+"adres": "",
+"website": "https://www.artandhistory.museum/",
+"wikidata": "Q5121082",
+"osm": "node/251316201"
+},
+{
+"naam": "Jean-Marie Pfaff Museum",
+"lat": 51.21262,
+"lng": 4.25666,
+"adres": "Stationsstraat 2, 9120 Beveren",
+"website": "",
+"wikidata": "",
+"osm": "node/255261257"
+},
+{
+"naam": "In Flanders Fields",
+"lat": 50.85104,
+"lng": 2.8854,
+"adres": "",
+"website": "https://www.inflandersfields.be/",
+"wikidata": "Q2708415",
+"osm": "node/255958573"
+},
+{
+"naam": "Scheepvaartmuseum",
+"lat": 51.0615,
+"lng": 4.19071,
+"adres": "Omgangstraat 34, 2880 Mariekerke",
+"website": "https://www.bornem.be/activiteiten/detail/308/scheepvaart-en-visserijmuseum",
+"wikidata": "",
+"osm": "node/287159580"
+},
+{
+"naam": "Bijenexpo Honingsporen",
+"lat": 51.37585,
+"lng": 4.44946,
+"adres": "Putsesteenweg 131, 2920",
+"website": "https://bijenexpo.be/",
+"wikidata": "",
+"osm": "node/289135037"
+},
+{
+"naam": "Karrenmuseum",
+"lat": 51.45842,
+"lng": 4.44043,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/289200955"
+},
+{
+"naam": "Edgar Tinelmuseum",
+"lat": 51.15893,
+"lng": 4.04131,
+"adres": "",
+"website": "https://www.edgartinel.be/nl/museum",
+"wikidata": "",
+"osm": "node/300236454"
+},
+{
+"naam": "Museum Rupelklei",
+"lat": 51.07822,
+"lng": 4.39398,
+"adres": "",
+"website": "https://www.museum-rupelklei.be",
+"wikidata": "",
+"osm": "node/303975603"
+},
+{
+"naam": "Museum voor de Oudere Technieken",
+"lat": 50.92758,
+"lng": 4.37121,
+"adres": "",
+"website": "https://www.mot.be",
+"wikidata": "",
+"osm": "node/353174952"
+},
+{
+"naam": "Museum voor de Oudere Technieken (Liermolen)",
+"lat": 50.93668,
+"lng": 4.37271,
+"adres": "",
+"website": "https://www.mot.be",
+"wikidata": "",
+"osm": "node/353176352"
+},
+{
+"naam": "Joods Museum van Deportatie en Verzet",
+"lat": 51.03413,
+"lng": 4.4782,
+"adres": "",
+"website": "",
+"wikidata": "Q2123638",
+"osm": "node/387732139"
+},
+{
+"naam": "Oorlogsmuseum",
+"lat": 51.25762,
+"lng": 3.71774,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/390088400"
+},
+{
+"naam": "Fondation Folon",
+"lat": 50.73225,
+"lng": 4.4581,
+"adres": "",
+"website": "https://fondationfolon.be/",
+"wikidata": "Q2148163",
+"osm": "node/392791298"
+},
+{
+"naam": "Speelgoedmuseum",
+"lat": 51.01616,
+"lng": 4.48287,
+"adres": "Koning Albertplein 2B",
+"website": "https://www.speelgoedmuseum.be",
+"wikidata": "Q3480360",
+"osm": "node/455900282"
+},
+{
+"naam": "Horlogeriemuseum",
+"lat": 51.02563,
+"lng": 4.47927,
+"adres": "",
+"website": "",
+"wikidata": "Q23900559",
+"osm": "node/455904641"
+},
+{
+"naam": "La Cantine des Italiens",
+"lat": 50.48459,
+"lng": 4.17239,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/459814193"
+},
+{
+"naam": "Archéoforum",
+"lat": 50.64531,
+"lng": 5.57329,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/461151921"
+},
+{
+"naam": "Arendonks Heem- en Sigarenmakersmuseum",
+"lat": 51.3256,
+"lng": 5.08947,
+"adres": "Molenwiel, 2370 Arendonk",
+"website": "https://www.heemkringarendonk.be/",
+"wikidata": "",
+"osm": "node/470872451"
+},
+{
+"naam": "Musée Royal de Mariemont",
+"lat": 50.46777,
+"lng": 4.23268,
+"adres": "Chaussée de Mariemont 100, 7140 Morlanwelz",
+"website": "https://musee-mariemont.be/",
+"wikidata": "",
+"osm": "node/479222729"
+},
+{
+"naam": "Volxmuseum",
+"lat": 51.22012,
+"lng": 4.45828,
+"adres": "Koraalplaats 2, 2100",
+"website": "https://www.volxmuseum.be",
+"wikidata": "Q23197996",
+"osm": "node/500365148"
+},
+{
+"naam": "Le Bois du Cazier",
+"lat": 50.38128,
+"lng": 4.44367,
+"adres": "",
+"website": "https://www.leboisducazier.be/",
+"wikidata": "Q891068",
+"osm": "node/505009326"
+},
+{
+"naam": "Les Zéphyrs",
+"lat": 51.16937,
+"lng": 2.77556,
+"adres": "",
+"website": "",
+"wikidata": "Q5506110",
+"osm": "node/530191402"
+},
+{
+"naam": "Bezoekerscentrum / Dorpshuis",
+"lat": 51.25787,
+"lng": 3.71828,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/614583175"
+},
+{
+"naam": "Beiaardmuseum",
+"lat": 50.92981,
+"lng": 5.33848,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/669912114"
+},
+{
+"naam": "Het Stadsmus",
+"lat": 50.92995,
+"lng": 5.34203,
+"adres": "Maastrichterstraat 85, Hasselt",
+"website": "",
+"wikidata": "",
+"osm": "way/197979088"
+},
+{
+"naam": "Musée National du Marbre de Rance",
+"lat": 50.14294,
+"lng": 4.26979,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/685403551"
+},
+{
+"naam": "Espace Nature",
+"lat": 50.16602,
+"lng": 4.18238,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/685536955"
+},
+{
+"naam": "Centre Permanent d'Etude de la Nature (CPEN)",
+"lat": 50.17904,
+"lng": 4.22769,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/690805022"
+},
+{
+"naam": "Claustrum",
+"lat": 50.89505,
+"lng": 2.72168,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/702733179"
+},
+{
+"naam": "De school van toen",
+"lat": 51.05544,
+"lng": 3.71729,
+"adres": "",
+"website": "https://visit.gent.be/nl/zien-doen/school-van-toen",
+"wikidata": "Q2248967",
+"osm": "node/717698375"
+},
+{
+"naam": "Musée de la vie rurale",
+"lat": 50.56285,
+"lng": 3.7502,
+"adres": "Rue Augustin Melsens 28, 7950 Huissignies",
+"website": "https://www.musee-huissignies.com/",
+"wikidata": "",
+"osm": "node/747086259"
+},
+{
+"naam": "Musée Bruxellois de la Gueuze - Brussels Museum van de Geuze",
+"lat": 50.84155,
+"lng": 4.3358,
+"adres": "",
+"website": "https://www.cantillon.be/",
+"wikidata": "Q2776372",
+"osm": "node/789296064"
+},
+{
+"naam": "Le petit musée du pain",
+"lat": 50.53492,
+"lng": 3.76478,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/801418431"
+},
+{
+"naam": "MAC's",
+"lat": 50.43481,
+"lng": 3.8376,
+"adres": "Rue Sainte-Louise 82, 7301 Hornu",
+"website": "",
+"wikidata": "",
+"osm": "node/874423902"
+},
+{
+"naam": "Chemin de Fer des 3 Vallées",
+"lat": 50.09025,
+"lng": 4.68183,
+"adres": "",
+"website": "https://cfv3v.eu/musee/",
+"wikidata": "",
+"osm": "node/890989815"
+},
+{
+"naam": "Musée Provincial des Arts Anciens du Namurois",
+"lat": 50.46561,
+"lng": 4.86536,
+"adres": "",
+"website": "https://www.museedesartsanciens.be",
+"wikidata": "",
+"osm": "node/924198459"
+},
+{
+"naam": "Le Petit Musée de Fléron",
+"lat": 50.61109,
+"lng": 5.67956,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/974966754"
+},
+{
+"naam": "Kusthistories",
+"lat": 51.1888,
+"lng": 2.81772,
+"adres": "Joseph Casselaan 1, 8430 Middelkerke",
+"website": "",
+"wikidata": "Q106519325",
+"osm": "node/975861789"
+},
+{
+"naam": "Musée des Beaux-Arts de Mons",
+"lat": 50.45577,
+"lng": 3.95232,
+"adres": "Rue Neuve 8, 7000 Mons",
+"website": "https://musees-expos.mons.be/fr/nos-lieux/cap",
+"wikidata": "Q2893370",
+"osm": "node/987079002"
+},
+{
+"naam": "Charbonnage de Blegny-Mine",
+"lat": 50.68633,
+"lng": 5.72266,
+"adres": "",
+"website": "https://www.blegnymine.be",
+"wikidata": "",
+"osm": "node/1006149800"
+},
+{
+"naam": "Volkssterrenwacht Mira",
+"lat": 50.9346,
+"lng": 4.36891,
+"adres": "Abdijstraat 22",
+"website": "https://www.mira.be/",
+"wikidata": "Q2257001",
+"osm": "node/1016000170"
+},
+{
+"naam": "IKOB - Museum für Zeitgenössische Kunst",
+"lat": 50.6259,
+"lng": 6.03016,
+"adres": "Rotenberg 12b, 4700",
+"website": "https://www.ikob.be/",
+"wikidata": "Q1339422",
+"osm": "node/1100566560"
+},
+{
+"naam": "Blauwendael",
+"lat": 51.10838,
+"lng": 4.08176,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1110150375"
+},
+{
+"naam": "Mundaneum",
+"lat": 50.45762,
+"lng": 3.95558,
+"adres": "Rue de Nimy 76, 7000 Mons",
+"website": "https://mundaneum.org/",
+"wikidata": "Q451",
+"osm": "node/1148183234"
+},
+{
+"naam": "Portopolis",
+"lat": 51.22861,
+"lng": 4.40534,
+"adres": "Hanzestedenplaats 19, 2000",
+"website": "https://www.portofantwerpbruges.com/nl/onze-haven/bezoeken/portopolis-antwerpen",
+"wikidata": "",
+"osm": "node/1151040406"
+},
+{
+"naam": "Jardin Géologique & la Maison de la Biodiversité",
+"lat": 50.48218,
+"lng": 3.98634,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1162258626"
+},
+{
+"naam": "Museum Gevaert-Minne",
+"lat": 51.00815,
+"lng": 3.61949,
+"adres": "Kapitteldreef 45, 9830 Sint-Martens-Latem",
+"website": "https://www.sint-martens-latem.be/gemeentelijk-museum-gevaert-minne",
+"wikidata": "Q13866173",
+"osm": "node/1169756382"
+},
+{
+"naam": "Tabaksmuseum",
+"lat": 50.77552,
+"lng": 3.03406,
+"adres": "",
+"website": "https://www.nationaaltabaksmuseum.be/",
+"wikidata": "Q4532880",
+"osm": "node/1174119433"
+},
+{
+"naam": "La Maison du Sucre",
+"lat": 50.66356,
+"lng": 3.6141,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1188062050"
+},
+{
+"naam": "Mö(h)renmuseum",
+"lat": 50.69183,
+"lng": 6.10565,
+"adres": "Berlotter Strasse 38, 4731 Raeren - Eynatten",
+"website": "https://www.meine-moehren.de/schon-gewusst/fun-facts",
+"wikidata": "",
+"osm": "node/1200202359"
+},
+{
+"naam": "Musée du Chanoine Puissant",
+"lat": 50.45524,
+"lng": 3.94692,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1255972576"
+},
+{
+"naam": "Musée d'histoire naturelle",
+"lat": 50.45695,
+"lng": 3.94808,
+"adres": "Rue des Gaillers 7",
+"website": "",
+"wikidata": "Q3329685",
+"osm": "node/1261448112"
+},
+{
+"naam": "Kortrijk 1302",
+"lat": 50.82898,
+"lng": 3.26748,
+"adres": "",
+"website": "https://www.kortrijk1302.be/",
+"wikidata": "Q2045153",
+"osm": "node/1263445627"
+},
+{
+"naam": "Texture Kortrijk",
+"lat": 50.83058,
+"lng": 3.25605,
+"adres": "Noordstraat 28, 8500 Kortrijk",
+"website": "https://www.texturekortrijk.be/",
+"wikidata": "Q18088805",
+"osm": "node/1264515775"
+},
+{
+"naam": "Töpfereimuseum Raeren",
+"lat": 50.67875,
+"lng": 6.12066,
+"adres": "",
+"website": "https://www.toepfereimuseum.org/",
+"wikidata": "",
+"osm": "node/1268706780"
+},
+{
+"naam": "Musée de la Meunerie et de la Boulangerie",
+"lat": 50.44169,
+"lng": 5.6663,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1315320272"
+},
+{
+"naam": "WOII-verzetsmuseum De Patrijs '44",
+"lat": 50.9022,
+"lng": 4.00489,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1317118548"
+},
+{
+"naam": "Witloofmuseum",
+"lat": 50.9409,
+"lng": 4.54693,
+"adres": "Dorpsstraat 9B, 1910 Kampenhout",
+"website": "https://www.kampenhout.be/witloofmuseum",
+"wikidata": "",
+"osm": "node/1333988328"
+},
+{
+"naam": "Uilenspiegelmuseum",
+"lat": 51.25132,
+"lng": 3.28194,
+"adres": "",
+"website": "https://www.visitdamme.be/uilenspiegelmuseum",
+"wikidata": "Q23670942",
+"osm": "node/1341445889"
+},
+{
+"naam": "Oorlogsmuseum",
+"lat": 50.97879,
+"lng": 3.08094,
+"adres": "Marktplaats 24, 8830 Hooglede",
+"website": "",
+"wikidata": "",
+"osm": "node/1363635190"
+},
+{
+"naam": "Musée de la Route",
+"lat": 50.4477,
+"lng": 3.94695,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1369338756"
+},
+{
+"naam": "Han 1900",
+"lat": 50.12473,
+"lng": 5.18869,
+"adres": "",
+"website": "https://www.han1900.be/fr/index.html",
+"wikidata": "",
+"osm": "node/1393055453"
+},
+{
+"naam": "Lumina",
+"lat": 51.21084,
+"lng": 3.22641,
+"adres": "",
+"website": "https://luminadomestica.be/",
+"wikidata": "Q511024",
+"osm": "node/1398777206"
+},
+{
+"naam": "Musée du Tram Vicinal",
+"lat": 50.34086,
+"lng": 4.27961,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1399681845"
+},
+{
+"naam": "Heemkundig museum",
+"lat": 51.00651,
+"lng": 3.8856,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1423786161"
+},
+{
+"naam": "Ten Duinen",
+"lat": 51.10964,
+"lng": 2.62873,
+"adres": "",
+"website": "",
+"wikidata": "Q50473174",
+"osm": "node/1448625227"
+},
+{
+"naam": "Heemmuseum",
+"lat": 51.26694,
+"lng": 4.71158,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1462189318"
+},
+{
+"naam": "Jakob Smitsmuseum",
+"lat": 51.21134,
+"lng": 5.13364,
+"adres": "",
+"website": "https://www.jakobsmits.be/",
+"wikidata": "",
+"osm": "node/1465357136"
+},
+{
+"naam": "Musée de la cloche",
+"lat": 50.08182,
+"lng": 5.2197,
+"adres": "Rue Grande 23, 6927 Tellin",
+"website": "",
+"wikidata": "",
+"osm": "node/1472061508"
+},
+{
+"naam": "Musée de l'Abeille",
+"lat": 50.56811,
+"lng": 5.58617,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1554851552"
+},
+{
+"naam": "Gasthuismuseum",
+"lat": 51.16211,
+"lng": 4.99918,
+"adres": "Gasthuisstraat 1, 2440 Geel",
+"website": "https://www.gasthuismuseumgeel.be/",
+"wikidata": "Q2107539",
+"osm": "node/1611178794"
+},
+{
+"naam": "Museum Donkmeer",
+"lat": 51.04319,
+"lng": 3.98059,
+"adres": "",
+"website": "",
+"wikidata": "Q106556363",
+"osm": "node/1624993284"
+},
+{
+"naam": "Fotomuseum Antwerpen",
+"lat": 51.20903,
+"lng": 4.38763,
+"adres": "Waalsekaai 47, 2000 Antwerpen",
+"website": "",
+"wikidata": "Q2635059",
+"osm": "node/1629898273"
+},
+{
+"naam": "Espace Arthur Masson",
+"lat": 50.09292,
+"lng": 4.66635,
+"adres": "Rue Eugène Defraire 36, 5670 Treignes",
+"website": "https://www.espacemasson.be/",
+"wikidata": "",
+"osm": "node/1696090690"
+},
+{
+"naam": "Musée du Malgré-Tout",
+"lat": 50.09132,
+"lng": 4.68062,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1696090693"
+},
+{
+"naam": "Museum History 44",
+"lat": 50.17805,
+"lng": 5.66573,
+"adres": "Bérismenil 35, 6982 Samrée",
+"website": "https://history44.webs.com/",
+"wikidata": "",
+"osm": "node/1716403286"
+},
+{
+"naam": "Parlamentarium",
+"lat": 50.84009,
+"lng": 4.37433,
+"adres": "",
+"website": "https://visiting.europarl.europa.eu/en/visitor-offer/brussels/parlamentarium",
+"wikidata": "Q8062880",
+"osm": "node/1755861324"
+},
+{
+"naam": "MoMu",
+"lat": 51.2173,
+"lng": 4.3996,
+"adres": "Nationalestraat 28, 2000 Antwerpen",
+"website": "https://www.momu.be/",
+"wikidata": "Q2799943",
+"osm": "node/1782364853"
+},
+{
+"naam": "Salle Saint-Georges",
+"lat": 50.45474,
+"lng": 3.95199,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1794051445"
+},
+{
+"naam": "Museum Het Gasthuis",
+"lat": 51.09515,
+"lng": 4.49675,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1799245446"
+},
+{
+"naam": "Wetterpark",
+"lat": 50.41009,
+"lng": 6.37366,
+"adres": "Am Weißer Stein 29, 53940 Hellenthal",
+"website": "https://www.wetterpark-weisser-stein.de/",
+"wikidata": "",
+"osm": "node/1799587279"
+},
+{
+"naam": "Nautisch Bezoekerscentrum Rupelstreek",
+"lat": 51.08314,
+"lng": 4.37629,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1925173779"
+},
+{
+"naam": "Musée de la principauté de Stavelot-Malmedy",
+"lat": 50.39346,
+"lng": 5.93158,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1931222333"
+},
+{
+"naam": "Musée du Circuit de Spa-Francorchamps",
+"lat": 50.39373,
+"lng": 5.93222,
+"adres": "Cour de l'Abbaye 1, 4970 Stavelot",
+"website": "",
+"wikidata": "",
+"osm": "node/1931226811"
+},
+{
+"naam": "Musée Guillaume Apollinaire",
+"lat": 50.39359,
+"lng": 5.93229,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1931226817"
+},
+{
+"naam": "Musée de la fraise - Strawberry museum",
+"lat": 50.41672,
+"lng": 4.87911,
+"adres": "Chaussée de Dinant 1037, 5100 Wépion",
+"website": "https://www.museedelafraise.com/",
+"wikidata": "Q107293243",
+"osm": "node/1962381590"
+},
+{
+"naam": "Choco-Story",
+"lat": 51.21081,
+"lng": 3.22628,
+"adres": "Wijnzakstraat 2",
+"website": "https://www.choco-story.be/",
+"wikidata": "Q2747092",
+"osm": "node/1976192745"
+},
+{
+"naam": "Musée du Corps de Cavalerie Français 1940",
+"lat": 50.67424,
+"lng": 4.9841,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1976961088"
+},
+{
+"naam": "Museum Godhuis Belle",
+"lat": 50.84976,
+"lng": 2.88627,
+"adres": "Rijselstraat 38, 8900 Ieper",
+"website": "",
+"wikidata": "",
+"osm": "node/1986875259"
+},
+{
+"naam": "Onderwijsmuseum",
+"lat": 50.85029,
+"lng": 2.88112,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1986915119"
+},
+{
+"naam": "Heemkring De Drie Rozen",
+"lat": 51.26345,
+"lng": 4.55529,
+"adres": "Kerkstraat 41-45, 2970 's-Gravenwezel",
+"website": "https://www.dedrierozen.be/",
+"wikidata": "Q106557364",
+"osm": "node/1995904724"
+},
+{
+"naam": "Malmundarium",
+"lat": 50.42709,
+"lng": 6.02749,
+"adres": "Place du Châtelet 10, Malmedy",
+"website": "https://www.malmundarium.be",
+"wikidata": "",
+"osm": "node/2018449851"
+},
+{
+"naam": "Archivothèque de la Haute Ardenne Centre de documentation",
+"lat": 50.47261,
+"lng": 6.11898,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2031586109"
+},
+{
+"naam": "Maison Leffe",
+"lat": 50.25707,
+"lng": 4.91101,
+"adres": "",
+"website": "https://leffe.com/en/maison-leffe",
+"wikidata": "",
+"osm": "node/2033197851"
+},
+{
+"naam": "Heilig Paterke",
+"lat": 50.93226,
+"lng": 5.33625,
+"adres": "",
+"website": "https://www.hasselt.be/nl/203/content/1532/museum-heilig-paterke.html",
+"wikidata": "",
+"osm": "node/2069249271"
+},
+{
+"naam": "Aster berkhofmuseum",
+"lat": 51.32933,
+"lng": 4.78225,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2072812864"
+},
+{
+"naam": "Maison Van Gogh",
+"lat": 50.4071,
+"lng": 3.83276,
+"adres": "Rue Wilson 221, 7340 Colfontaine",
+"website": "",
+"wikidata": "",
+"osm": "node/2117024674"
+},
+{
+"naam": "Mijndepot",
+"lat": 50.99467,
+"lng": 5.53577,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2143264756"
+},
+{
+"naam": "Bosmuseum Jan van Ruusbroec",
+"lat": 50.76859,
+"lng": 4.44151,
+"adres": "Duboislaan 2",
+"website": "",
+"wikidata": "",
+"osm": "node/2184273615"
+},
+{
+"naam": "Musée du Tir à l'Arc",
+"lat": 50.72297,
+"lng": 4.51328,
+"adres": "Rue Auguste Lannoye 32, 1332 Rixensart",
+"website": "https://si-rixensart.be/tir-arc/",
+"wikidata": "",
+"osm": "node/2216377004"
+},
+{
+"naam": "ArsFIGURA",
+"lat": 50.3525,
+"lng": 6.38367,
+"adres": "Hergersberg 1, 4760 Büllingen",
+"website": "http://arsfigura.arskrippana.net/",
+"wikidata": "Q2655080",
+"osm": "node/2225744367"
+},
+{
+"naam": "ArsKRIPPANA",
+"lat": 50.35237,
+"lng": 6.38393,
+"adres": "Hergersberg 4, 4760 Büllingen",
+"website": "https://www.arskrippana.net/",
+"wikidata": "Q705092",
+"osm": "node/2225744372"
+},
+{
+"naam": "gevangenis museum",
+"lat": 51.35546,
+"lng": 4.82564,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2237771858"
+},
+{
+"naam": "Musée Alexandre-Louis Martin",
+"lat": 50.44336,
+"lng": 4.2542,
+"adres": "Place de Carnières 51",
+"website": "",
+"wikidata": "",
+"osm": "node/2247165585"
+},
+{
+"naam": "Musée du souvenir 40-45",
+"lat": 50.65395,
+"lng": 4.77667,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2288029916"
+},
+{
+"naam": "Doornzelemolen",
+"lat": 51.14006,
+"lng": 3.758,
+"adres": "",
+"website": "",
+"wikidata": "Q2887964",
+"osm": "node/2289940348"
+},
+{
+"naam": "Musée François Duesberg",
+"lat": 50.45374,
+"lng": 3.94515,
+"adres": "Square Franklin Delano Roosevelt 12, 7000 Mons",
+"website": "",
+"wikidata": "Q2188694",
+"osm": "node/2292618659"
+},
+{
+"naam": "Ecomuseum en Archief van de Boomse Baksteen",
+"lat": 51.09305,
+"lng": 4.3519,
+"adres": "Noeveren 67",
+"website": "https://www.steenbakkerijmuseum.be/",
+"wikidata": "",
+"osm": "node/2339126224"
+},
+{
+"naam": "Musée de la Police Intégrée - Museum van de Geïntegreerde Politie",
+"lat": 50.82668,
+"lng": 4.39107,
+"adres": "",
+"website": "https://www.visit.brussels/fr/visiteurs/venue-details.Musee-de-la-police-integree.245012",
+"wikidata": "",
+"osm": "node/2351112587"
+},
+{
+"naam": "Espace muséal Emile Verhaeren",
+"lat": 50.34578,
+"lng": 3.70514,
+"adres": "",
+"website": "https://www.visitmons.be/fr/sites-et-musees/espace-museal-emile-verhaeren-532848",
+"wikidata": "",
+"osm": "node/2351469884"
+},
+{
+"naam": "Museum voor Stenen Voorwerpen",
+"lat": 51.054,
+"lng": 3.73651,
+"adres": "",
+"website": "",
+"wikidata": "Q2195107",
+"osm": "node/2365493578"
+},
+{
+"naam": "Hombourg (History Park)",
+"lat": 50.72341,
+"lng": 5.91281,
+"adres": "",
+"website": "https://historypark.eu/",
+"wikidata": "",
+"osm": "node/2365572748"
+},
+{
+"naam": "Oorlogsmuseum",
+"lat": 51.18342,
+"lng": 4.40151,
+"adres": "2020",
+"website": "https://bunkermuseumantwerpen.be/",
+"wikidata": "Q15080293",
+"osm": "node/2376124832"
+},
+{
+"naam": "Het Letterenhuis",
+"lat": 51.22281,
+"lng": 4.40473,
+"adres": "Minderbroedersstraat 22, 2000 Antwerpen",
+"website": "https://www.letterenhuis.be/",
+"wikidata": "Q3813695",
+"osm": "node/2413530067"
+},
+{
+"naam": "Snijders & Rockoxhuis",
+"lat": 51.22173,
+"lng": 4.40608,
+"adres": "",
+"website": "https://www.snijdersrockoxhuis.be",
+"wikidata": "Q2662909",
+"osm": "node/2413530148"
+},
+{
+"naam": "Bardelare museum",
+"lat": 51.18431,
+"lng": 3.63683,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2414598284"
+},
+{
+"naam": "La Touraille (Musée des outils anciens)",
+"lat": 50.5447,
+"lng": 4.53111,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2420936658"
+},
+{
+"naam": "Musée de Chine des Missionnaires de Scheut - Chinamuseum",
+"lat": 50.84702,
+"lng": 4.30565,
+"adres": "",
+"website": "",
+"wikidata": "Q28841853",
+"osm": "node/2430169328"
+},
+{
+"naam": "Maquistory",
+"lat": 50.64865,
+"lng": 3.96296,
+"adres": "Rue de Saint-Marcoult, 7830 Silly",
+"website": "",
+"wikidata": "",
+"osm": "node/2435299139"
+},
+{
+"naam": "Musée Camille Lemonnier - Camille Lemonnier Museum",
+"lat": 50.83609,
+"lng": 4.36877,
+"adres": "",
+"website": "",
+"wikidata": "Q67203750",
+"osm": "node/2441937655"
+},
+{
+"naam": "Espace Allende",
+"lat": 50.81342,
+"lng": 4.38231,
+"adres": "",
+"website": "https://musees.ulb.be/fr/salle-allende",
+"wikidata": "",
+"osm": "node/2465448020"
+},
+{
+"naam": "Belgian Chocolate Village",
+"lat": 50.86482,
+"lng": 4.32994,
+"adres": "",
+"website": "https://www.belgianchocolatevillage.be/",
+"wikidata": "Q13437154",
+"osm": "node/2481629936"
+},
+{
+"naam": "Archief en Museum voor het Vlaams Leven te Brussel",
+"lat": 50.85524,
+"lng": 4.34901,
+"adres": "",
+"website": "https://www.amvb.be/",
+"wikidata": "Q2860524",
+"osm": "node/2506176872"
+},
+{
+"naam": "Musée Belge de la Franc-Maçonnerie - Belgisch Museum van de Vrijmetselarij",
+"lat": 50.85299,
+"lng": 4.35154,
+"adres": "",
+"website": "http://mbfm.be/",
+"wikidata": "Q16665619",
+"osm": "node/2509496179"
+},
+{
+"naam": "Musée Français",
+"lat": 50.58552,
+"lng": 4.63842,
+"adres": "",
+"website": "",
+"wikidata": "Q17635472",
+"osm": "node/2513223763"
+},
+{
+"naam": "Librarium",
+"lat": 50.84372,
+"lng": 4.35546,
+"adres": "",
+"website": "https://www.kbr.be/librarium",
+"wikidata": "",
+"osm": "node/2514192408"
+},
+{
+"naam": "Archives et Musée de la Littérature - Archief en Museum van de Franstalige Literatuur",
+"lat": 50.84366,
+"lng": 4.35534,
+"adres": "",
+"website": "http://www.aml-cfwb.be/",
+"wikidata": "Q96998633",
+"osm": "node/2514192428"
+},
+{
+"naam": "Musée BELvue - BELvue Museum",
+"lat": 50.84261,
+"lng": 4.36069,
+"adres": "",
+"website": "https://belvue.be/",
+"wikidata": "Q728437",
+"osm": "node/2514258897"
+},
+{
+"naam": "Forgotten Times",
+"lat": 51.35765,
+"lng": 4.30732,
+"adres": "Zoutestraat 190",
+"website": "https://www.americanlegend.be",
+"wikidata": "",
+"osm": "node/2559989293"
+},
+{
+"naam": "Emile Verhaerenmuseum",
+"lat": 51.05655,
+"lng": 4.20322,
+"adres": "",
+"website": "https://emileverhaeren.be/nl/museum/",
+"wikidata": "",
+"osm": "node/2576145025"
+},
+{
+"naam": "Musée Braille - BrailleMuseum",
+"lat": 50.83465,
+"lng": 4.34077,
+"adres": "",
+"website": "https://www.braille.be/fr/musee-braille",
+"wikidata": "",
+"osm": "node/2579019022"
+},
+{
+"naam": "Musée Charlier - Charliermuseum",
+"lat": 50.84756,
+"lng": 4.36993,
+"adres": "",
+"website": "http://www.charliermuseum.be",
+"wikidata": "Q256200",
+"osm": "node/2583649779"
+},
+{
+"naam": "Goalmine",
+"lat": 51.00439,
+"lng": 5.53249,
+"adres": "",
+"website": "",
+"wikidata": "Q106519275",
+"osm": "node/2594488736"
+},
+{
+"naam": "Caermersklooster",
+"lat": 51.05858,
+"lng": 3.72233,
+"adres": "Vrouwebroersstraat",
+"website": "",
+"wikidata": "Q1858032",
+"osm": "node/2627642121"
+},
+{
+"naam": "Kunstlocatie Würth",
+"lat": 51.2995,
+"lng": 4.93681,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2653573836"
+},
+{
+"naam": "Musée du CPAS de Bruxelles - Museum van het OCMW van Brussel",
+"lat": 50.83534,
+"lng": 4.34725,
+"adres": "",
+"website": "https://cpas-ocmwmuseum.be/",
+"wikidata": "Q23893733",
+"osm": "node/2659563272"
+},
+{
+"naam": "Schieferstollen Recht",
+"lat": 50.32234,
+"lng": 6.05712,
+"adres": "Zum Schieferstollen 31",
+"website": "https://www.schieferstollen-recht.be",
+"wikidata": "",
+"osm": "node/2665165693"
+},
+{
+"naam": "Hooge Crater Museum",
+"lat": 50.84655,
+"lng": 2.94357,
+"adres": "",
+"website": "https://www.hoogecrater.com/en/",
+"wikidata": "Q24017960",
+"osm": "node/2680779359"
+},
+{
+"naam": "Delvaux museum",
+"lat": 51.10581,
+"lng": 2.61038,
+"adres": "Paul Delvauxlaan 42, 8670 Koksijde",
+"website": "",
+"wikidata": "Q1860762",
+"osm": "node/2682261660"
+},
+{
+"naam": "Musée Communal de Huy",
+"lat": 50.51875,
+"lng": 5.24346,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2701075192"
+},
+{
+"naam": "Musée de la vie ordinaire",
+"lat": 50.83187,
+"lng": 4.3435,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2727516162"
+},
+{
+"naam": "Musée des Beaux-Arts - Musea voor Schone Kunsten",
+"lat": 50.74493,
+"lng": 3.21095,
+"adres": "Rue Roger Salengro - Roger Salengrostraat 2, 7700 Mouscron",
+"website": "",
+"wikidata": "",
+"osm": "node/2736146998"
+},
+{
+"naam": "Musée du Vieux Nimy",
+"lat": 50.47469,
+"lng": 3.95856,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2767499003"
+},
+{
+"naam": "Maison de l'Histoire et du Patrimoine",
+"lat": 50.63061,
+"lng": 4.45414,
+"adres": "",
+"website": "https://genappehistoire.be/",
+"wikidata": "",
+"osm": "node/2799505676"
+},
+{
+"naam": "Maison du patrimoine médiéval mosan",
+"lat": 50.27267,
+"lng": 4.89811,
+"adres": "Place du Bailliage 16, 5500 Bouvignes-sur-Meuse",
+"website": "https://mpmm.be",
+"wikidata": "Q2404512",
+"osm": "node/2850062186"
+},
+{
+"naam": "Musée de la Fraise et de la Vie d'Antan",
+"lat": 50.67296,
+"lng": 5.58481,
+"adres": "",
+"website": "https://fraisevottem.wixsite.com/musee",
+"wikidata": "",
+"osm": "node/2915121971"
+},
+{
+"naam": "World War II Memory Museum",
+"lat": 50.7451,
+"lng": 5.73084,
+"adres": "Rue de Maëstricht 29, 4607 Berneau",
+"website": "https://www.wwii-memory-museum.com",
+"wikidata": "",
+"osm": "node/2952898756"
+},
+{
+"naam": "Maison Vinette",
+"lat": 50.42521,
+"lng": 6.03518,
+"adres": "Route de Chôdes 1",
+"website": "",
+"wikidata": "",
+"osm": "node/2959096259"
+},
+{
+"naam": "Gekkefietsenmuseum",
+"lat": 51.09289,
+"lng": 3.5723,
+"adres": "",
+"website": "http://www.oudesmisse.be/",
+"wikidata": "",
+"osm": "node/2978182188"
+},
+{
+"naam": "Le musée du fort de Huy",
+"lat": 50.51701,
+"lng": 5.2372,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2981867685"
+},
+{
+"naam": "Maison de la flore",
+"lat": 50.66301,
+"lng": 5.15482,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3006025464"
+},
+{
+"naam": "Brugs Biermuseum",
+"lat": 51.20858,
+"lng": 3.22545,
+"adres": "Breidelstraat 3",
+"website": "https://mybeerexperience.com",
+"wikidata": "Q18549518",
+"osm": "node/3033526245"
+},
+{
+"naam": "Omtrent Den Hover",
+"lat": 51.13191,
+"lng": 4.33063,
+"adres": "Bernardusabdij 4 4",
+"website": "http://heemkundigekringheymissen.tk/museum/",
+"wikidata": "",
+"osm": "node/3063800283"
+},
+{
+"naam": "Musée du Chanoine Puissant",
+"lat": 50.45444,
+"lng": 3.94746,
+"adres": "Rue Notre-Dame Débonnaire 22",
+"website": "",
+"wikidata": "Q3329107",
+"osm": "node/3064591477"
+},
+{
+"naam": "Artothèque",
+"lat": 50.45428,
+"lng": 3.94526,
+"adres": "Rue Claude de Bettignies 3",
+"website": "https://musees-expos.mons.be/",
+"wikidata": "Q59915558",
+"osm": "node/3064717546"
+},
+{
+"naam": "Scouts- en Gidsenmuseum",
+"lat": 50.88347,
+"lng": 4.6996,
+"adres": "Sint-Geertruiabdij 5, 3000 Leuven",
+"website": "https://www.scoutsmuseum.be/",
+"wikidata": "Q106556681",
+"osm": "node/3118947822"
+},
+{
+"naam": "Ardois'alle",
+"lat": 49.8361,
+"lng": 4.9666,
+"adres": "",
+"website": "https://ardoisalle.be",
+"wikidata": "",
+"osm": "node/3120851598"
+},
+{
+"naam": "Au Coeur de l'Ardoise",
+"lat": 49.8125,
+"lng": 5.2722,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3120851599"
+},
+{
+"naam": "Musée bruxellois du Moulin et de l'Alimentation - Brussels Museum van de Molen en de Voeding",
+"lat": 50.87325,
+"lng": 4.39501,
+"adres": "",
+"website": "https://www.moulindevere.be/",
+"wikidata": "Q3329505",
+"osm": "node/3137924611"
+},
+{
+"naam": "Eendenkooi",
+"lat": 51.03957,
+"lng": 3.97695,
+"adres": "",
+"website": "https://www.berlare.be/eendenkooi.html",
+"wikidata": "",
+"osm": "node/3152393099"
+},
+{
+"naam": "Riekend Rustpunt",
+"lat": 51.01864,
+"lng": 3.98136,
+"adres": "",
+"website": "",
+"wikidata": "Q2032657",
+"osm": "node/3154092673"
+},
+{
+"naam": "Stadsmuseum 't Schippershof",
+"lat": 50.79267,
+"lng": 3.12309,
+"adres": "",
+"website": "",
+"wikidata": "Q2611559",
+"osm": "node/3168152521"
+},
+{
+"naam": "Venn- und Waldmuseum",
+"lat": 50.58588,
+"lng": 6.12968,
+"adres": "Ternell 2 - 3, 4700 Eupen",
+"website": "",
+"wikidata": "",
+"osm": "node/3179862961"
+},
+{
+"naam": "Victor's Museum",
+"lat": 50.18522,
+"lng": 5.94059,
+"adres": "Rue du Centre 3, 6670 Gouvy",
+"website": "https://gouvy.eu/tourisme-si/collection-de-radios-anciennes",
+"wikidata": "",
+"osm": "node/3188129279"
+},
+{
+"naam": "Musée Liégeois du Luminaire",
+"lat": 50.64715,
+"lng": 5.57697,
+"adres": "Rue Mère Dieu 2, 4000 Liège",
+"website": "http://lesmuseesdeliege.be/mulum/",
+"wikidata": "",
+"osm": "node/3261602866"
+},
+{
+"naam": "Musée de la Gourmandise",
+"lat": 50.55715,
+"lng": 5.36144,
+"adres": "Chaussée Freddy Terwagne 132a, 4480 Hermalle-sous-Huy",
+"website": "https://www.musee-gourmandise.be",
+"wikidata": "Q2688040",
+"osm": "node/3356873104"
+},
+{
+"naam": "QG Brigadier Général Anthony McAuliffe",
+"lat": 50.00812,
+"lng": 5.71957,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3406752585"
+},
+{
+"naam": "Musée 101st Airborn",
+"lat": 49.99925,
+"lng": 5.71212,
+"adres": "",
+"website": "https://101airbornemuseumbastogne.com",
+"wikidata": "",
+"osm": "node/3406753944"
+},
+{
+"naam": "Ecomusée",
+"lat": 50.69512,
+"lng": 3.72214,
+"adres": "",
+"website": "https://www.ecomusee.eu",
+"wikidata": "Q3578596",
+"osm": "node/3478789455"
+},
+{
+"naam": "Musée de la Banque nationale de Belgique - Museum van de Nationale Bank van België",
+"lat": 50.8498,
+"lng": 4.3572,
+"adres": "",
+"website": "https://www.nbbmuseum.be",
+"wikidata": "Q19974092",
+"osm": "node/3506769937"
+},
+{
+"naam": "Musée de la Rubanerie",
+"lat": 50.76643,
+"lng": 3.00221,
+"adres": "Rue des Arts, 7780 Comines",
+"website": "",
+"wikidata": "",
+"osm": "node/3514463553"
+},
+{
+"naam": "Museum van Heemkundige Kring",
+"lat": 51.14782,
+"lng": 4.29817,
+"adres": "",
+"website": "https://www.wissekerke.be/",
+"wikidata": "",
+"osm": "node/3560597111"
+},
+{
+"naam": "Godelievemuseum",
+"lat": 51.1499,
+"lng": 2.92692,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3613024654"
+},
+{
+"naam": "Z.V.S. Museum",
+"lat": 50.27995,
+"lng": 6.13032,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3614290866"
+},
+{
+"naam": "Torture Museum Oude Steen",
+"lat": 51.20764,
+"lng": 3.22628,
+"adres": "Wollestraat 29D",
+"website": "https://www.torturemuseum.be/",
+"wikidata": "Q56294596",
+"osm": "node/3634680109"
+},
+{
+"naam": "Bezoekerscentrum Fort 4",
+"lat": 51.1747,
+"lng": 4.45881,
+"adres": "",
+"website": "https://www.mortsel.be/fort-4",
+"wikidata": "",
+"osm": "node/3672594530"
+},
+{
+"naam": "MUZE'UM L",
+"lat": 50.92017,
+"lng": 3.12913,
+"adres": "",
+"website": "https://www.muzeuml.be/",
+"wikidata": "",
+"osm": "node/3700729494"
+},
+{
+"naam": "Muséum des sciences naturelles de Belgique - Museum voor Natuurwetenschappen van België",
+"lat": 50.83651,
+"lng": 4.37649,
+"adres": "",
+"website": "https://www.naturalsciences.be",
+"wikidata": "Q222297",
+"osm": "node/3824736478"
+},
+{
+"naam": "Brug van Vroenhoven",
+"lat": 50.83051,
+"lng": 5.64183,
+"adres": "Maastrichtersteenweg 212, 3770 Vroenhoven (Riemst)",
+"website": "https://www.debrugvanvroenhoven.be/",
+"wikidata": "Q56396382",
+"osm": "node/3825351116"
+},
+{
+"naam": "Musée des chasseurs à pieds",
+"lat": 50.41113,
+"lng": 4.45116,
+"adres": "",
+"website": "",
+"wikidata": "Q3330126",
+"osm": "node/3846539320"
+},
+{
+"naam": "Museum De Schuur vzw",
+"lat": 51.14687,
+"lng": 4.30407,
+"adres": "Lange Gaanweg 22",
+"website": "http://www.museumdeschuur.be/",
+"wikidata": "Q106519387",
+"osm": "node/3849825759"
+},
+{
+"naam": "Brussels Comics Figurines Museum",
+"lat": 50.84602,
+"lng": 4.35604,
+"adres": "",
+"website": "https://www.brussels-comics-figurines-museum.be/",
+"wikidata": "Q3328436",
+"osm": "node/3859757967"
+},
+{
+"naam": "Musée Belge de la Radiologie - Belgisch Museum voor Radiologie",
+"lat": 50.90717,
+"lng": 4.39088,
+"adres": "",
+"website": "http://www.radiology-museum.be/",
+"wikidata": "Q23893730",
+"osm": "node/3859757968"
+},
+{
+"naam": "Musée Fin de siècle - Fin de siècle Museum",
+"lat": 50.84175,
+"lng": 4.35799,
+"adres": "",
+"website": "https://www.fine-arts-museum.be/en/museums/musee-fin-de-siecle-museum",
+"wikidata": "Q17354571",
+"osm": "node/3859789657"
+},
+{
+"naam": "Musée Oldmasters - Oldmasters Museum",
+"lat": 50.84159,
+"lng": 4.35776,
+"adres": "",
+"website": "https://www.fine-arts-museum.be/en/museums/musee-oldmasters-museum",
+"wikidata": "Q3330782",
+"osm": "node/3859789659"
+},
+{
+"naam": "Art & marges musée - Art & marges museum",
+"lat": 50.83477,
+"lng": 4.34643,
+"adres": "",
+"website": "https://www.artetmarges.be",
+"wikidata": "Q23893732",
+"osm": "node/3860512418"
+},
+{
+"naam": "CINEMATEK",
+"lat": 50.8441,
+"lng": 4.36014,
+"adres": "",
+"website": "https://cinematek.be",
+"wikidata": "Q2419294",
+"osm": "node/3860518453"
+},
+{
+"naam": "Musée Couvreur - Couvreur Museum",
+"lat": 50.8513,
+"lng": 4.45553,
+"adres": "",
+"website": "https://uclouvain.be/fr/sites/woluwe/musee-couvreur.html",
+"wikidata": "",
+"osm": "node/3860582546"
+},
+{
+"naam": "Musée des Brasseurs belges - Museum van de Belgische Brouwers",
+"lat": 50.84625,
+"lng": 4.35253,
+"adres": "",
+"website": "https://beermuseum.be",
+"wikidata": "Q29534172",
+"osm": "node/3860862304"
+},
+{
+"naam": "Musée des Sœurs Noires - Museum van de Zwartzusters",
+"lat": 50.86681,
+"lng": 4.31787,
+"adres": "",
+"website": "http://www.basilicakoekelberg.be/documents/museum/album-zwartzusters.xml?lang=fr",
+"wikidata": "",
+"osm": "node/3860871365"
+},
+{
+"naam": "Maison Marc Sleen - Huis Marc Sleen",
+"lat": 50.85085,
+"lng": 4.36001,
+"adres": "",
+"website": "https://www.marcsleen.be/",
+"wikidata": "Q1846894",
+"osm": "node/3862188901"
+},
+{
+"naam": "Imprimarium",
+"lat": 50.84362,
+"lng": 4.35527,
+"adres": "",
+"website": "https://www.kbr.be/fr/musee-de-limprimerie/",
+"wikidata": "Q23893731",
+"osm": "node/3862253611"
+},
+{
+"naam": "Musée de la Médecine - Geneeskundemuseum",
+"lat": 50.81396,
+"lng": 4.26782,
+"adres": "",
+"website": "https://www.museemedecine.be/",
+"wikidata": "Q3329930",
+"osm": "node/3862356567"
+},
+{
+"naam": "Musée des Égouts - Riolenmuseum",
+"lat": 50.84462,
+"lng": 4.33884,
+"adres": "",
+"website": "https://www.sewermuseum.brussels",
+"wikidata": "Q23893729",
+"osm": "node/3862380057"
+},
+{
+"naam": "Musée International de la Marionnette - Internationaal Marionettenmuseum",
+"lat": 50.80193,
+"lng": 4.39253,
+"adres": "",
+"website": "https://www.theatreperuchet.be/musee",
+"wikidata": "",
+"osm": "node/3862683505"
+},
+{
+"naam": "Musée d'Art Religieux Moderne - Museum van Moderne Religieuze kunst",
+"lat": 50.86696,
+"lng": 4.31696,
+"adres": "",
+"website": "http://www.basilicakoekelberg.be/documents/museum/album-mmrk.xml?lang=fr",
+"wikidata": "",
+"osm": "node/3866875764"
+},
+{
+"naam": "Design Museum Brussels",
+"lat": 50.89766,
+"lng": 4.34131,
+"adres": "",
+"website": "https://designmuseum.brussels/",
+"wikidata": "Q28149770",
+"osm": "node/3888696168"
+},
+{
+"naam": "Musée de la Via Tihangeoisse",
+"lat": 50.52708,
+"lng": 5.25855,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4004822189"
+},
+{
+"naam": "Lint Heemmuseum \"Den Aker\"",
+"lat": 51.12761,
+"lng": 4.49261,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4012533853"
+},
+{
+"naam": "'t Smiske",
+"lat": 51.00093,
+"lng": 4.59037,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4163360522"
+},
+{
+"naam": "Museum aan de Grens Het Kaske",
+"lat": 51.44694,
+"lng": 5.04283,
+"adres": "",
+"website": "https://www.nicolaus-poppelius.be/museum/",
+"wikidata": "",
+"osm": "node/4310296219"
+},
+{
+"naam": "Vondhoeve",
+"lat": 51.44106,
+"lng": 5.04054,
+"adres": "Vond 49",
+"website": "https://vondhoeve.com/",
+"wikidata": "",
+"osm": "node/4328354008"
+},
+{
+"naam": "Centre d'innovation et de design",
+"lat": 50.43521,
+"lng": 3.83743,
+"adres": "Rue Sainte-Louise 82, 7301 Hornu",
+"website": "",
+"wikidata": "",
+"osm": "node/4387298991"
+},
+{
+"naam": "Musée du Château Fort de Logne",
+"lat": 50.39449,
+"lng": 5.54961,
+"adres": "Rue de La Bouverie 1, 4190 Vieuxville",
+"website": "",
+"wikidata": "",
+"osm": "node/4411643376"
+},
+{
+"naam": "Museum of Illusions",
+"lat": 50.85073,
+"lng": 4.35362,
+"adres": "",
+"website": "https://museumofillusions.be/",
+"wikidata": "",
+"osm": "node/4418285614"
+},
+{
+"naam": "Musée 40 - 45",
+"lat": 50.29011,
+"lng": 5.66031,
+"adres": "Voie Habotte",
+"website": "",
+"wikidata": "",
+"osm": "node/4535458720"
+},
+{
+"naam": "ZLDR Luchtfabriek",
+"lat": 51.03985,
+"lng": 5.32827,
+"adres": "Schachtplein 5, 3550 Heusden-Zolder",
+"website": "https://hetvervolg.org/zldr-luchtfabriek/",
+"wikidata": "",
+"osm": "node/4560188519"
+},
+{
+"naam": "Illusion Brussels",
+"lat": 50.84571,
+"lng": 4.35339,
+"adres": "",
+"website": "https://illusionbrussels.be/",
+"wikidata": "",
+"osm": "node/4577510111"
+},
+{
+"naam": "La Maison de la Marionnette - Het Marionettenhuis",
+"lat": 50.8473,
+"lng": 4.35337,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4609557916"
+},
+{
+"naam": "Musée de la Bataille des Ardennes",
+"lat": 50.18335,
+"lng": 5.57592,
+"adres": "Rue Châmont 5, La Roche-en-Ardenne",
+"website": "http://www.batarden.be/",
+"wikidata": "",
+"osm": "node/4632131224"
+},
+{
+"naam": "De Salons",
+"lat": 51.16813,
+"lng": 4.14238,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4637461167"
+},
+{
+"naam": "Openlucht museum WO 1",
+"lat": 50.84646,
+"lng": 2.94541,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4693648391"
+},
+{
+"naam": "Famenne & Art Museum",
+"lat": 50.22685,
+"lng": 5.34354,
+"adres": "Rue du Commerce 17, 6900 Marche-en-Famenne",
+"website": "http://musee.marche.be/",
+"wikidata": "",
+"osm": "node/4745042162"
+},
+{
+"naam": "ING Gallery",
+"lat": 50.84187,
+"lng": 4.35973,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4769848921"
+},
+{
+"naam": "GardeRobe MannekenPis",
+"lat": 50.84412,
+"lng": 4.35102,
+"adres": "",
+"website": "https://www.mannekenpis.brussels/",
+"wikidata": "Q107293126",
+"osm": "node/4895319021"
+},
+{
+"naam": "Étains \"filés\" et autres fer'art'ages",
+"lat": 50.48608,
+"lng": 4.15303,
+"adres": "",
+"website": "http://www.metalicart.be/infos.html",
+"wikidata": "",
+"osm": "node/4949292172"
+},
+{
+"naam": "Plattelandscentrum",
+"lat": 51.24023,
+"lng": 3.52501,
+"adres": "Leemweg 24, 9980 Sint-Laureins",
+"website": "",
+"wikidata": "Q106557215",
+"osm": "node/4974099892"
+},
+{
+"naam": "Parcum",
+"lat": 50.86474,
+"lng": 4.71707,
+"adres": "Abdij van Park 7, 3001 Heverlee",
+"website": "https://www.parcum.be/",
+"wikidata": "",
+"osm": "node/5018250622"
+},
+{
+"naam": "Rijn- en Binnenvaartmuseum",
+"lat": 51.23986,
+"lng": 4.40378,
+"adres": "Droogdokkenweg 4",
+"website": "https://www.rijnenbinnenvaartmuseum.be",
+"wikidata": "",
+"osm": "node/5027285582"
+},
+{
+"naam": "Musée d'Ansembourg",
+"lat": 50.64702,
+"lng": 5.58214,
+"adres": "",
+"website": "",
+"wikidata": "Q2478313",
+"osm": "node/5030612115"
+},
+{
+"naam": "MoMuse",
+"lat": 50.85781,
+"lng": 4.33798,
+"adres": "",
+"website": "https://www.momuse.be/",
+"wikidata": "Q29957439",
+"osm": "node/5055592837"
+},
+{
+"naam": "Musée de l'orfèvrerie de la Communauté française de Belgique",
+"lat": 50.52525,
+"lng": 4.27013,
+"adres": "",
+"website": "",
+"wikidata": "Q17189906",
+"osm": "node/5056743788"
+},
+{
+"naam": "Musée du miel",
+"lat": 50.3643,
+"lng": 4.28477,
+"adres": "Rue de la Fontaine Pépin 12, 6540",
+"website": "https://www.museedumiel.be/",
+"wikidata": "",
+"osm": "node/5057676221"
+},
+{
+"naam": "Eugeen Van Mieghem Museum",
+"lat": 51.22149,
+"lng": 4.39755,
+"adres": "Ernest Van Dijckkaai 9, 2000",
+"website": "https://www.vanmieghemmuseum.com/",
+"wikidata": "Q32845567",
+"osm": "node/5076293608"
+},
+{
+"naam": "Museum De Reede",
+"lat": 51.22176,
+"lng": 4.39769,
+"adres": "Ernest Van Dijckkaai 7, 2000",
+"website": "https://museum-dereede.com/",
+"wikidata": "Q24471974",
+"osm": "node/5076293609"
+},
+{
+"naam": "Musée Gretry",
+"lat": 50.64106,
+"lng": 5.58364,
+"adres": "",
+"website": "",
+"wikidata": "Q3329180",
+"osm": "node/5102700283"
+},
+{
+"naam": "Stadsmuseum De Hofstadt",
+"lat": 50.9847,
+"lng": 5.05032,
+"adres": "Grote Markt 1, 3290 Diest",
+"website": "https://www.toerismediest.be/detail-009/stadsmuseum-de-hofstadt/",
+"wikidata": "Q63120118",
+"osm": "node/5171119558"
+},
+{
+"naam": "Heiligenmuseum",
+"lat": 51.29414,
+"lng": 3.1999,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5181581337"
+},
+{
+"naam": "Het Brueghelmuseum",
+"lat": 51.13244,
+"lng": 5.45446,
+"adres": "",
+"website": "http://www.visitpeer.be/",
+"wikidata": "",
+"osm": "node/5190646403"
+},
+{
+"naam": "LOMAK",
+"lat": 51.0677,
+"lng": 5.0882,
+"adres": "",
+"website": "https://lomak-expo.be/",
+"wikidata": "Q47488197",
+"osm": "node/5198440501"
+},
+{
+"naam": "Maagdenhuis",
+"lat": 51.21436,
+"lng": 4.40539,
+"adres": "Lange Gasthuisstraat 33, 2000",
+"website": "https://www.maagdenhuis.be/",
+"wikidata": "Q2491109",
+"osm": "node/5226910595"
+},
+{
+"naam": "Atlantikwall (WW1 & WW2)",
+"lat": 51.20066,
+"lng": 2.84721,
+"adres": "Nieuwpoortsesteenweg 636, 8400 Oostende",
+"website": "https://www.raversyde.be/en/atlantikwall",
+"wikidata": "Q892947",
+"osm": "node/5283902987"
+},
+{
+"naam": "Museum voor Religieuze Kunst",
+"lat": 50.98472,
+"lng": 5.05059,
+"adres": "",
+"website": "https://www.toerismediest.be/detail-012/museum-voor-religieuze-kunst/",
+"wikidata": "",
+"osm": "node/5284418967"
+},
+{
+"naam": "Geboortehuis St-Jan Berchmans",
+"lat": 50.98372,
+"lng": 5.05159,
+"adres": "Sint-Jan Berchmansstraat 24, 3290 Diest",
+"website": "https://www.toerismediest.be/detail-018/geboortehuis-st-jan-berchmans/",
+"wikidata": "",
+"osm": "node/5286172042"
+},
+{
+"naam": "Diamantmuseum",
+"lat": 51.20275,
+"lng": 3.22593,
+"adres": "Katelijnestraat 43, 8000 Brugge",
+"website": "https://www.diamondmuseum.be",
+"wikidata": "Q2015143",
+"osm": "node/5303678018"
+},
+{
+"naam": "Zoldermuseum \"Schaliënhoeve\"",
+"lat": 51.18539,
+"lng": 4.43626,
+"adres": "Rooiplein 6, 2600 Berchem",
+"website": "https://www.zoldermuseum.be",
+"wikidata": "Q106557209",
+"osm": "node/5325822803"
+},
+{
+"naam": "Musée de la Haute-Sûre",
+"lat": 49.83026,
+"lng": 5.73688,
+"adres": "",
+"website": "http://www.portail.wallonie.museum/fr/museum.php?id=156",
+"wikidata": "",
+"osm": "node/5354224417"
+},
+{
+"naam": "Maison de la science",
+"lat": 50.63873,
+"lng": 5.57885,
+"adres": "Quai Édouard Van Beneden 22, 4020 Liège",
+"website": "https://www.maisondelascience.uliege.be/cms/c_12769094/fr/maison-de-la-science",
+"wikidata": "Q3279804",
+"osm": "node/5394134148"
+},
+{
+"naam": "Spoorauto Kamieltje",
+"lat": 51.09154,
+"lng": 2.97234,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5420548425"
+},
+{
+"naam": "Stadsmuseum",
+"lat": 51.14113,
+"lng": 5.59735,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5443170741"
+},
+{
+"naam": "Museum Stampe & Vertongen",
+"lat": 51.18961,
+"lng": 4.45204,
+"adres": "Luchthavenlei 1/3, 2100",
+"website": "https://www.stampe.be/",
+"wikidata": "",
+"osm": "node/5579181368"
+},
+{
+"naam": "DIVA",
+"lat": 51.22111,
+"lng": 4.39828,
+"adres": "Suikerrui 17-19",
+"website": "https://www.divaantwerp.be",
+"wikidata": "Q51885460",
+"osm": "node/5584340700"
+},
+{
+"naam": "Carnavalmuseum Mechelen-aan-de-Maas",
+"lat": 50.96126,
+"lng": 5.69969,
+"adres": "",
+"website": "https://www.zavelzekskes.be/museum",
+"wikidata": "",
+"osm": "node/5584611381"
+},
+{
+"naam": "Chimay Experience",
+"lat": 49.98863,
+"lng": 4.34216,
+"adres": "",
+"website": "https://chimay.com/en/chimay-experience/",
+"wikidata": "",
+"osm": "node/5633483488"
+},
+{
+"naam": "Egmontkamer",
+"lat": 50.86979,
+"lng": 3.8107,
+"adres": "",
+"website": "",
+"wikidata": "Q53252786",
+"osm": "node/5673242329"
+},
+{
+"naam": "Stoomketelmuseum",
+"lat": 50.86685,
+"lng": 3.811,
+"adres": "",
+"website": "",
+"wikidata": "Q46723926",
+"osm": "node/5673253873"
+},
+{
+"naam": "Maison de la Pataphonie",
+"lat": 50.26021,
+"lng": 4.91377,
+"adres": "Rue en Rhée 51, 5500 Dinant",
+"website": "https://www.pataphonie.be/",
+"wikidata": "",
+"osm": "node/5725289670"
+},
+{
+"naam": "Manneken-Pismuseum",
+"lat": 50.77191,
+"lng": 3.88308,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5760748361"
+},
+{
+"naam": "Exposition de chars",
+"lat": 50.01111,
+"lng": 5.71986,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5807003454"
+},
+{
+"naam": "Rode Kruis Museum",
+"lat": 51.11202,
+"lng": 4.6382,
+"adres": "Misstraat 19",
+"website": "",
+"wikidata": "",
+"osm": "node/5827991702"
+},
+{
+"naam": "Musée de la Citadelle",
+"lat": 50.45903,
+"lng": 4.86089,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5893659811"
+},
+{
+"naam": "Lucifernum",
+"lat": 51.20988,
+"lng": 3.22829,
+"adres": "Brugge",
+"website": "https://lucifernum.be/",
+"wikidata": "",
+"osm": "node/5894997986"
+},
+{
+"naam": "Hopmuseum Poperinge",
+"lat": 50.85528,
+"lng": 2.72193,
+"adres": "Gasthuisstraat, 8970",
+"website": "https://hopmuseum.be/",
+"wikidata": "Q2111885",
+"osm": "node/5999079188"
+},
+{
+"naam": "Gallische Hoeve",
+"lat": 51.06853,
+"lng": 3.79861,
+"adres": "Haeseveldwegel, Destelbergen",
+"website": "https://www.gallischehoeve.be/",
+"wikidata": "",
+"osm": "node/6032010858"
+},
+{
+"naam": "First Wing Historical Center",
+"lat": 50.75555,
+"lng": 4.78004,
+"adres": "",
+"website": "https://1winghistoricalcentre.be",
+"wikidata": "",
+"osm": "node/6043889414"
+},
+{
+"naam": "Olens Radiomuseum",
+"lat": 51.14101,
+"lng": 4.87084,
+"adres": "",
+"website": "https://www.radiomuseum-olen.be/",
+"wikidata": "",
+"osm": "node/6098804390"
+},
+{
+"naam": "Leofoon",
+"lat": 51.00035,
+"lng": 4.24975,
+"adres": "",
+"website": "https://www.leofoon.be/",
+"wikidata": "",
+"osm": "node/6101775493"
+},
+{
+"naam": "Mercator Huis",
+"lat": 51.23194,
+"lng": 4.24931,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6109174786"
+},
+{
+"naam": "Kappersmuseum",
+"lat": 50.94695,
+"lng": 3.12548,
+"adres": "Henri Horriestraat 20",
+"website": "",
+"wikidata": "",
+"osm": "node/6111374298"
+},
+{
+"naam": "Musée de la Bière et du Peket",
+"lat": 50.47971,
+"lng": 5.52335,
+"adres": "Avenue de l'Abbaye 19, 4160 Anthisnes",
+"website": "https://www.avouerie.be/",
+"wikidata": "",
+"osm": "node/6151221898"
+},
+{
+"naam": "Muséum de Zoologie et d’anthropologie de l’ULB",
+"lat": 50.81162,
+"lng": 4.38305,
+"adres": "",
+"website": "https://musees.ulb.be/fr/museum-de-zoologie-et-d-anthropologie",
+"wikidata": "",
+"osm": "node/6173875085"
+},
+{
+"naam": "Chocolate Nation",
+"lat": 51.2192,
+"lng": 4.42087,
+"adres": "Koningin Astridplein 7, 2018 Antwerpen",
+"website": "https://www.chocolatenation.be/",
+"wikidata": "",
+"osm": "node/6208675680"
+},
+{
+"naam": "Musée Saint-Rémy",
+"lat": 50.43629,
+"lng": 3.92365,
+"adres": "",
+"website": "",
+"wikidata": "Q3329339",
+"osm": "node/6221958620"
+},
+{
+"naam": "Musée de l'érotisme et de la mythologie - Museum van erotiek en mythologië",
+"lat": 50.84126,
+"lng": 4.35559,
+"adres": "",
+"website": "https://www.m-e-m.be/",
+"wikidata": "Q16665628",
+"osm": "node/6222623824"
+},
+{
+"naam": "Regionaal Archeologisch Musuem",
+"lat": 51.09531,
+"lng": 5.79143,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6237931311"
+},
+{
+"naam": "Poorterswoning",
+"lat": 51.21963,
+"lng": 4.39959,
+"adres": "",
+"website": "http://www.poorterswoning.be",
+"wikidata": "Q106557294",
+"osm": "node/6250404256"
+},
+{
+"naam": "Vergane Glorie",
+"lat": 51.43483,
+"lng": 4.93086,
+"adres": "",
+"website": "",
+"wikidata": "Q2190196",
+"osm": "node/6447215163"
+},
+{
+"naam": "Cozmix",
+"lat": 51.17681,
+"lng": 3.15294,
+"adres": "",
+"website": "https://www.cozmix.be/",
+"wikidata": "",
+"osm": "node/6467938398"
+},
+{
+"naam": "Natuurcentrum",
+"lat": 51.1768,
+"lng": 3.1531,
+"adres": "",
+"website": "https://www.brugge.be/vrije-tijd/natuur/natuurcentrum-beisbroek",
+"wikidata": "",
+"osm": "node/6467938399"
+},
+{
+"naam": "Halve Maan",
+"lat": 51.20216,
+"lng": 3.22393,
+"adres": "Walplein 26, 8000 Brugge",
+"website": "https://www.halvemaan.be/",
+"wikidata": "",
+"osm": "node/6517531519"
+},
+{
+"naam": "Boeienweide",
+"lat": 51.2218,
+"lng": 4.3896,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6550838364"
+},
+{
+"naam": "Hof Bladelin",
+"lat": 51.21114,
+"lng": 3.22221,
+"adres": "Naaldenstraat 19, Brugge",
+"website": "https://hofbladelin.be/",
+"wikidata": "",
+"osm": "node/6601227712"
+},
+{
+"naam": "Draaiorgelmuseum",
+"lat": 51.1148,
+"lng": 4.85872,
+"adres": "Kloosterstraat 25, 2260 Westerlo",
+"website": "https://www.tourenaar.be/vermelding/draaiorgelmuseum/",
+"wikidata": "Q28057663",
+"osm": "node/6649016381"
+},
+{
+"naam": "PrehistoHan",
+"lat": 50.12434,
+"lng": 5.19145,
+"adres": "",
+"website": "https://www.grotte-de-han.be/fr/prehistohan",
+"wikidata": "",
+"osm": "node/6688396421"
+},
+{
+"naam": "Mudia",
+"lat": 50.00706,
+"lng": 5.15977,
+"adres": "",
+"website": "https://mudia.be/",
+"wikidata": "",
+"osm": "node/6696719174"
+},
+{
+"naam": "Bormshuis",
+"lat": 51.21135,
+"lng": 4.39606,
+"adres": "",
+"website": "https://bormshuis.wordpress.com",
+"wikidata": "Q106557265",
+"osm": "node/6743458050"
+},
+{
+"naam": "Musée de la lessive",
+"lat": 50.49349,
+"lng": 5.85783,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6791342525"
+},
+{
+"naam": "Musée de la vie populaire",
+"lat": 50.61103,
+"lng": 5.74864,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6791455375"
+},
+{
+"naam": "Bezoekerscentrum Kolonie 5-7",
+"lat": 51.35738,
+"lng": 4.8247,
+"adres": "",
+"website": "https://www.kolonie57.be/bezoek/ontdek/bezoekerscentrum-kolonie-5-7",
+"wikidata": "",
+"osm": "node/6967244511"
+},
+{
+"naam": "Museos",
+"lat": 51.10348,
+"lng": 2.65069,
+"adres": "Veurnestraat 2, 8670 Koksijde",
+"website": "",
+"wikidata": "Q106518633",
+"osm": "node/6969399724"
+},
+{
+"naam": "Ten Bogaerde",
+"lat": 51.09219,
+"lng": 2.63354,
+"adres": "Ten Bogaerdelaan 10, 8670 Koksijde",
+"website": "",
+"wikidata": "Q106556836",
+"osm": "node/6979771445"
+},
+{
+"naam": "'t Krekelhof",
+"lat": 51.11174,
+"lng": 2.62231,
+"adres": "Koninklijke Baan 237, 8670 Koksijde",
+"website": "",
+"wikidata": "Q106556915",
+"osm": "node/6986629221"
+},
+{
+"naam": "Stedelijk Museum Peter Benoit",
+"lat": 50.85591,
+"lng": 3.30989,
+"adres": "Marktstraat 55, 8530 Harelbeke",
+"website": "",
+"wikidata": "Q27990972",
+"osm": "node/7063914648"
+},
+{
+"naam": "Musée Minier & Métallurgique Musson-Halanzy",
+"lat": 49.55373,
+"lng": 5.71054,
+"adres": "",
+"website": "https://4mh.be",
+"wikidata": "",
+"osm": "node/7243122648"
+},
+{
+"naam": "Le musée du téléphone",
+"lat": 49.84173,
+"lng": 5.37634,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7291738604"
+},
+{
+"naam": "Collection Thiry",
+"lat": 49.728,
+"lng": 5.64371,
+"adres": "",
+"website": "https://www.collection-thiry.be",
+"wikidata": "",
+"osm": "node/7291757376"
+},
+{
+"naam": "Musée de la Mémoire Civile",
+"lat": 49.92203,
+"lng": 5.70961,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7291894028"
+},
+{
+"naam": "De Beierij van IJse",
+"lat": 50.77249,
+"lng": 4.5374,
+"adres": "",
+"website": "https://www.beierij.be/",
+"wikidata": "",
+"osm": "node/7391442392"
+},
+{
+"naam": "Musee Communal",
+"lat": 50.59942,
+"lng": 4.32442,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7414777391"
+},
+{
+"naam": "Musée Communal G. Mulpas",
+"lat": 50.40286,
+"lng": 3.75315,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7486446000"
+},
+{
+"naam": "Musée du jeu de balle",
+"lat": 50.63048,
+"lng": 3.77708,
+"adres": "",
+"website": "https://www.museedujeudeballe.be",
+"wikidata": "",
+"osm": "node/7495103835"
+},
+{
+"naam": "Sint-Paulus museum",
+"lat": 51.11559,
+"lng": 5.26464,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7537444724"
+},
+{
+"naam": "Heemhuis Amalia van Solms",
+"lat": 51.44211,
+"lng": 4.93009,
+"adres": "Kerkstraat 4, 2387 Baarle-Hertog",
+"website": "https://amaliavansolms.org",
+"wikidata": "",
+"osm": "node/7547335286"
+},
+{
+"naam": "Musee du petit format",
+"lat": 50.07478,
+"lng": 4.54782,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7577218185"
+},
+{
+"naam": "Gents Universiteitsmuseum",
+"lat": 51.03593,
+"lng": 3.7233,
+"adres": "Karel Lodewijk Ledeganckstraat 35",
+"website": "https://www.gum.gent",
+"wikidata": "Q100263681",
+"osm": "node/7637345774"
+},
+{
+"naam": "Dubuisson Beerstorium",
+"lat": 50.57773,
+"lng": 3.55854,
+"adres": "Ghyssegnies 15, 7904 Pipaix",
+"website": "https://discover.dubuisson.com/beerstorium/",
+"wikidata": "",
+"osm": "node/7747234773"
+},
+{
+"naam": "Fruitbelevingscentrum",
+"lat": 50.81052,
+"lng": 5.34449,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7818109173"
+},
+{
+"naam": "Musée Saroléa",
+"lat": 50.65905,
+"lng": 5.62249,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7834634504"
+},
+{
+"naam": "Musées de Latour",
+"lat": 49.55754,
+"lng": 5.56972,
+"adres": "",
+"website": "https://www.musees-latour.be/",
+"wikidata": "",
+"osm": "node/8047318805"
+},
+{
+"naam": "Koetsenmuseum",
+"lat": 50.96621,
+"lng": 3.06137,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8098296188"
+},
+{
+"naam": "Het Huis van het Belgisch-Franse Verzet",
+"lat": 50.9097,
+"lng": 4.88866,
+"adres": "Halensebaan 45",
+"website": "https://www.hbfv.be/",
+"wikidata": "",
+"osm": "node/8118505863"
+},
+{
+"naam": "Espace muséal Nauticmen",
+"lat": 50.4654,
+"lng": 4.90843,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8146749765"
+},
+{
+"naam": "Mini Museum Mussenzele",
+"lat": 50.89413,
+"lng": 4.0108,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8170768017"
+},
+{
+"naam": "Natuurpunt Museum",
+"lat": 51.31839,
+"lng": 4.95033,
+"adres": "Graatakker 11, 2300 Turnhout",
+"website": "https://www.natuurpunt.be/bezoekerscentrum/natuurhuis-en-museum-turnhout",
+"wikidata": "",
+"osm": "node/8195024344"
+},
+{
+"naam": "Bezoekerscentrum Kasteel Marnix de Sint Aldegonde",
+"lat": 51.10181,
+"lng": 4.21525,
+"adres": "40",
+"website": "https://www.kasteelvanbornem.be/",
+"wikidata": "",
+"osm": "node/8236771716"
+},
+{
+"naam": "Musée Gaumais",
+"lat": 49.56776,
+"lng": 5.5353,
+"adres": "",
+"website": "http://www.musees-gaumais.be",
+"wikidata": "",
+"osm": "node/8248620644"
+},
+{
+"naam": "Pater Lievensmuseum",
+"lat": 50.89172,
+"lng": 3.06184,
+"adres": "",
+"website": "",
+"wikidata": "Q78119977",
+"osm": "node/8284467471"
+},
+{
+"naam": "IFA-museum voor Oost-Duitse wagens",
+"lat": 51.06511,
+"lng": 4.55877,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8383566276"
+},
+{
+"naam": "KBR museum",
+"lat": 50.84353,
+"lng": 4.35639,
+"adres": "",
+"website": "https://www.kbr.be/museum/",
+"wikidata": "Q99521191",
+"osm": "node/8391808859"
+},
+{
+"naam": "Landbouwmuseum 'De Vedderboom'",
+"lat": 50.93774,
+"lng": 4.17197,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8479362488"
+},
+{
+"naam": "Musée de la boite en fer-blanc lithographiée",
+"lat": 50.68967,
+"lng": 5.0447,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8495063558"
+},
+{
+"naam": "Musée d'Art Moderne er Contemporaine",
+"lat": 50.35208,
+"lng": 5.45626,
+"adres": "Rue du Comte Théodore d'Ursel 21",
+"website": "https://www.durbuy.be/mamcd",
+"wikidata": "",
+"osm": "node/8508219311"
+},
+{
+"naam": "Musée de la Tour d’Anhaive",
+"lat": 50.46264,
+"lng": 4.88881,
+"adres": "Place Jean de Flandre 1, 5100 Jambes",
+"website": "",
+"wikidata": "",
+"osm": "node/8529966498"
+},
+{
+"naam": "Galerie Henri Casterman",
+"lat": 50.60926,
+"lng": 3.38191,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8569648792"
+},
+{
+"naam": "Festraetsstudio",
+"lat": 50.82166,
+"lng": 5.19329,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8583107086"
+},
+{
+"naam": "Trésor de la Cathédrale",
+"lat": 50.60615,
+"lng": 3.38877,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8589654006"
+},
+{
+"naam": "Yper Museum",
+"lat": 50.85145,
+"lng": 2.88611,
+"adres": "",
+"website": "https://www.ypermuseum.be/",
+"wikidata": "Q104960020",
+"osm": "node/8626818612"
+},
+{
+"naam": "Gerard Meeusenmuseum",
+"lat": 51.4647,
+"lng": 4.47258,
+"adres": "",
+"website": "https://www.essen.be/product/458/oprichting-gerard-meeusenmuseum",
+"wikidata": "",
+"osm": "node/8818611638"
+},
+{
+"naam": "’t Kniphof",
+"lat": 51.47472,
+"lng": 4.51617,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/8818628649"
+},
+{
+"naam": "VZW Briljante Kempen",
+"lat": 51.15952,
+"lng": 4.67024,
+"adres": "Spoorweglei 42, 2560 Nijlen",
+"website": "https://www.tourenaar.be/vermelding/vzw-briljante-kempen/",
+"wikidata": "",
+"osm": "node/8938632072"
+},
+{
+"naam": "Atelier Roger Raveel",
+"lat": 50.95798,
+"lng": 3.48357,
+"adres": "Hoevestraat 14, 9870",
+"website": "https://atelierrogerraveel.be",
+"wikidata": "",
+"osm": "node/8963787555"
+},
+{
+"naam": "Musée Magritte Museum",
+"lat": 50.84242,
+"lng": 4.3588,
+"adres": "",
+"website": "https://www.musee-magritte-museum.be/",
+"wikidata": "Q943581",
+"osm": "node/9026522736"
+},
+{
+"naam": "Coudenberg",
+"lat": 50.84289,
+"lng": 4.35976,
+"adres": "",
+"website": "https://www.coudenberg.com",
+"wikidata": "Q1131821",
+"osm": "node/9026522738"
+},
+{
+"naam": "Kunsthal Gent",
+"lat": 51.05878,
+"lng": 3.72178,
+"adres": "Lange Steenstraat 14, 9000 Gent",
+"website": "https://kunsthal.gent/",
+"wikidata": "Q79117360",
+"osm": "node/9208745503"
+},
+{
+"naam": "Musée Wittert",
+"lat": 50.64076,
+"lng": 5.57616,
+"adres": "Place du Vingt Août 7 (Bât.A1), 4000 Liège",
+"website": "https://www.wittert.uliege.be/cms/c_10359268/fr/musee-wittert",
+"wikidata": "",
+"osm": "node/9211991559"
+},
+{
+"naam": "Musée en plein air - Sart Tilman",
+"lat": 50.58493,
+"lng": 5.56561,
+"adres": "",
+"website": "https://www.museepla.uliege.be",
+"wikidata": "",
+"osm": "node/9212059117"
+},
+{
+"naam": "Trésor de Liège",
+"lat": 50.63979,
+"lng": 5.57161,
+"adres": "Rue Bonne Fortune 6, 4000 Liège",
+"website": "http://www.tresordeliege.be",
+"wikidata": "",
+"osm": "node/9212080021"
+},
+{
+"naam": "Trabant Museum",
+"lat": 50.85637,
+"lng": 4.87232,
+"adres": "Malendriesstraat 17, 3370 Kerkom",
+"website": "https://trabant-museum.blogspot.com/",
+"wikidata": "",
+"osm": "node/9252472770"
+},
+{
+"naam": "Damiaanmuseum",
+"lat": 50.98823,
+"lng": 4.67737,
+"adres": "Pater Damiaanstraat 37, 3120 Tremelo",
+"website": "https://www.damiaanmuseum.be",
+"wikidata": "",
+"osm": "node/9252476893"
+},
+{
+"naam": "Guy Moerenhout - Abarth Works Museum",
+"lat": 51.14734,
+"lng": 4.56063,
+"adres": "Industriestraat 1,1B, 2500 Lier",
+"website": "https://www.abarth-gmr.be/",
+"wikidata": "",
+"osm": "node/9252478329"
+},
+{
+"naam": "De schuur van Mie Tracteur",
+"lat": 51.34046,
+"lng": 4.742,
+"adres": "Oude Baan 12, Rijkevorsel",
+"website": "https://www.mietracteur.eu",
+"wikidata": "",
+"osm": "node/9270429375"
+},
+{
+"naam": "Bruxella 1238",
+"lat": 50.84826,
+"lng": 4.35045,
+"adres": "",
+"website": "https://www.brusselsmuseums.be/en/museums/bruxella-1238",
+"wikidata": "Q1937507",
+"osm": "node/9315005837"
+},
+{
+"naam": "Moulin banal",
+"lat": 50.68373,
+"lng": 4.26506,
+"adres": "Rue des Comtes de Robiano 4, 1440 Braine-le-Château",
+"website": "https://www.braine-le-chateau.be/loisirs/tourisme/syndicat-d-initiative/monuments",
+"wikidata": "",
+"osm": "node/9329478203"
+},
+{
+"naam": "Jules Destrooper Bezoekerscentrum",
+"lat": 50.9793,
+"lng": 2.74511,
+"adres": "",
+"website": "https://www.julesdestrooper.com/bezoek-ons",
+"wikidata": "",
+"osm": "node/9329713553"
+},
+{
+"naam": "Het Kunstuur",
+"lat": 51.02894,
+"lng": 4.47764,
+"adres": "Minderbroedersgang 1",
+"website": "https://hetkunstuur.com/mechelen",
+"wikidata": "",
+"osm": "node/9356012198"
+},
+{
+"naam": "Musée de la Porte de Hal - Hallepoort Museum",
+"lat": 50.8331,
+"lng": 4.34492,
+"adres": "",
+"website": "https://www.hallegatemuseum.be",
+"wikidata": "Q2988142",
+"osm": "node/9385524853"
+},
+{
+"naam": "Clockarium",
+"lat": 50.84836,
+"lng": 4.40222,
+"adres": "",
+"website": "https://www.clockarium.com/",
+"wikidata": "Q3330338",
+"osm": "node/9416641594"
+},
+{
+"naam": "Extra City Kunsthal",
+"lat": 51.21423,
+"lng": 4.42568,
+"adres": "Provinciestraat 112",
+"website": "https://extracitykunsthal.be",
+"wikidata": "Q3294996",
+"osm": "node/9508103388"
+},
+{
+"naam": "Musée d'anatomie et d'embryologie humaines Louis Deroubaix",
+"lat": 50.81399,
+"lng": 4.26916,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9563220521"
+},
+{
+"naam": "Tabloo",
+"lat": 51.23122,
+"lng": 5.08793,
+"adres": "Gravenstraat 3",
+"website": "https://tabloo.com",
+"wikidata": "",
+"osm": "node/9612554618"
+},
+{
+"naam": "Atelier KANAL",
+"lat": 50.858,
+"lng": 4.3472,
+"adres": "",
+"website": "https://kanal.brussels/",
+"wikidata": "",
+"osm": "node/9663434784"
+},
+{
+"naam": "Musée de la ville de Bruxelles - Museum van de Stad Brussel",
+"lat": 50.84698,
+"lng": 4.35278,
+"adres": "",
+"website": "https://www.brusselscitymuseum.brussels/",
+"wikidata": "Q968055",
+"osm": "node/9704161376"
+},
+{
+"naam": "Museumschip Tordino",
+"lat": 51.20889,
+"lng": 3.00681,
+"adres": "",
+"website": "http://www.museumschip.be/",
+"wikidata": "Q56245118",
+"osm": "node/9764352730"
+},
+{
+"naam": "Musée Fort d'Aubin-Neufchâteau",
+"lat": 50.71976,
+"lng": 5.78358,
+"adres": "",
+"website": "http://fort-aubin-neufchateau.be/fr/le-musee/",
+"wikidata": "",
+"osm": "node/9783938732"
+},
+{
+"naam": "Museum Torhouts Aardewerk",
+"lat": 51.06424,
+"lng": 3.09934,
+"adres": "",
+"website": "",
+"wikidata": "Q2539434",
+"osm": "node/9792622252"
+},
+{
+"naam": "Geels Brouwerijmuseum",
+"lat": 51.19955,
+"lng": 4.95158,
+"adres": "Worfthoeven",
+"website": "",
+"wikidata": "",
+"osm": "node/9847660833"
+},
+{
+"naam": "Bakkerijmuseum",
+"lat": 51.19933,
+"lng": 4.95148,
+"adres": "Worfthoeven 5",
+"website": "https://www.visit-geel.be/bakkerijmuseum",
+"wikidata": "Q13433903",
+"osm": "node/9863197756"
+},
+{
+"naam": "Musée Archéologique de la Haute-Meuse",
+"lat": 50.34947,
+"lng": 4.8666,
+"adres": "",
+"website": "https://archeo-godinne.museum",
+"wikidata": "",
+"osm": "node/9864187809"
+},
+{
+"naam": "Musée Banksy - Banksy Museum",
+"lat": 50.85203,
+"lng": 4.35079,
+"adres": "",
+"website": "https://theworldofbanksy.be/",
+"wikidata": "",
+"osm": "node/9883229587"
+},
+{
+"naam": "Ryckewaertshof / Anto Diez",
+"lat": 51.23786,
+"lng": 2.95077,
+"adres": "Zwanenstraat 11, 8450 Bredene",
+"website": "https://www.bredene.be/nl/wat-te-doen/bezienswaardigheden-attracties/ryckewaertshof-anto-diez",
+"wikidata": "",
+"osm": "node/9923913136"
+},
+{
+"naam": "Het Turkeyenhof",
+"lat": 51.24174,
+"lng": 2.95908,
+"adres": "Zegelaan 42, 8450 Bredene",
+"website": "https://www.heemkringtercuere.be/",
+"wikidata": "Q53824662",
+"osm": "node/9923928875"
+},
+{
+"naam": "Musée des Arbalétriers",
+"lat": 50.8418,
+"lng": 4.36053,
+"adres": "",
+"website": "https://www.arbaletriers-saintgeorges.be/le-musee",
+"wikidata": "Q83811593",
+"osm": "node/9930114873"
+},
+{
+"naam": "The Antwerp Story",
+"lat": 51.22282,
+"lng": 4.39726,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9933415751"
+},
+{
+"naam": "Musée d'Archéologie Hesbignonne",
+"lat": 50.60083,
+"lng": 5.35582,
+"adres": "Rue Albert Ier 18, 4470 Saint-Georges-sur-Meuse",
+"website": "https://archeologiehesbaye.jimdofree.com/",
+"wikidata": "",
+"osm": "node/9961674041"
+},
+{
+"naam": "Stadsmuseum Oostende",
+"lat": 51.23332,
+"lng": 2.91819,
+"adres": "",
+"website": "https://www.oostende.be/stadsmuseum",
+"wikidata": "Q2021483",
+"osm": "node/9982165642"
+},
+{
+"naam": "Fondation Jacques Brel - Jacques Brel Stichting",
+"lat": 50.84422,
+"lng": 4.35201,
+"adres": "",
+"website": "https://www.jacquesbrel.be/",
+"wikidata": "",
+"osm": "node/10027851297"
+},
+{
+"naam": "Musée du Silex",
+"lat": 50.77624,
+"lng": 5.64939,
+"adres": "Bassenge",
+"website": "http://www.musee-du-silex.be",
+"wikidata": "Q125458129",
+"osm": "node/10043423989"
+},
+{
+"naam": "Musée de la Typographie",
+"lat": 50.45706,
+"lng": 4.70379,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10108580688"
+},
+{
+"naam": "Pegasus museum",
+"lat": 50.98327,
+"lng": 5.04601,
+"adres": "",
+"website": "https://www.diest.be/pegasus-museum",
+"wikidata": "",
+"osm": "node/10136397304"
+},
+{
+"naam": "Bazaar Kastaar",
+"lat": 51.16721,
+"lng": 5.50555,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10189013287"
+},
+{
+"naam": "Musée des Celtes",
+"lat": 49.91538,
+"lng": 5.37691,
+"adres": "Place Communale 7, 6800 Libramont",
+"website": "https://www.museedesceltes.be/fr/",
+"wikidata": "",
+"osm": "node/10214141233"
+},
+{
+"naam": "Heemkundig archeologisch museum",
+"lat": 51.22626,
+"lng": 5.48484,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10241006455"
+},
+{
+"naam": "Musée d’Art Fantastique - Museum voor Fantastische Kunst",
+"lat": 50.8244,
+"lng": 4.35483,
+"adres": "",
+"website": "https://www.fantastic-museum.be/blog/",
+"wikidata": "",
+"osm": "node/10265990460"
+},
+{
+"naam": "Epitaaf",
+"lat": 50.87852,
+"lng": 4.35458,
+"adres": "",
+"website": "https://www.epitaaf.org/",
+"wikidata": "",
+"osm": "node/10295122274"
+},
+{
+"naam": "Schatten van de Sint-Odulphuskerk",
+"lat": 50.80106,
+"lng": 5.34514,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10313751321"
+},
+{
+"naam": "Teseum",
+"lat": 50.78084,
+"lng": 5.46513,
+"adres": "",
+"website": "https://teseum.be",
+"wikidata": "",
+"osm": "node/10553187655"
+},
+{
+"naam": "Brabants Radiomuseum",
+"lat": 50.83611,
+"lng": 4.73091,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10554266386"
+},
+{
+"naam": "Mijnwerkersmuseum",
+"lat": 50.74366,
+"lng": 3.96684,
+"adres": "Stationsstraat 67, 1570 Galmaarden",
+"website": "",
+"wikidata": "",
+"osm": "node/10581880769"
+},
+{
+"naam": "Museum van Oudenaarde",
+"lat": 50.8439,
+"lng": 3.60357,
+"adres": "",
+"website": "https://www.mou-oudenaarde.be/",
+"wikidata": "",
+"osm": "node/10604869806"
+},
+{
+"naam": "Belevingscentrum Herkenrode",
+"lat": 50.95604,
+"lng": 5.27716,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10656252877"
+},
+{
+"naam": "Le Moulin Banal",
+"lat": 50.53806,
+"lng": 5.81296,
+"adres": "Rue du Roi Chevalier, 4910 Theux",
+"website": "https://www.facebook.com/moulinbanaltheux",
+"wikidata": "",
+"osm": "node/10680976253"
+},
+{
+"naam": "Musée du Fort de Tancrémont",
+"lat": 50.55178,
+"lng": 5.78628,
+"adres": "Route de Tancrémont 3, 4910 Theux",
+"website": "https://fort-de-tancremont.be/fr/musee/",
+"wikidata": "",
+"osm": "node/10716267159"
+},
+{
+"naam": "Musée Spitfire",
+"lat": 50.24478,
+"lng": 4.62369,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10803856189"
+},
+{
+"naam": "Toys Discovery Museum",
+"lat": 50.86447,
+"lng": 4.3473,
+"adres": "",
+"website": "https://toys-discovery.museum/",
+"wikidata": "",
+"osm": "node/10853250741"
+},
+{
+"naam": "Historisch Centrum Luchtmachtbasis Brustem",
+"lat": 50.81687,
+"lng": 5.18644,
+"adres": "",
+"website": "http://airbase-st-trond.be/index.php/nl/",
+"wikidata": "",
+"osm": "node/10872945714"
+},
+{
+"naam": "Belevingscentrum Rufferdinge",
+"lat": 50.75262,
+"lng": 5.08511,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10951254125"
+},
+{
+"naam": "LAB·AN",
+"lat": 50.84719,
+"lng": 4.38053,
+"adres": "",
+"website": "https://www.lab-an.be/",
+"wikidata": "",
+"osm": "node/10968911058"
+},
+{
+"naam": "Briconeum",
+"lat": 50.64994,
+"lng": 5.56638,
+"adres": "Rue de Campine, 4000 Liège",
+"website": "https://www.briconeum.com",
+"wikidata": "",
+"osm": "node/11010699008"
+},
+{
+"naam": "MedexMuseum",
+"lat": 50.83605,
+"lng": 4.36626,
+"adres": "",
+"website": "https://www.medexmuseum.com/",
+"wikidata": "",
+"osm": "node/11034300491"
+},
+{
+"naam": "Museum Greenville",
+"lat": 51.02558,
+"lng": 5.37249,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11049890392"
+},
+{
+"naam": "Arbalétriers",
+"lat": 50.73405,
+"lng": 5.69598,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11099004375"
+},
+{
+"naam": "Albert Van Dyck Museum",
+"lat": 51.2415,
+"lng": 4.5783,
+"adres": "Brasschaatsebaan 30",
+"website": "",
+"wikidata": "Q106557350",
+"osm": "node/11110888353"
+},
+{
+"naam": "Le Musée des Enfants - Het Kindermuseum",
+"lat": 50.82163,
+"lng": 4.37875,
+"adres": "",
+"website": "https://www.childrenmuseum.be/",
+"wikidata": "Q106517846",
+"osm": "node/11112672276"
+},
+{
+"naam": "Musée de la Mine et du Développement Durable",
+"lat": 50.47034,
+"lng": 4.14999,
+"adres": "Rue Saint-Patrice 2B, 7110 La Louvière",
+"website": "",
+"wikidata": "",
+"osm": "node/11145791759"
+},
+{
+"naam": "Belgian Beer World",
+"lat": 50.848,
+"lng": 4.35067,
+"adres": "",
+"website": "https://www.belgianbeerworld.be/",
+"wikidata": "Q112161617",
+"osm": "node/11174383235"
+},
+{
+"naam": "Centre d'Art Contemporain du Luxembourg Belge",
+"lat": 49.63187,
+"lng": 5.59177,
+"adres": "",
+"website": "https://www.caclb.be",
+"wikidata": "Q106454332",
+"osm": "node/11186120804"
+},
+{
+"naam": "Death Cells",
+"lat": 50.85551,
+"lng": 2.72775,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11204951954"
+},
+{
+"naam": "Kleine-Brogel Air Museum",
+"lat": 51.14899,
+"lng": 5.4591,
+"adres": "",
+"website": "https://www.kbam.be/",
+"wikidata": "",
+"osm": "node/11221339980"
+},
+{
+"naam": "Kijkwoning",
+"lat": 50.82789,
+"lng": 3.26756,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11225205190"
+},
+{
+"naam": "HIPPO.WAR",
+"lat": 50.88365,
+"lng": 3.44042,
+"adres": "Holstraat 95, 8790 Waregem",
+"website": "https://www.hippowar.be/",
+"wikidata": "",
+"osm": "node/11228633353"
+},
+{
+"naam": "Haus  Guiette ( Le Corbusier 1927)",
+"lat": 51.18371,
+"lng": 4.39325,
+"adres": "Populierenlaan 32, 2020",
+"website": "",
+"wikidata": "",
+"osm": "node/11274059069"
+},
+{
+"naam": "Matos Museum",
+"lat": 50.70845,
+"lng": 4.59461,
+"adres": "",
+"website": "https://matosmuseum.yolasite.com/",
+"wikidata": "",
+"osm": "node/11293449985"
+},
+{
+"naam": "Bakkerijmuseum",
+"lat": 51.05773,
+"lng": 2.66684,
+"adres": "Ieperse Steenweg 137, 8630 Veurne",
+"website": "https://www.bakkerijmuseum.be/",
+"wikidata": "Q3295401",
+"osm": "node/11309134250"
+},
+{
+"naam": "headquARTers",
+"lat": 51.22797,
+"lng": 4.41644,
+"adres": "Van Aerdtstraat 33, 2000",
+"website": "https://www.headquarters-katoennatie.com/",
+"wikidata": "",
+"osm": "node/11327815183"
+},
+{
+"naam": "Aquarium & Museum",
+"lat": 50.6389,
+"lng": 5.57886,
+"adres": "Quai Édouard Van Beneden 22, 4020 Liège",
+"website": "https://www.aquarium-museum.uliege.be/",
+"wikidata": "Q40680",
+"osm": "node/11335718430"
+},
+{
+"naam": "Verbiest Experience Center",
+"lat": 50.995,
+"lng": 3.26666,
+"adres": "",
+"website": "https://www.pittem.be/nl/vrije-tijd/cultuur-en-toerisme/verbiest-experience-center",
+"wikidata": "",
+"osm": "node/11346946537"
+},
+{
+"naam": "Maison des Agents Parachutistes",
+"lat": 50.82519,
+"lng": 4.3616,
+"adres": "",
+"website": "https://www.fratap.be/",
+"wikidata": "",
+"osm": "node/11377537224"
+},
+{
+"naam": "Museum De Mindere",
+"lat": 50.81396,
+"lng": 5.18657,
+"adres": "Capucienessenstraat 1",
+"website": "https://www.demindere.be/",
+"wikidata": "",
+"osm": "node/11405085595"
+},
+{
+"naam": "Musée du Verre",
+"lat": 50.38064,
+"lng": 4.44342,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11444701180"
+},
+{
+"naam": "Musée de l'Industrie",
+"lat": 50.381,
+"lng": 4.4438,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11444701181"
+},
+{
+"naam": "Espace 8 Août 1956",
+"lat": 50.38112,
+"lng": 4.44312,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11444701191"
+},
+{
+"naam": "Remise à locomotives",
+"lat": 50.38139,
+"lng": 4.4437,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11444701195"
+},
+{
+"naam": "Reconstitution de galerie de mine",
+"lat": 50.3817,
+"lng": 4.44403,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11444701196"
+},
+{
+"naam": "Musée Gallo-Romain de Waudrez",
+"lat": 50.41797,
+"lng": 4.15467,
+"adres": "Chaussée Romaine 14, 7131 Waudrez",
+"website": "https://statioromana.org/",
+"wikidata": "",
+"osm": "node/11455969900"
+},
+{
+"naam": "Brandweerdepot Weelde Depot",
+"lat": 51.40312,
+"lng": 4.96744,
+"adres": "Geeneinde 54",
+"website": "https://debrandweer.be/nl/het-brandweerdepot-beleven-met-uw-gezin",
+"wikidata": "",
+"osm": "node/11472942254"
+},
+{
+"naam": "Vogelmuseum",
+"lat": 51.12837,
+"lng": 5.14662,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11492194562"
+},
+{
+"naam": "Kempuseum",
+"lat": 51.349,
+"lng": 4.64305,
+"adres": "Mudaeusstraat 2, 2960 Brecht",
+"website": "https://www.brecht.be/kempuseum",
+"wikidata": "",
+"osm": "node/11499547629"
+},
+{
+"naam": "Maison de l'Histoire européenne - Huis van de Europese geschiedenis",
+"lat": 50.83993,
+"lng": 4.37859,
+"adres": "",
+"website": "https://historia.europa.eu/en",
+"wikidata": "Q46012",
+"osm": "node/11532100448"
+},
+{
+"naam": "Musée du Fer",
+"lat": 50.08283,
+"lng": 5.3414,
+"adres": "",
+"website": "https://www.fourneausaintmichel.be",
+"wikidata": "",
+"osm": "node/11681912335"
+},
+{
+"naam": "Beroepenhuis",
+"lat": 51.06425,
+"lng": 3.73326,
+"adres": "",
+"website": "https://www.beroepenhuis.be",
+"wikidata": "",
+"osm": "node/11736590785"
+},
+{
+"naam": "Groeningemuseum",
+"lat": 51.20587,
+"lng": 3.22579,
+"adres": "Dijver 12, Brugge",
+"website": "https://www.museabrugge.be/bezoek-onze-musea/onze-musea-en-monumenten/groeningemuseum",
+"wikidata": "Q1948674",
+"osm": "node/11739150979"
+},
+{
+"naam": "Brigade Museum",
+"lat": 50.44338,
+"lng": 4.7642,
+"adres": "Rue Célestin Hastir 88A",
+"website": "http://www.chipmusee.be/",
+"wikidata": "",
+"osm": "node/11774429393"
+},
+{
+"naam": "Museum René Magritte Musée",
+"lat": 50.87668,
+"lng": 4.33568,
+"adres": "",
+"website": "https://www.magrittemuseum.be",
+"wikidata": "Q90038965",
+"osm": "node/11998761938"
+},
+{
+"naam": "Musée d'Art Abstrait - Museum voor Abstracte Kunst",
+"lat": 50.87662,
+"lng": 4.33569,
+"adres": "",
+"website": "https://www.magrittemuseum.be",
+"wikidata": "",
+"osm": "node/11998761939"
+},
+{
+"naam": "Musée des Avins",
+"lat": 50.41362,
+"lng": 5.29933,
+"adres": "Rue des Ecoles 1, 4560 Clavier",
+"website": "",
+"wikidata": "",
+"osm": "node/12000837373"
+},
+{
+"naam": "Het Burgerlijk Godshuis - Oorlogsmuseum",
+"lat": 50.95953,
+"lng": 3.59993,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12031210562"
+},
+{
+"naam": "Musée Maurice Carême - Maurice Carême Museum",
+"lat": 50.83178,
+"lng": 4.2944,
+"adres": "",
+"website": "http://www.mauricecareme.be/",
+"wikidata": "Q29533887",
+"osm": "node/12034823137"
+},
+{
+"naam": "Musée International de l'Aviation et de la Base Aérienne de Chièvres",
+"lat": 50.5841,
+"lng": 3.80678,
+"adres": "",
+"website": "http://www.mibac.info/",
+"wikidata": "",
+"osm": "node/12035786223"
+},
+{
+"naam": "Centre Marcel Marlier",
+"lat": 50.7493,
+"lng": 3.22298,
+"adres": "Avenue des Seigneurs de Mouscron 1",
+"website": "https://www.centremarcelmarlier.be/",
+"wikidata": "",
+"osm": "node/12047597844"
+},
+{
+"naam": "Mumons",
+"lat": 50.45823,
+"lng": 3.95335,
+"adres": "Place du Parc 24, 7000 Mons",
+"website": "https://mumons.be",
+"wikidata": "",
+"osm": "node/12106807235"
+},
+{
+"naam": "Museum of Infinite Realities",
+"lat": 50.84889,
+"lng": 4.35086,
+"adres": "",
+"website": "https://museumofinfiniterealities.com/",
+"wikidata": "",
+"osm": "node/12147564457"
+},
+{
+"naam": "Rodava — Musée de la vie rèvoise",
+"lat": 50.53894,
+"lng": 4.41239,
+"adres": "Rue de Bruxelles 15",
+"website": "https://www.rodava.be",
+"wikidata": "",
+"osm": "node/12168064735"
+},
+{
+"naam": "Kruiermuseum",
+"lat": 51.17124,
+"lng": 5.16537,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12172101904"
+},
+{
+"naam": "Fondation Thalie",
+"lat": 50.822,
+"lng": 4.36617,
+"adres": "",
+"website": "https://www.fondationthalie.org/",
+"wikidata": "",
+"osm": "node/12173050006"
+},
+{
+"naam": "Museum Heemkunde Heppen",
+"lat": 51.10747,
+"lng": 5.2298,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12174728597"
+},
+{
+"naam": "Orgelmuseum",
+"lat": 51.17182,
+"lng": 2.8743,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12181650110"
+},
+{
+"naam": "MAP - Mercator",
+"lat": 51.16779,
+"lng": 4.14659,
+"adres": "",
+"website": "https://mapsint-niklaas.be/mercator",
+"wikidata": "",
+"osm": "node/12222821422"
+},
+{
+"naam": "Belevingscentrum Graaf",
+"lat": 50.80317,
+"lng": 5.34025,
+"adres": "",
+"website": "https://www.graafborgloon.be/",
+"wikidata": "",
+"osm": "node/12243943428"
+},
+{
+"naam": "Illusion Museum",
+"lat": 51.21893,
+"lng": 4.4153,
+"adres": "Frankrijklei 18, 2000 Antwerpen",
+"website": "https://illusionantwerpen.be",
+"wikidata": "",
+"osm": "node/12262783998"
+},
+{
+"naam": "Musée communal de Woluwe-Saint-Lambert",
+"lat": 50.8503,
+"lng": 4.42251,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12344511145"
+},
+{
+"naam": "Home Frit' Home",
+"lat": 50.82164,
+"lng": 4.32717,
+"adres": "",
+"website": "https://www.homefrithome.com",
+"wikidata": "",
+"osm": "node/12345799555"
+},
+{
+"naam": "Musée militaire d'Arlon",
+"lat": 49.68458,
+"lng": 5.78012,
+"adres": "",
+"website": "https://www.arlon.be/loisirs/culture/musees/infantry-museum",
+"wikidata": "",
+"osm": "node/12347856158"
+},
+{
+"naam": "La Blanche Maison",
+"lat": 50.13563,
+"lng": 5.64646,
+"adres": "",
+"website": "https://blanche-maison.be/",
+"wikidata": "",
+"osm": "node/12377212879"
+},
+{
+"naam": "Musée national de la Résistance - Nationaal Museum van de Weerstand",
+"lat": 50.83933,
+"lng": 4.32792,
+"adres": "",
+"website": "http://www.museumresistance.be/",
+"wikidata": "Q6974517",
+"osm": "node/12448693822"
+},
+{
+"naam": "Mini Musée du Manganèse",
+"lat": 50.38465,
+"lng": 5.77948,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12480275162"
+},
+{
+"naam": "Experience Europe",
+"lat": 50.84292,
+"lng": 4.38411,
+"adres": "",
+"website": "https://commission.europa.eu/get-involved/visit-european-commission/experience-europe-exhibition-centre_en",
+"wikidata": "",
+"osm": "node/12541780057"
+},
+{
+"naam": "Het Zotte Kunstkabinet",
+"lat": 51.03023,
+"lng": 4.47747,
+"adres": "",
+"website": "http://www.vliegendpeert.be",
+"wikidata": "",
+"osm": "node/12541875459"
+},
+{
+"naam": "Musée de Folklore vie Frontalière - Folkloremuseum Leven op de Grens",
+"lat": 50.7425,
+"lng": 3.2189,
+"adres": "Rue de la Station - Stationstraat 14, 7700",
+"website": "http://www.musee-mouscron.be/",
+"wikidata": "",
+"osm": "node/12552002952"
+},
+{
+"naam": "L'Agri Musée",
+"lat": 49.84335,
+"lng": 5.0168,
+"adres": "",
+"website": "https://www.rochehaut-attractions.be/fr/agri-musee",
+"wikidata": "",
+"osm": "node/12681436685"
+},
+{
+"naam": "Abby Kortrijk",
+"lat": 50.82953,
+"lng": 3.26988,
+"adres": "",
+"website": "https://www.abbykortrijk.be",
+"wikidata": "",
+"osm": "node/12706732610"
+},
+{
+"naam": "FrietMuseum",
+"lat": 50.8452,
+"lng": 4.35034,
+"adres": "",
+"website": "https://www.frietmuseum-brussels.be/",
+"wikidata": "",
+"osm": "node/12825659447"
+},
+{
+"naam": "Musée communal d'archéologie et d'art religieux d'Amay",
+"lat": 50.54877,
+"lng": 5.31806,
+"adres": "",
+"website": "https://www.amay.be/que-faire/office-du-tourisme/notre-patrimoine/le-musee-communal-darcheologie-et-dart-religieux-damay-asbl",
+"wikidata": "",
+"osm": "node/12848274649"
+},
+{
+"naam": "Maison des Collections",
+"lat": 50.4562,
+"lng": 3.95218,
+"adres": "Rue Neuve 8, 7000 Mons",
+"website": "",
+"wikidata": "",
+"osm": "node/12883365153"
+},
+{
+"naam": "Écomusée de la Batellerie",
+"lat": 50.34148,
+"lng": 4.28632,
+"adres": "",
+"website": "https://www.thuin.be/annuaire/le-thudo-ecomusee-de-la-batellerie",
+"wikidata": "",
+"osm": "node/12898986666"
+},
+{
+"naam": "Maison de l'Imprimerie",
+"lat": 50.34251,
+"lng": 4.28571,
+"adres": "",
+"website": "https://www.maison-imprimerie.net/",
+"wikidata": "Q107293238",
+"osm": "node/12899119377"
+},
+{
+"naam": "Musée de la Libération",
+"lat": 50.47251,
+"lng": 4.01669,
+"adres": "Rue Saint-Macaire 1",
+"website": "https://museedelaliberation.com/",
+"wikidata": "",
+"osm": "node/12925274717"
+},
+{
+"naam": "Mons Memorial Museum",
+"lat": 50.45008,
+"lng": 3.95715,
+"adres": "Boulevard Dolez 51 A",
+"website": "https://musees-expos.mons.be/fr/nos-lieux/mons-memorial-museum",
+"wikidata": "Q3330542",
+"osm": "node/12959917045"
+},
+{
+"naam": "Longhorn Saloon",
+"lat": 51.12324,
+"lng": 4.83958,
+"adres": "",
+"website": "https://www.theoldfarm.be/",
+"wikidata": "",
+"osm": "node/12976031020"
+},
+{
+"naam": "Treinmuseum",
+"lat": 51.07636,
+"lng": 4.73012,
+"adres": "",
+"website": "https://www.heist-op-den-berg.be/activiteiten/detail/99/treinmuseum",
+"wikidata": "",
+"osm": "node/12988898713"
+},
+{
+"naam": "Cabour WOII",
+"lat": 51.0677,
+"lng": 2.58713,
+"adres": "",
+"website": "https://www.depanne.be/nl/museum-cabour",
+"wikidata": "",
+"osm": "node/12999140974"
+},
+{
+"naam": "MAP - Paviljoen",
+"lat": 51.16693,
+"lng": 4.14526,
+"adres": "Zamanstraat",
+"website": "https://www.museasintniklaas.be/bezoek/paviljoen",
+"wikidata": "",
+"osm": "node/13001102152"
+},
+{
+"naam": "MAP - Den Brei",
+"lat": 51.16754,
+"lng": 4.14689,
+"adres": "Zwijgershoek 14",
+"website": "https://www.museasintniklaas.be/bezoek/den-brei",
+"wikidata": "",
+"osm": "node/13001102153"
+},
+{
+"naam": "MAP - Curiosum",
+"lat": 51.16726,
+"lng": 4.14484,
+"adres": "Zamanstraat 49",
+"website": "https://www.museasintniklaas.be/plan-jouw-bezoek/curiosum",
+"wikidata": "",
+"osm": "node/13001102154"
+},
+{
+"naam": "Pijp- en Tabaksmuseum",
+"lat": 51.16839,
+"lng": 4.14406,
+"adres": "Regentiestraat 29, 9100",
+"website": "https://www.pijpentabaksmuseum.be/",
+"wikidata": "",
+"osm": "node/13001154929"
+},
+{
+"naam": "Musée gallo-romain",
+"lat": 50.74591,
+"lng": 5.72984,
+"adres": "",
+"website": "https://www.dalhem.be/loisirs/tourisme/berneau/le-musee-gallo-romain",
+"wikidata": "",
+"osm": "node/13017965681"
+},
+{
+"naam": "Wittockiana",
+"lat": 50.83225,
+"lng": 4.42023,
+"adres": "",
+"website": "https://wittockiana.org/",
+"wikidata": "Q130680689",
+"osm": "node/13057192716"
+},
+{
+"naam": "Îlot 111",
+"lat": 50.84642,
+"lng": 4.33031,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13087133016"
+},
+{
+"naam": "Museum voor Dierkunde",
+"lat": 50.87602,
+"lng": 4.70127,
+"adres": "Charles Deberiotstraat 40, 3000 Leuven",
+"website": "https://bio.kuleuven.be/museum/",
+"wikidata": "",
+"osm": "node/13112937635"
+},
+{
+"naam": "Spoelberchmuseum",
+"lat": 50.87683,
+"lng": 4.70037,
+"adres": "Naamsestraat 40, 3000 Leuven",
+"website": "https://www.kuleuven.be/erfgoed/collecties/spoelberchmuseum",
+"wikidata": "",
+"osm": "node/13112937636"
+},
+{
+"naam": "Kunstuur",
+"lat": 50.93097,
+"lng": 5.33692,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13140693108"
+},
+{
+"naam": "Rouge Cloître - Rood Klooster",
+"lat": 50.8136,
+"lng": 4.44309,
+"adres": "",
+"website": "http://www.rouge-cloitre.be/",
+"wikidata": "Q23021247",
+"osm": "node/13151990820"
+},
+{
+"naam": "HEY",
+"lat": 51.33748,
+"lng": 3.24528,
+"adres": "Pannenstraat 140, 8301 Knokke-Heist",
+"website": "https://hey.knokke-heist.be/",
+"wikidata": "Q2306758",
+"osm": "node/13158382680"
+},
+{
+"naam": "Museum Winter 1944",
+"lat": 50.74118,
+"lng": 5.18212,
+"adres": "Thewitstraat 8",
+"website": "https://www.pachthof.com/oorlogsmuseum-winter-1944/",
+"wikidata": "",
+"osm": "node/13173224693"
+},
+{
+"naam": "Koninklijk Museum voor Schone Kunsten Antwerpen",
+"lat": 51.20859,
+"lng": 4.39463,
+"adres": "Leopold de Waelplaats 1",
+"website": "https://www.kmska.be/",
+"wikidata": "Q1471477",
+"osm": "node/13242992274"
+},
+{
+"naam": "Centre de la Marionnette",
+"lat": 50.60482,
+"lng": 3.38622,
+"adres": "Rue Saint-Martin 47, 7500 Tournai",
+"website": "https://www.maisondelamarionnette.be",
+"wikidata": "",
+"osm": "node/13244914606"
+},
+{
+"naam": "Musée d'Histoire Militaire",
+"lat": 50.60439,
+"lng": 3.3848,
+"adres": "",
+"website": "https://mhm.tournai.be/",
+"wikidata": "",
+"osm": "node/13244914610"
+},
+{
+"naam": "ReGare",
+"lat": 50.39302,
+"lng": 4.68657,
+"adres": "",
+"website": "https://regare.be/expositions/expositions-permanente/exposition-permanente/",
+"wikidata": "",
+"osm": "node/13517116476"
+},
+{
+"naam": "Musée communal d'Evere - Gemeentelijk museum van Evere",
+"lat": 50.87585,
+"lng": 4.39353,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13567891876"
+},
+{
+"naam": "Moerenpoort",
+"lat": 50.77922,
+"lng": 5.47144,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13586583141"
+},
+{
+"naam": "Mahymobiles",
+"lat": 50.59809,
+"lng": 3.60646,
+"adres": "Rue Erna 3, 7900 Leuze-en-Hainaut",
+"website": "https://www.mahymobiles.be/",
+"wikidata": "",
+"osm": "node/13683664922"
+},
+{
+"naam": "Fort Liefkenshoek",
+"lat": 51.2946,
+"lng": 4.28538,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13688216874"
+},
+{
+"naam": "Collection des arts décoratifs",
+"lat": 50.60333,
+"lng": 3.38631,
+"adres": "Rue Saint-Martin 52, 7500 Tournai",
+"website": "",
+"wikidata": "",
+"osm": "node/13764978139"
+},
+{
+"naam": "Magasin de Papier",
+"lat": 50.45314,
+"lng": 3.9529,
+"adres": "Rue de la Clef 26, 7000 Mons",
+"website": "",
+"wikidata": "",
+"osm": "node/13790885961"
+},
+{
+"naam": "Musée du Val",
+"lat": 50.59324,
+"lng": 5.48274,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13883382644"
+},
+{
+"naam": "Musée communal du Comté de Jette - Gemeentelijke museum Graafschap Jette",
+"lat": 50.88648,
+"lng": 4.31778,
+"adres": "",
+"website": "https://www.jette.irisnet.be/fr/loisirs/musees/musee-communal-du-comte-de-jette",
+"wikidata": "",
+"osm": "node/13963421987"
+},
+{
+"naam": "Gilliot & Roelants Tegelmuseum",
+"lat": 51.13186,
+"lng": 4.32985,
+"adres": "2620",
+"website": "https://gilliottegelmuseum.be/",
+"wikidata": "",
+"osm": "node/13993046133"
+},
+{
+"naam": "Lambicus Experience Center",
+"lat": 50.83993,
+"lng": 4.24691,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/14005935110"
+},
+{
+"naam": "Musée du tramway touristique de l'Aisne",
+"lat": 50.28832,
+"lng": 5.54881,
+"adres": "",
+"website": "https://www.tta.be/en/nos-vehicules",
+"wikidata": "",
+"osm": "node/14030506617"
+},
+{
+"naam": "Musée des Transports en commun de Wallonie",
+"lat": 50.62859,
+"lng": 5.58372,
+"adres": "",
+"website": "https://www.musee-transports.be/",
+"wikidata": "Q839424",
+"osm": "node/14098783126"
+},
+{
+"naam": "Wintertuin ursulinen",
+"lat": 51.06411,
+"lng": 4.58002,
+"adres": "Bosstraat 9, 2861",
+"website": "https://www.visitwintertuin.be/",
+"wikidata": "",
+"osm": "node/14112409401"
+},
+{
+"naam": "Maalderij Prosperhoeve",
+"lat": 51.3255,
+"lng": 4.20902,
+"adres": "Belgische Dreef 8",
+"website": "https://prosperpolder.be/",
+"wikidata": "",
+"osm": "node/14157257301"
+},
+{
+"naam": "Stadsmuseum Gent",
+"lat": 51.04397,
+"lng": 3.71737,
+"adres": "Godshuizenlaan 2",
+"website": "https://stamgent.be/",
+"wikidata": "Q980285",
+"osm": "node/14263938254"
+},
+{
+"naam": "Centre d’interprétation du château de Boussu",
+"lat": 50.43701,
+"lng": 3.79488,
+"adres": "",
+"website": "https://chateaudeboussu.be",
+"wikidata": "",
+"osm": "node/14287544826"
+},
+{
+"naam": "Bike Museum",
+"lat": 50.00001,
+"lng": 5.71013,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/14303234672"
+},
+{
+"naam": "Old Ledhem",
+"lat": 50.85415,
+"lng": 3.12653,
+"adres": "",
+"website": "https://oldleghem.be/",
+"wikidata": "",
+"osm": "node/14359459164"
+},
+{
+"naam": "Herisem",
+"lat": 50.73326,
+"lng": 4.31835,
+"adres": "",
+"website": "https://www.herisem.be/",
+"wikidata": "",
+"osm": "node/14444099981"
+},
+{
+"naam": "La Boverie",
+"lat": 50.62751,
+"lng": 5.57747,
+"adres": "Parc de la Boverie 3, Liège",
+"website": "https://www.laboverie.com/",
+"wikidata": "Q21511875",
+"osm": "way/8113202"
+},
+{
+"naam": "Plantentuin Meise",
+"lat": 50.9298,
+"lng": 4.32703,
+"adres": "",
+"website": "https://www.plantentuinmeise.be/",
+"wikidata": "Q3052500",
+"osm": "way/21843283"
+},
+{
+"naam": "Pavillon des Passions humaines - Paviljoen van de Menselijke Driften",
+"lat": 50.84306,
+"lng": 4.38734,
+"adres": "",
+"website": "",
+"wikidata": "Q7698728",
+"osm": "way/23216225"
+},
+{
+"naam": "Jardin botanique Jean Massart - Botanische tuin Jean Massart",
+"lat": 50.81393,
+"lng": 4.43757,
+"adres": "",
+"website": "https://gardens.brussels/fr/espaces-verts/jardin-massart",
+"wikidata": "Q3162373",
+"osm": "way/23607594"
+},
+{
+"naam": "Vlaams Tram- en Autobusmuseum",
+"lat": 51.1994,
+"lng": 4.44051,
+"adres": "Diksmuidelaan 42;44, Berchem",
+"website": "https://www.vlatam.be/",
+"wikidata": "Q2149205",
+"osm": "way/23861736"
+},
+{
+"naam": "Museum aan de Stroom",
+"lat": 51.22899,
+"lng": 4.40472,
+"adres": "Hanzestedenplaats 1,3,5, 2000 Antwerpen",
+"website": "https://www.mas.be/",
+"wikidata": "Q104723730",
+"osm": "way/25364883"
+},
+{
+"naam": "Technopolis",
+"lat": 51.00208,
+"lng": 4.47018,
+"adres": "Technologielaan 1, 2800 Mechelen",
+"website": "https://www.technopolis.be/",
+"wikidata": "Q7692645",
+"osm": "way/28401751"
+},
+{
+"naam": "CAPA",
+"lat": 50.83125,
+"lng": 4.52271,
+"adres": "Leuvensesteenweg 17, 3080",
+"website": "https://www.africamuseum.be/de",
+"wikidata": "",
+"osm": "way/30143822"
+},
+{
+"naam": "Musée du Tram - Trammuseum",
+"lat": 50.83153,
+"lng": 4.43368,
+"adres": "",
+"website": "https://trammuseum.brussels/",
+"wikidata": "Q609692",
+"osm": "way/30175616"
+},
+{
+"naam": "Trinkhall Museum",
+"lat": 50.63397,
+"lng": 5.56809,
+"adres": "Parc d'Avroy, 4000 Liège",
+"website": "https://trinkhall.museum",
+"wikidata": "",
+"osm": "way/30962032"
+},
+{
+"naam": "Musée des instruments de musique - Muziekinstrumentenmuseum",
+"lat": 50.84275,
+"lng": 4.35898,
+"adres": "",
+"website": "https://www.mim.be",
+"wikidata": "Q1131318",
+"osm": "way/31500439"
+},
+{
+"naam": "MiLL - Musée Ianchelevici",
+"lat": 50.47885,
+"lng": 4.18581,
+"adres": "Place Communale 21, 7100 La Louvière",
+"website": "https://www.lalouviere.be/mill/",
+"wikidata": "",
+"osm": "way/33120561"
+},
+{
+"naam": "Museum Walraversijde - Bezoekerscentrum",
+"lat": 51.19874,
+"lng": 2.84885,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/34764893"
+},
+{
+"naam": "Atlantikwall Raversyde",
+"lat": 51.20165,
+"lng": 2.84901,
+"adres": "",
+"website": "https://www.raversyde.be/",
+"wikidata": "Q892947",
+"osm": "way/34764897"
+},
+{
+"naam": "Biercentrum De Lambiek",
+"lat": 50.74092,
+"lng": 4.33454,
+"adres": "Gemeenveldstraat 1, 1652 Alsemberg",
+"website": "https://www.delambiek.be/",
+"wikidata": "Q92094765",
+"osm": "way/39520220"
+},
+{
+"naam": "PolderMAS",
+"lat": 51.33503,
+"lng": 4.23568,
+"adres": "Ouden Doel-Dijk 13, 9130 Doel",
+"website": "",
+"wikidata": "Q106554558",
+"osm": "way/45211957"
+},
+{
+"naam": "Museum Zoe was Alleke",
+"lat": 50.87004,
+"lng": 5.32266,
+"adres": "",
+"website": "",
+"wikidata": "Q19904452",
+"osm": "way/45340745"
+},
+{
+"naam": "Ter Speelbergen",
+"lat": 51.06559,
+"lng": 4.68669,
+"adres": "Peredreef 5",
+"website": "https://terspeelbergen.be",
+"wikidata": "Q4723603",
+"osm": "way/45857276"
+},
+{
+"naam": "M HKA - Museum van Hedendaagse Kunst Antwerpen",
+"lat": 51.21127,
+"lng": 4.38988,
+"adres": "Leuvenstraat 32, Antwerpen",
+"website": "https://www.muhka.be/",
+"wikidata": "Q1573755",
+"osm": "way/47359481"
+},
+{
+"naam": "Heemhuis",
+"lat": 51.45805,
+"lng": 4.44191,
+"adres": "Moerkantsebaan 48, 2910",
+"website": "",
+"wikidata": "",
+"osm": "way/50609533"
+},
+{
+"naam": "Tramsite Schepdaal",
+"lat": 50.83905,
+"lng": 4.19588,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/59263441"
+},
+{
+"naam": "Zimmermuseum",
+"lat": 51.12891,
+"lng": 4.56991,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/59425433"
+},
+{
+"naam": "Ferme du Caillou",
+"lat": 50.64608,
+"lng": 4.42074,
+"adres": "Chaussée de Bruxelles 66, 1472 Vieux-Genappe",
+"website": "https://www.dernier-qg-napoleon.be/",
+"wikidata": "Q2379604",
+"osm": "way/72208608"
+},
+{
+"naam": "Musée de l'Eau et de la Fontaine",
+"lat": 50.65952,
+"lng": 4.57934,
+"adres": "Allée du Bois des Rêves 1",
+"website": "https://www.lemuseedeleauetdelafontaine.be",
+"wikidata": "Q3329824",
+"osm": "way/72966742"
+},
+{
+"naam": "Espace Muséal d'Andenne",
+"lat": 50.48557,
+"lng": 5.02626,
+"adres": "Rue Fond des Vaux 339D",
+"website": "",
+"wikidata": "",
+"osm": "way/75238589"
+},
+{
+"naam": "Musée Décembre 1944",
+"lat": 50.40997,
+"lng": 5.84602,
+"adres": "Rue de l'Église 7B, 4987 Stoumont",
+"website": "https://december44.com",
+"wikidata": "",
+"osm": "way/76921523"
+},
+{
+"naam": "I21",
+"lat": 51.33433,
+"lng": 4.50508,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/80151552"
+},
+{
+"naam": "I26",
+"lat": 51.33413,
+"lng": 4.50415,
+"adres": "Licht Vliegwezenlaan 2",
+"website": "",
+"wikidata": "",
+"osm": "way/80151554"
+},
+{
+"naam": "Passchendaele Museum",
+"lat": 50.87072,
+"lng": 2.98866,
+"adres": "Berten Pilstraat 5A, 8980 Zonnebeke",
+"website": "https://passchendaele.be/",
+"wikidata": "Q20084147",
+"osm": "way/85423255"
+},
+{
+"naam": "Centre Belge de la Bande Dessinée - Belgisch Stripcentrum",
+"lat": 50.85127,
+"lng": 4.36012,
+"adres": "",
+"website": "https://www.comicscenter.net",
+"wikidata": "Q815542",
+"osm": "way/87493075"
+},
+{
+"naam": "De Oude Kaasmakerij",
+"lat": 50.89297,
+"lng": 2.98573,
+"adres": "'s Graventafelstraat 48A",
+"website": "https://www.deoudekaasmakerij.be/",
+"wikidata": "Q2027709",
+"osm": "way/87999978"
+},
+{
+"naam": "Liberation Garden",
+"lat": 51.11316,
+"lng": 5.2661,
+"adres": "Koningin Louisa-Marialaan 2, 3970 Leopoldsburg",
+"website": "https://liberationgarden.be/",
+"wikidata": "",
+"osm": "way/88222300"
+},
+{
+"naam": "Zeilschip Mercator",
+"lat": 51.22674,
+"lng": 2.91943,
+"adres": "",
+"website": "https://www.zeilschip-mercator.be/",
+"wikidata": "Q674806",
+"osm": "way/88695392"
+},
+{
+"naam": "Kasteel Le Paige",
+"lat": 51.18608,
+"lng": 4.83781,
+"adres": "Nederrij 135",
+"website": "",
+"wikidata": "Q22342892",
+"osm": "way/88800717"
+},
+{
+"naam": "Provinciaal Museum Constant Permeke",
+"lat": 51.17869,
+"lng": 3.09958,
+"adres": "Gistelsteenweg 341, 8490 Jabbeke",
+"website": "https://www.permekemuseum.be",
+"wikidata": "Q2515275",
+"osm": "way/89811367"
+},
+{
+"naam": "Dorfmuseum - Uraalt Scholl",
+"lat": 50.56644,
+"lng": 6.21761,
+"adres": "Ringstraße 4, 52156 Monschau",
+"website": "",
+"wikidata": "Q76634951",
+"osm": "way/91594999"
+},
+{
+"naam": "Bauernmuseum",
+"lat": 50.63315,
+"lng": 6.27238,
+"adres": "Bahnhofstraße 3, 52152 Simmerath",
+"website": "",
+"wikidata": "",
+"osm": "way/93729467"
+},
+{
+"naam": "Openluchtmuseum \"Bachten de Kupe\"",
+"lat": 50.99307,
+"lng": 2.65357,
+"adres": "Sint-Mildredaplein 1B",
+"website": "",
+"wikidata": "Q2241822",
+"osm": "way/94931845"
+},
+{
+"naam": "'t Grom",
+"lat": 51.06129,
+"lng": 4.50157,
+"adres": "Midzelen 25A, 2860 Sint-Katelijne-Waver",
+"website": "https://www.tgrom.be/",
+"wikidata": "Q23585040",
+"osm": "way/94958231"
+},
+{
+"naam": "Eperon d'Or",
+"lat": 50.92156,
+"lng": 3.21188,
+"adres": "",
+"website": "https://eperondor.be",
+"wikidata": "Q27897937",
+"osm": "way/96386454"
+},
+{
+"naam": "Museum Stoom en Stroom",
+"lat": 50.92164,
+"lng": 3.21356,
+"adres": "Prins Albertlaan 3, 8870 Izegem",
+"website": "",
+"wikidata": "Q2801907",
+"osm": "way/96387823"
+},
+{
+"naam": "Musée du Chemin de Fer à Vapeur",
+"lat": 50.08986,
+"lng": 4.68014,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/97821261"
+},
+{
+"naam": "Midzelen",
+"lat": 51.06087,
+"lng": 4.50252,
+"adres": "",
+"website": "https://www.tgrom.be",
+"wikidata": "Q23585040",
+"osm": "way/98630995"
+},
+{
+"naam": "Da Vinci Museum",
+"lat": 51.10529,
+"lng": 4.90786,
+"adres": "Abdijstraat 40, 2260 Westerlo",
+"website": "https://www.tongerlo.org/tongerlo/nederlands/",
+"wikidata": "Q69967853",
+"osm": "way/99491176"
+},
+{
+"naam": "Musée Africain de Namur",
+"lat": 50.46633,
+"lng": 4.87133,
+"adres": "Rue du Premier Lanciers 1, 5000 Namur",
+"website": "https://musafrica.net/",
+"wikidata": "Q3329403",
+"osm": "way/100071010"
+},
+{
+"naam": "Gentpoort",
+"lat": 51.20301,
+"lng": 3.23466,
+"adres": "Gentpoortstraat, Brugge",
+"website": "https://www.museabrugge.be/",
+"wikidata": "Q2105764",
+"osm": "way/100855928"
+},
+{
+"naam": "Maison Cauchie - Cauchiehuis",
+"lat": 50.83832,
+"lng": 4.39532,
+"adres": "",
+"website": "https://cauchie.be/",
+"wikidata": "Q2869992",
+"osm": "way/103220472"
+},
+{
+"naam": "Chapelle du vieux cimetière",
+"lat": 50.58083,
+"lng": 4.07104,
+"adres": "Rue Henry Leroy 17, 7060 Soignies",
+"website": "",
+"wikidata": "",
+"osm": "way/103811701"
+},
+{
+"naam": "Bosinfocentrum",
+"lat": 51.16654,
+"lng": 3.57226,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/105209504"
+},
+{
+"naam": "Bastogne War Museum",
+"lat": 50.01066,
+"lng": 5.7391,
+"adres": "Colline du Mardasson 5",
+"website": "https://www.bastognewarmuseum.be",
+"wikidata": "Q2302321",
+"osm": "way/106637818"
+},
+{
+"naam": "Maison Van Gogh",
+"lat": 50.44135,
+"lng": 3.92515,
+"adres": "Rue du Pavillon 3, 7033 Cuesmes",
+"website": "https://musees-expos.mons.be/fr/nos-lieux/maison-van-gogh/",
+"wikidata": "Q3280282",
+"osm": "way/107411466"
+},
+{
+"naam": "Museum voor Schone Kunsten",
+"lat": 51.03801,
+"lng": 3.72419,
+"adres": "Fernand Scribedreef 1, 9000 Gent",
+"website": "https://www.mskgent.be/",
+"wikidata": "Q2365880",
+"osm": "way/108043033"
+},
+{
+"naam": "Amandine",
+"lat": 51.2295,
+"lng": 2.92392,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/110672549"
+},
+{
+"naam": "Bastogne Barracks",
+"lat": 50.00982,
+"lng": 5.71853,
+"adres": "",
+"website": "https://www.bastogne-barracks.be",
+"wikidata": "Q52160936",
+"osm": "way/111676817"
+},
+{
+"naam": "Stedelijk Museum 't Gasthuys",
+"lat": 50.93827,
+"lng": 4.04247,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/114380861"
+},
+{
+"naam": "Belfort",
+"lat": 50.93858,
+"lng": 4.0386,
+"adres": "Grote Markt 4",
+"website": "https://www.visit-aalst.be/nl/zien-doen/bezienswaardigheden/het-belfort",
+"wikidata": "Q2000094",
+"osm": "way/114415568"
+},
+{
+"naam": "Rétrotrain",
+"lat": 50.44386,
+"lng": 3.82576,
+"adres": "",
+"website": "https://www.pfttsp.be/index.php/fr/retrotrain",
+"wikidata": "",
+"osm": "way/114865048"
+},
+{
+"naam": "Musée de la pierre",
+"lat": 50.61488,
+"lng": 3.79503,
+"adres": "Chaussée de Mons 419, 7810 Maffle",
+"website": "https://museedelapierre.lescollections.be/",
+"wikidata": "",
+"osm": "way/115408638"
+},
+{
+"naam": "Espace gallo-romain",
+"lat": 50.63014,
+"lng": 3.7784,
+"adres": "Rue de Nazareth 2, 7800 Ath",
+"website": "https://espacegalloromain.be/",
+"wikidata": "Q3058199",
+"osm": "way/115800974"
+},
+{
+"naam": "Jardin botanique Jean Massart - Botanische tuin Jean Massart",
+"lat": 50.81397,
+"lng": 4.43747,
+"adres": "",
+"website": "https://gardens.brussels/fr/espaces-verts/jardin-massart",
+"wikidata": "Q3162373",
+"osm": "way/23607594"
+},
+{
+"naam": "Midzelen",
+"lat": 51.06094,
+"lng": 4.50244,
+"adres": "",
+"website": "https://www.tgrom.be",
+"wikidata": "Q23585040",
+"osm": "way/98630995"
+},
+{
+"naam": "Musée royal de l'Armée et d'Histoire militaire - Koninklijk Museum van het Leger en de Krijgsgeschiedenis",
+"lat": 50.84135,
+"lng": 4.39386,
+"adres": "",
+"website": "https://www.klm-mra.be/",
+"wikidata": "Q1395176",
+"osm": "relation/1415595"
+},
+{
+"naam": "Museum Vieille Montagne",
+"lat": 50.7115,
+"lng": 6.00853,
+"adres": "Lütticher Straße 278 - 280, 4720 Kelmis",
+"website": "https://www.mvm-kelmis.be/",
+"wikidata": "Q60965271",
+"osm": "relation/7758830"
+},
+{
+"naam": "Amandine",
+"lat": 51.22951,
+"lng": 2.92391,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/110672549"
+},
+{
+"naam": "Bastogne Barracks",
+"lat": 50.01,
+"lng": 5.71835,
+"adres": "",
+"website": "https://www.bastogne-barracks.be",
+"wikidata": "Q52160936",
+"osm": "way/111676817"
+},
+{
+"naam": "Musée de la pierre de Sprimont",
+"lat": 50.50498,
+"lng": 5.66491,
+"adres": "Rue Joseph Potier 54",
+"website": "https://www.sprimont.be/touristes/musee-de-la-pierre",
+"wikidata": "",
+"osm": "way/117105085"
+},
+{
+"naam": "Musée de la photographie",
+"lat": 50.38803,
+"lng": 4.40553,
+"adres": "Avenue Paul Pastur 11, 6032 Charleroi",
+"website": "https://www.museephoto.be",
+"wikidata": "Q1955717",
+"osm": "way/117219967"
+},
+{
+"naam": "Maison des géants",
+"lat": 50.62978,
+"lng": 3.77477,
+"adres": "Rue de Pintamont 18, 7800 Ath",
+"website": "https://maisondesgeants.be/",
+"wikidata": "Q1870031",
+"osm": "way/117676491"
+},
+{
+"naam": "Fort van Liezele",
+"lat": 51.06687,
+"lng": 4.28504,
+"adres": "Fortbaan 2, 2870 Puurs-Sint-Amands",
+"website": "https://www.fortliezele.be/",
+"wikidata": "Q2439899",
+"osm": "way/118268207"
+},
+{
+"naam": "Museum aan de IJzer",
+"lat": 51.03224,
+"lng": 2.85332,
+"adres": "Ijzerdijk 49, 8600 Diksmuide",
+"website": "https://www.museumaandeijzer.be/",
+"wikidata": "",
+"osm": "way/119144766"
+},
+{
+"naam": "Musée Hergé",
+"lat": 50.67113,
+"lng": 4.6129,
+"adres": "Rue du Labrador 26",
+"website": "https://www.museeherge.com/",
+"wikidata": "Q1547331",
+"osm": "way/121896622"
+},
+{
+"naam": "Musée en Piconrue",
+"lat": 50.00568,
+"lng": 5.72213,
+"adres": "Rue Piconrue 2",
+"website": "https://www.piconrue.be",
+"wikidata": "",
+"osm": "way/123113321"
+},
+{
+"naam": "Kasteel Puyenbrug",
+"lat": 51.149,
+"lng": 3.86616,
+"adres": "Puyenbrug 5",
+"website": "",
+"wikidata": "Q2801241",
+"osm": "way/125141492"
+},
+{
+"naam": "Wielermuseum de Gistelse Flandriens",
+"lat": 51.15882,
+"lng": 2.97464,
+"adres": "Warandestraat 29B, 8470 Gistel",
+"website": "https://www.gistel.be/Dienst.aspx?ID=1755",
+"wikidata": "Q106557022",
+"osm": "way/125485783"
+},
+{
+"naam": "Begijnhofmuseum en Museum voor Volkskunde",
+"lat": 51.02783,
+"lng": 4.09633,
+"adres": "",
+"website": "",
+"wikidata": "Q106556854",
+"osm": "way/125609065"
+},
+{
+"naam": "Vleeshuismuseum",
+"lat": 51.03144,
+"lng": 4.09785,
+"adres": "Grote Markt 32, 9200 Dendermonde",
+"website": "",
+"wikidata": "Q106556869",
+"osm": "way/126492660"
+},
+{
+"naam": "SparkOH!",
+"lat": 50.41869,
+"lng": 3.90171,
+"adres": "Rue de Mons 3, 7080 Frameries",
+"website": "https://sparkoh.be/",
+"wikidata": "",
+"osm": "way/126536549"
+},
+{
+"naam": "Streekcentrum Huysmanshoeve",
+"lat": 51.2026,
+"lng": 3.57606,
+"adres": "",
+"website": "https://www.plattelandscentrum.be/huysmanhoeve",
+"wikidata": "",
+"osm": "way/127791556"
+},
+{
+"naam": "Achéosite et Musée d'Aubechies-Belœil",
+"lat": 50.57488,
+"lng": 3.67365,
+"adres": "Rue de l'Abbaye 1, 7972 Aubechies",
+"website": "",
+"wikidata": "",
+"osm": "way/129015977"
+},
+{
+"naam": "Zwijvekemuseum",
+"lat": 51.02827,
+"lng": 4.10151,
+"adres": "Nijverheidsstraat 3",
+"website": "",
+"wikidata": "",
+"osm": "way/129305448"
+},
+{
+"naam": "KOERS",
+"lat": 50.94422,
+"lng": 3.12728,
+"adres": "Polenplein 15, 8800 Roeselare",
+"website": "https://koersmuseum.be/nl",
+"wikidata": "Q1966865",
+"osm": "way/129572039"
+},
+{
+"naam": "Club des Chercheurs et Correspondants Cheminot",
+"lat": 50.7435,
+"lng": 5.69381,
+"adres": "Avenue de Navagne 64",
+"website": "https://cccc-vise.over-blog.com",
+"wikidata": "",
+"osm": "way/131299948"
+},
+{
+"naam": "houtopia",
+"lat": 50.13347,
+"lng": 5.78822,
+"adres": "",
+"website": "https://www.houtopia.be/",
+"wikidata": "",
+"osm": "way/133085355"
+},
+{
+"naam": "Musée de la Forêt et des Eaux",
+"lat": 50.45972,
+"lng": 5.88542,
+"adres": "Route de Bérinzenne 4",
+"website": "https://www.berinzenne.be/musee",
+"wikidata": "",
+"osm": "way/133270368"
+},
+{
+"naam": "De Bres",
+"lat": 51.08816,
+"lng": 4.3313,
+"adres": "Ruisbroek-Dorp 51A",
+"website": "",
+"wikidata": "",
+"osm": "way/134387796"
+},
+{
+"naam": "Tour Salamandre",
+"lat": 50.23529,
+"lng": 4.23411,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/134394788"
+},
+{
+"naam": "Oldtimer Museum",
+"lat": 50.91255,
+"lng": 2.77152,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/135296935"
+},
+{
+"naam": "Sibelco Experience Centre",
+"lat": 51.23107,
+"lng": 5.21493,
+"adres": "Blauwe Keidreef 5, 2400 Mol",
+"website": "https://toerisme.gemeentemol.be/aanbod/84/groepsuitstap-sibelco-experience-centre",
+"wikidata": "",
+"osm": "way/137029294"
+},
+{
+"naam": "La Loge",
+"lat": 50.82843,
+"lng": 4.36567,
+"adres": "",
+"website": "https://www.la-loge.be",
+"wikidata": "",
+"osm": "way/137313614"
+},
+{
+"naam": "Hôtel Solvay",
+"lat": 50.82642,
+"lng": 4.36552,
+"adres": "",
+"website": "https://hotelsolvay.be/",
+"wikidata": "Q2671145",
+"osm": "way/137541196"
+},
+{
+"naam": "Musée du Vélo de course",
+"lat": 50.70567,
+"lng": 4.53937,
+"adres": "Avenue Winston Churchill 20, 1330 Rixensart",
+"website": "",
+"wikidata": "",
+"osm": "way/137873872"
+},
+{
+"naam": "Nature Extraordinary Museum",
+"lat": 50.22541,
+"lng": 5.14041,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/139350976"
+},
+{
+"naam": "Stadsmuseum Lier",
+"lat": 51.13173,
+"lng": 4.56769,
+"adres": "Florent Van Cauwenberghstraat 14",
+"website": "https://www.stadsmuseumlier.be",
+"wikidata": "Q1836295",
+"osm": "way/140152639"
+},
+{
+"naam": "Arnold Vander Haeghen",
+"lat": 51.05151,
+"lng": 3.72121,
+"adres": "Veldstraat 82",
+"website": "",
+"wikidata": "Q2032787",
+"osm": "way/140966622"
+},
+{
+"naam": "L'Horloge Astronomique",
+"lat": 50.17711,
+"lng": 4.45845,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/141408703"
+},
+{
+"naam": "Hill 62 Sanctuary Wood Museum",
+"lat": 50.83674,
+"lng": 2.94601,
+"adres": "Canadalaan 26, 8902 Ieper",
+"website": "https://inventaris.onroerenderfgoed.be/woi/relict/771",
+"wikidata": "Q1871680",
+"osm": "way/143178308"
+},
+{
+"naam": "Klompenmuseum",
+"lat": 51.03721,
+"lng": 4.97179,
+"adres": "Hoeve den Eik 3, 2431 Veerle-Laakdal",
+"website": "https://www.klompenmuseum.be/",
+"wikidata": "",
+"osm": "way/144404685"
+},
+{
+"naam": "Romain De Saegher",
+"lat": 51.04887,
+"lng": 4.20663,
+"adres": "Winkelstraat 38",
+"website": "",
+"wikidata": "",
+"osm": "way/144879070"
+},
+{
+"naam": "Canada - Poland War Museum",
+"lat": 51.189,
+"lng": 3.5,
+"adres": "Heulendonk 21, 9991 Adegem",
+"website": "https://canadapolandmuseum.com/",
+"wikidata": "Q2210016",
+"osm": "way/147542094"
+},
+{
+"naam": "Musée L",
+"lat": 50.66817,
+"lng": 4.62014,
+"adres": "Place des Sciences 3",
+"website": "https://www.museel.be",
+"wikidata": "Q48773771",
+"osm": "way/149263965"
+},
+{
+"naam": "Musée des Commandos - Caserne Sous-Lieutenant Thibaut",
+"lat": 50.46644,
+"lng": 4.81831,
+"adres": "Rue Joseph Vincent, 5020 Flawinne",
+"website": "",
+"wikidata": "",
+"osm": "way/152034992"
+},
+{
+"naam": "Remember 39-45",
+"lat": 50.66876,
+"lng": 5.88405,
+"adres": "Les Béolles 4, 4890 Thimister-Clermont",
+"website": "https://www.remembermuseum.be",
+"wikidata": "",
+"osm": "way/152664842"
+},
+{
+"naam": "Frietmuseum",
+"lat": 51.21106,
+"lng": 3.22371,
+"adres": "Vlamingstraat 33, 8000 Brugge",
+"website": "",
+"wikidata": "Q2487207",
+"osm": "way/155769314"
+},
+{
+"naam": "Verbeke Foundation",
+"lat": 51.22772,
+"lng": 4.05514,
+"adres": "Westakker 1, 9190 Kemzeke",
+"website": "https://www.verbekefoundation.com/",
+"wikidata": "Q1888920",
+"osm": "way/158669464"
+},
+{
+"naam": "Maison du Site Minier",
+"lat": 50.73395,
+"lng": 5.96451,
+"adres": "Rue du Chemin de Fer 25, 4850 Plombières",
+"website": "https://www.paysdeherve.be/attractions-musees/ALD-0E-000A35&type=11",
+"wikidata": "",
+"osm": "way/160485219"
+},
+{
+"naam": "Poldermuseum",
+"lat": 51.30434,
+"lng": 4.28974,
+"adres": "Tolhuisstraat 10-16, 2040 Berendrecht-Zandvliet-Lillo",
+"website": "https://www.poldermuseum-lillo.be",
+"wikidata": "",
+"osm": "way/161180638"
+},
+{
+"naam": "Musée des Beaux-Arts et de la Céramique",
+"lat": 50.59538,
+"lng": 5.86679,
+"adres": "Rue Renier 17",
+"website": "https://musees.verviers.be/musee-des-beaux-arts",
+"wikidata": "",
+"osm": "way/163977380"
+},
+{
+"naam": "Het Toreke",
+"lat": 50.80884,
+"lng": 4.93656,
+"adres": "Grote Markt 4",
+"website": "https://toerisme.tienen.be/museum-het-toreke",
+"wikidata": "Q2186095",
+"osm": "way/165622383"
+},
+{
+"naam": "Museum van Deinze en de Leiestreek",
+"lat": 50.98129,
+"lng": 3.52537,
+"adres": "Lucien Matthyslaan 3-5",
+"website": "https://www.mudel.be/",
+"wikidata": "Q2215500",
+"osm": "way/167286189"
+},
+{
+"naam": "Prieuré de Montaigu",
+"lat": 50.4628,
+"lng": 4.25046,
+"adres": "Rue de Montaigu 22, 7140 Morlanwelz-Mariemont",
+"website": "",
+"wikidata": "",
+"osm": "way/167900388"
+},
+{
+"naam": "Petit moulin d'Aremberg",
+"lat": 50.66333,
+"lng": 4.13176,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/168659920"
+},
+{
+"naam": "'t Folk",
+"lat": 50.76751,
+"lng": 2.78121,
+"adres": "Dikkebusstraat 234, 8951 Heuvelland",
+"website": "",
+"wikidata": "",
+"osm": "way/174593977"
+},
+{
+"naam": "Blegny-Mine - Puits Marie",
+"lat": 50.6866,
+"lng": 5.7191,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/174647053"
+},
+{
+"naam": "Maison d'Erasme - Erasmushuis",
+"lat": 50.83654,
+"lng": 4.30817,
+"adres": "",
+"website": "https://www.erasmushouse.museum",
+"wikidata": "Q1216084",
+"osm": "way/175344895"
+},
+{
+"naam": "Sint-Pietersbandenkerk",
+"lat": 51.02411,
+"lng": 2.7046,
+"adres": "",
+"website": "",
+"wikidata": "Q61741251",
+"osm": "way/175844113"
+},
+{
+"naam": "Vleeshuis",
+"lat": 51.22269,
+"lng": 4.39924,
+"adres": "Vleeshouwersstraat 38, 2000 Antwerpen",
+"website": "https://www.museumvleeshuis.be/",
+"wikidata": "Q2801959",
+"osm": "way/179882624"
+},
+{
+"naam": "HOUTlab",
+"lat": 50.93218,
+"lng": 4.32968,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/180015073"
+},
+{
+"naam": "O-L-V-ter-Potterie",
+"lat": 51.21934,
+"lng": 3.23062,
+"adres": "Potterierei 79B",
+"website": "",
+"wikidata": "Q106557173",
+"osm": "way/180918952"
+},
+{
+"naam": "Musée Spadois du Cheval",
+"lat": 50.49188,
+"lng": 5.85714,
+"adres": "Avenue Reine Astrid 77",
+"website": "http://www.spavillaroyale.be/",
+"wikidata": "",
+"osm": "way/182438050"
+},
+{
+"naam": "Musée de la Ville d'Eaux",
+"lat": 50.49205,
+"lng": 5.85741,
+"adres": "Avenue Reine Astrid 77B",
+"website": "http://www.spavillaroyale.be/",
+"wikidata": "",
+"osm": "way/182438054"
+},
+{
+"naam": "Frank Brangwyn-Arentshuis",
+"lat": 51.20544,
+"lng": 3.22509,
+"adres": "Dijver 16, Brugge",
+"website": "https://bezoekers.brugge.be/nl/arentshuis",
+"wikidata": "Q11044187",
+"osm": "way/182729722"
+},
+{
+"naam": "Musée des Sciences de Parenville (ULB)",
+"lat": 50.38767,
+"lng": 4.48044,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/184133624"
+},
+{
+"naam": "Guido-Gezellemuseum",
+"lat": 51.21485,
+"lng": 3.23756,
+"adres": "Rolweg 64;66, 8000 Brugge",
+"website": "",
+"wikidata": "Q664766",
+"osm": "way/186189451"
+},
+{
+"naam": "Stedelijk Museum voor Volkskunde 'De Zwarte Kat'",
+"lat": 51.21349,
+"lng": 3.2332,
+"adres": "Balstraat 43, 8000 Brugge",
+"website": "https://www.museabrugge.be/",
+"wikidata": "Q2840717",
+"osm": "way/186193075"
+},
+{
+"naam": "Musée du Doudou",
+"lat": 50.45588,
+"lng": 3.9513,
+"adres": "Grand-Place",
+"website": "https://musees-expos.mons.be/fr/nos-lieux/musee-du-doudou",
+"wikidata": "Q107293231",
+"osm": "way/186362782"
+},
+{
+"naam": "Maison Losseau",
+"lat": 50.45637,
+"lng": 3.95402,
+"adres": "Rue de Nimy 39",
+"website": "",
+"wikidata": "Q56436099",
+"osm": "way/186951037"
+},
+{
+"naam": "Stedelijk museum",
+"lat": 50.84547,
+"lng": 2.88926,
+"adres": "Ieperleestraat 31, 8900 Ieper",
+"website": "",
+"wikidata": "Q2803509",
+"osm": "way/188066452"
+},
+{
+"naam": "HABK Rotselaar",
+"lat": 50.97275,
+"lng": 4.69918,
+"adres": "Sint Jansstraat 85, 3118 Werchter",
+"website": "https://habk.be/locaties/regio-rotselaar/",
+"wikidata": "",
+"osm": "way/188397356"
+},
+{
+"naam": "Streekmuseum De Reinvoart",
+"lat": 50.9326,
+"lng": 5.06352,
+"adres": "Hagelandstraat 1, 3545 Loksbergen",
+"website": "https://www.reinvoart.com/",
+"wikidata": "Q106556781",
+"osm": "way/189570224"
+},
+{
+"naam": "Provinciaal Archeocentrum Velzeke (AVE)",
+"lat": 50.88396,
+"lng": 3.77955,
+"adres": "Doolbosweg 2",
+"website": "",
+"wikidata": "Q2014815",
+"osm": "way/190706798"
+},
+{
+"naam": "Kasteel d'Ursel",
+"lat": 51.10481,
+"lng": 4.27141,
+"adres": "Wolfgang d'Urselstraat 9, 2880 Hingene",
+"website": "",
+"wikidata": "Q18654901",
+"osm": "way/190900891"
+},
+{
+"naam": "Grevenbroekmuseum",
+"lat": 51.25567,
+"lng": 5.4774,
+"adres": "Generaal Dempseylaan 1, 3930 Hamont-Achel",
+"website": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/80083",
+"wikidata": "",
+"osm": "way/191053832"
+},
+{
+"naam": "Stedelijk Museum",
+"lat": 50.98808,
+"lng": 4.83853,
+"adres": "Elisabethlaan 103B, 3200 Aarschot",
+"website": "https://www.hetgasthuis.be/museum",
+"wikidata": "",
+"osm": "way/191575961"
+},
+{
+"naam": "Musée de la Vie d'Autrefois",
+"lat": 50.73849,
+"lng": 5.02914,
+"adres": "Place Saint-Christophe 1",
+"website": "https://terres-de-meuse.be/decouvrir/il-etait-une-fois/visite-musee-vie-autrefois/",
+"wikidata": "",
+"osm": "way/191629464"
+},
+{
+"naam": "Kazerne Dossin",
+"lat": 51.03417,
+"lng": 4.47928,
+"adres": "Goswin de Stassartstraat 153",
+"website": "https://www.kazernedossin.eu",
+"wikidata": "Q542231",
+"osm": "way/194902295"
+},
+{
+"naam": "Molenmuseum",
+"lat": 51.19276,
+"lng": 5.42984,
+"adres": "Breugelweg 163, 3900",
+"website": "",
+"wikidata": "",
+"osm": "way/195765733"
+},
+{
+"naam": "Museum Villa Verbeelding",
+"lat": 50.93057,
+"lng": 5.33012,
+"adres": "Bampslaan 35, 3500 Hasselt",
+"website": "https://www.villaverbeelding.be/",
+"wikidata": "Q20512720",
+"osm": "way/196610050"
+},
+{
+"naam": "Nationaal Museum van de Speelkaart",
+"lat": 51.31984,
+"lng": 4.95162,
+"adres": "Druivenstraat 18,20",
+"website": "https://www.speelkaartenmuseum.be",
+"wikidata": "Q19974095",
+"osm": "way/197855432"
+},
+{
+"naam": "Hofke van Chantraine",
+"lat": 51.3213,
+"lng": 4.98191,
+"adres": "Kerkstraat 46, Oud-Turnhout",
+"website": "https://www.hofkevanchantraine.be/",
+"wikidata": "",
+"osm": "way/200161096"
+},
+{
+"naam": "Musée de la Vie Paysanne",
+"lat": 49.54476,
+"lng": 5.47336,
+"adres": "Rue Saint-Quentin 11, 6767 Montquintin",
+"website": "",
+"wikidata": "",
+"osm": "way/201653492"
+},
+{
+"naam": "Club des Chercheurs et Correspondants Cheminot",
+"lat": 50.74345,
+"lng": 5.69378,
+"adres": "Avenue de Navagne 64",
+"website": "https://cccc-vise.over-blog.com",
+"wikidata": "",
+"osm": "way/131299948"
+},
+{
+"naam": "Oldtimer Museum",
+"lat": 50.91248,
+"lng": 2.77141,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/135296935"
+},
+{
+"naam": "Stedelijk Museum",
+"lat": 50.98807,
+"lng": 4.83849,
+"adres": "Elisabethlaan 103B, 3200 Aarschot",
+"website": "https://www.hetgasthuis.be/museum",
+"wikidata": "",
+"osm": "way/191575961"
+},
+{
+"naam": "Waux-Hall",
+"lat": 50.48829,
+"lng": 5.86896,
+"adres": "Rue de la Géronstère 10, 4900 Spa",
+"website": "",
+"wikidata": "Q3566756",
+"osm": "way/204839264"
+},
+{
+"naam": "Église des Dominicains",
+"lat": 50.60977,
+"lng": 4.13559,
+"adres": "Rue des Dominicains 40, 7090 Braine-le-Comte",
+"website": "",
+"wikidata": "",
+"osm": "way/205084844"
+},
+{
+"naam": "Abdijbiermuseum",
+"lat": 50.93439,
+"lng": 4.36946,
+"adres": "Abdijstraat 8;20",
+"website": "",
+"wikidata": "",
+"osm": "way/205826146"
+},
+{
+"naam": "Musée du gazomètre",
+"lat": 50.4111,
+"lng": 4.32382,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/207153057"
+},
+{
+"naam": "Stedelijk Archeologisch Museum Sinte-Gitter",
+"lat": 50.74624,
+"lng": 5.06376,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/208977767"
+},
+{
+"naam": "Sashuis",
+"lat": 51.08123,
+"lng": 4.3664,
+"adres": "Sasplein 18, 2830 Klein Willebroek",
+"website": "https://www.willebroek.be/nl/het-sashuis",
+"wikidata": "",
+"osm": "way/210573400"
+},
+{
+"naam": "Espace Muséal Toison D'or",
+"lat": 50.7331,
+"lng": 4.54513,
+"adres": "Rue de la Procession 4, 1331 Rosières",
+"website": "",
+"wikidata": "",
+"osm": "way/211661768"
+},
+{
+"naam": "Musée de Wanne",
+"lat": 50.35602,
+"lng": 5.92052,
+"adres": "Wanne 6",
+"website": "http://www.ardenne-bleue.be/site/les_musees-musee_de_wanne_trois_ponts-302-999-302-1383-fr.html#.WcGSpidpxpg",
+"wikidata": "",
+"osm": "way/215810153"
+},
+{
+"naam": "Bosmuseum Pijnven",
+"lat": 51.163,
+"lng": 5.31022,
+"adres": "",
+"website": "https://www.natuurenbos.be/nl-BE/domeinen/bezoekerscentra/bosmuseum_pijnven",
+"wikidata": "",
+"osm": "way/216253587"
+},
+{
+"naam": "Dienst Archeologie Stad Brugge",
+"lat": 51.20462,
+"lng": 3.22328,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/218075613"
+},
+{
+"naam": "Historium",
+"lat": 51.20926,
+"lng": 3.22501,
+"adres": "Markt 1, 8000 Brugge",
+"website": "",
+"wikidata": "Q18574189",
+"osm": "way/221397597"
+},
+{
+"naam": "Sint-Janshospitaal",
+"lat": 51.20403,
+"lng": 3.22384,
+"adres": "Mariastraat 38, 8000 Brugge",
+"website": "https://www.museabrugge.be/bezoek-onze-musea/onze-musea-en-monumenten/sint-janshospitaal",
+"wikidata": "",
+"osm": "way/221477838"
+},
+{
+"naam": "Gruuthusemuseum",
+"lat": 51.205,
+"lng": 3.22491,
+"adres": "Dijver 17C, 8000 Brugge",
+"website": "https://www.museabrugge.be/bezoek-onze-musea/onze-musea-en-monumenten/gruuthusemuseum",
+"wikidata": "Q1108949",
+"osm": "way/221477841"
+},
+{
+"naam": "La Collection",
+"lat": 49.79464,
+"lng": 5.06828,
+"adres": "Esplanade Godefroid de Bouillon 3, Bouillon",
+"website": "https://www.la-collection.be",
+"wikidata": "",
+"osm": "way/222940448"
+},
+{
+"naam": "Musée des 18 Jours",
+"lat": 50.58367,
+"lng": 3.57766,
+"adres": "Rue de l'Église 5BIS, 7904 Pipaix",
+"website": "",
+"wikidata": "",
+"osm": "way/223055672"
+},
+{
+"naam": "Harmonium Art Museum",
+"lat": 51.08027,
+"lng": 4.36532,
+"adres": "Volksstraat 55, Willebroek",
+"website": "",
+"wikidata": "Q56787292",
+"osm": "way/224791632"
+},
+{
+"naam": "Musée du Pays Ourthe-Amblève",
+"lat": 50.47523,
+"lng": 5.57453,
+"adres": "Place Leblanc 1, 4170",
+"website": "",
+"wikidata": "",
+"osm": "way/225980911"
+},
+{
+"naam": "Musée Meunier Museum",
+"lat": 50.81941,
+"lng": 4.36705,
+"adres": "",
+"website": "https://www.fine-arts-museum.be/fr/les-musees/musee-meunier-museum",
+"wikidata": "Q842660",
+"osm": "way/227143804"
+},
+{
+"naam": "Musée d’Art Spontané - Museum voor Spontane Kunst",
+"lat": 50.86038,
+"lng": 4.37,
+"adres": "",
+"website": "https://artsetpublics.be/musees/musee-art-spontane",
+"wikidata": "Q3329651",
+"osm": "way/227676676"
+},
+{
+"naam": "S.M.A.K.",
+"lat": 51.03825,
+"lng": 3.72283,
+"adres": "Jan Hoetplein 1",
+"website": "https://smak.be/",
+"wikidata": "Q1540707",
+"osm": "way/227926229"
+},
+{
+"naam": "Maison Autrique - Autrique-huis",
+"lat": 50.86324,
+"lng": 4.37319,
+"adres": "",
+"website": "https://www.autrique.be",
+"wikidata": "Q2675725",
+"osm": "way/228048419"
+},
+{
+"naam": "Musée schaerbeekois de la bière - Schaarbeeks Biermuseum",
+"lat": 50.86278,
+"lng": 4.37496,
+"adres": "",
+"website": "https://museedelabiereschaerbeekois.be",
+"wikidata": "Q3330801",
+"osm": "way/228053858"
+},
+{
+"naam": "Bulge Relics Museum",
+"lat": 50.25959,
+"lng": 5.84841,
+"adres": "Joubiéval 41a, 6690 Vielsalm",
+"website": "",
+"wikidata": "",
+"osm": "way/232201945"
+},
+{
+"naam": "Maison du Terroir Moresnet",
+"lat": 50.72135,
+"lng": 5.98878,
+"adres": "Rue du Village 87, 4850 Plombières - Moresnet-Village",
+"website": "",
+"wikidata": "",
+"osm": "way/232311817"
+},
+{
+"naam": "Mijnmuseum",
+"lat": 51.07096,
+"lng": 5.22168,
+"adres": "Koolmijnlaan 203, 3582 Beringen-Mijn",
+"website": "https://www.mijnmuseum.be/",
+"wikidata": "Q1976643",
+"osm": "way/233149832"
+},
+{
+"naam": "Musée de l'Iguanodon",
+"lat": 50.47582,
+"lng": 3.64969,
+"adres": "Rue Lotard 9, 7320 Bernissart",
+"website": "",
+"wikidata": "",
+"osm": "way/235570568"
+},
+{
+"naam": "Musée Wiertz Museum",
+"lat": 50.83717,
+"lng": 4.37577,
+"adres": "",
+"website": "https://www.fine-arts-museum.be/en/museums/musee-wiertz-museum",
+"wikidata": "Q488688",
+"osm": "way/236193520"
+},
+{
+"naam": "Klooster Zusters van Liefde",
+"lat": 51.06087,
+"lng": 3.71886,
+"adres": "",
+"website": "https://erfgoedhuis-zljm.org/",
+"wikidata": "",
+"osm": "way/236475060"
+},
+{
+"naam": "Musée d'Ixelles - Museum van Elsene",
+"lat": 50.83145,
+"lng": 4.37259,
+"adres": "",
+"website": "http://www.museedixelles.irisnet.be/",
+"wikidata": "Q2007959",
+"osm": "way/238061548"
+},
+{
+"naam": "Stedelijk museum",
+"lat": 51.40364,
+"lng": 4.76407,
+"adres": "Begijnhof 9, 2320 Hoogstraten",
+"website": "https://www.hoogstraten.be/beknopte-geschiedenis-stedelijk-museum-hoogstraten_2.html",
+"wikidata": "Q44555950",
+"osm": "way/239375576"
+},
+{
+"naam": "Chapelle Sainte-Marguerite",
+"lat": 50.45525,
+"lng": 3.94701,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/241020226"
+},
+{
+"naam": "Musée des Arts Décoratifs",
+"lat": 50.46334,
+"lng": 4.86126,
+"adres": "Rue Joseph Saintraint 3, 5000 Namur",
+"website": "",
+"wikidata": "Q733790",
+"osm": "way/241829679"
+},
+{
+"naam": "Oud-gemeentehuis",
+"lat": 51.08054,
+"lng": 5.0207,
+"adres": "Markt 29",
+"website": "",
+"wikidata": "",
+"osm": "way/242202093"
+},
+{
+"naam": "Museum van het Kamp van Beverlo",
+"lat": 51.1183,
+"lng": 5.26668,
+"adres": "Hechtelsesteenweg 3, 3970 Leopoldsburg",
+"website": "https://museumkampvanbeverlo.be/",
+"wikidata": "Q2593361",
+"osm": "way/243095182"
+},
+{
+"naam": "Emile Van Dorenmuseum",
+"lat": 50.96696,
+"lng": 5.51316,
+"adres": "Henri Decleenestraat 21",
+"website": "",
+"wikidata": "Q2896852",
+"osm": "way/245128986"
+},
+{
+"naam": "Begijnhofmuseum",
+"lat": 51.32702,
+"lng": 4.94274,
+"adres": "Begijnhof 56",
+"website": "https://www.begijnhofmuseum.be",
+"wikidata": "Q63123707",
+"osm": "way/245538122"
+},
+{
+"naam": "Taxandria",
+"lat": 51.32539,
+"lng": 4.94782,
+"adres": "Begijnenstraat 28",
+"website": "",
+"wikidata": "Q2088205",
+"osm": "way/245696743"
+},
+{
+"naam": "Château de la Châtaigneraie",
+"lat": 50.583,
+"lng": 5.44145,
+"adres": "Chaussée de Ramioul 19",
+"website": "https://www.cwac.be",
+"wikidata": "",
+"osm": "way/249265082"
+},
+{
+"naam": "Museum voor de Oudere Technieken (Tommenmolen)",
+"lat": 50.93744,
+"lng": 4.37952,
+"adres": "",
+"website": "https://www.mot.be",
+"wikidata": "",
+"osm": "way/253229469"
+},
+{
+"naam": "Musée de l'Église orthodoxe - Museum van de orthodoxe Kerk",
+"lat": 50.8416,
+"lng": 4.3447,
+"adres": "",
+"website": "http://www.orthodoxia.be/FRbisdom/09museum.html",
+"wikidata": "Q23893734",
+"osm": "way/257573031"
+},
+{
+"naam": "Tuin der Onlusten",
+"lat": 50.75565,
+"lng": 4.30534,
+"adres": "Klutsstraat 24",
+"website": "http://tuinderonlusten.blogspot.be/",
+"wikidata": "Q92095590",
+"osm": "way/259037822"
+},
+{
+"naam": "Riveo",
+"lat": 50.26833,
+"lng": 5.44803,
+"adres": "Rue Haute 4, 6990 Hotton",
+"website": "https://www.riveo.be",
+"wikidata": "",
+"osm": "way/263291908"
+},
+{
+"naam": "Nationaal Jenevermuseum",
+"lat": 50.93269,
+"lng": 5.34047,
+"adres": "Witte Nonnenstraat 19, 3500 Hasselt",
+"website": "https://www.jenevermuseum.be",
+"wikidata": "Q2613770",
+"osm": "way/263449633"
+},
+{
+"naam": "Bocholter Brouwerijmuseum",
+"lat": 51.17216,
+"lng": 5.57974,
+"adres": "Dorpsstraat 49, 3950 Bocholt",
+"website": "http://www.bocholterbrouwerijmuseum.be/",
+"wikidata": "",
+"osm": "way/476550217"
+},
+{
+"naam": "Computer Museum NAM-IP",
+"lat": 50.46289,
+"lng": 4.83537,
+"adres": "Rue Henri Blès 192A",
+"website": "https://www.nam-ip.be/",
+"wikidata": "Q60022344",
+"osm": "way/264994581"
+},
+{
+"naam": "Museum K-blokken",
+"lat": 51.1088,
+"lng": 5.25653,
+"adres": "",
+"website": "http://www.museum-mkok-leopoldsburg.be/",
+"wikidata": "",
+"osm": "way/266876812"
+},
+{
+"naam": "Modemuseum Hasselt",
+"lat": 50.93376,
+"lng": 5.3379,
+"adres": "Gasthuisstraat 11, 3500 Hasselt",
+"website": "https://www.modemuseumhasselt.be/",
+"wikidata": "Q2515989",
+"osm": "way/267198183"
+},
+{
+"naam": "Poste d'accueil du Château féodal de Moha",
+"lat": 50.55229,
+"lng": 5.1816,
+"adres": "Rue du Madot 98, 4520 Moha",
+"website": "https://www.chateaumoha.be/",
+"wikidata": "",
+"osm": "way/276958382"
+},
+{
+"naam": "Chocolaterie Defroidmont",
+"lat": 50.28864,
+"lng": 5.597,
+"adres": "",
+"website": "https://www.chocolatier-defroidmont.be/",
+"wikidata": "",
+"osm": "way/278327641"
+},
+{
+"naam": "Halle al'Chair",
+"lat": 50.46218,
+"lng": 4.86801,
+"adres": "Rue du Pont 21;25, 5000 Namur",
+"website": "",
+"wikidata": "Q3126073",
+"osm": "way/279472376"
+},
+{
+"naam": "Lijssenthoek bezoekerscentrum",
+"lat": 50.83,
+"lng": 2.70201,
+"adres": "Boescheepseweg 35A, 8970 Poperinge",
+"website": "",
+"wikidata": "",
+"osm": "way/284425361"
+},
+{
+"naam": "Amandinahuis",
+"lat": 50.90557,
+"lng": 5.20338,
+"adres": "Amandinaweg 140, 3540 Herk-de-Stad",
+"website": "",
+"wikidata": "Q106556765",
+"osm": "way/284609013"
+},
+{
+"naam": "Ecomusée Ben-Ahin",
+"lat": 50.51906,
+"lng": 5.19388,
+"adres": "Avenue de Beaufort 65, 4500 Ben-Ahin",
+"website": "http://www.ecomusee-ben-ahin.net/",
+"wikidata": "",
+"osm": "way/294223950"
+},
+{
+"naam": "Musée Archéologique",
+"lat": 49.68412,
+"lng": 5.81066,
+"adres": "Rue des Martyrs 13, 6700 Arlon",
+"website": "https://www.museearcheologiquearlon.be/",
+"wikidata": "Q3329423",
+"osm": "way/294923659"
+},
+{
+"naam": "Musée Gaspar",
+"lat": 49.68373,
+"lng": 5.81098,
+"adres": "Rue des Martyrs 16, 6700 Arlon",
+"website": "https://www.museegaspar.be/",
+"wikidata": "Q3329169",
+"osm": "way/294923660"
+},
+{
+"naam": "Rijtuigenmuseum",
+"lat": 51.13257,
+"lng": 5.59235,
+"adres": "Gruitroderkiezel 66, 3960 Bree",
+"website": "http://www.rijtuigmuseum.be/",
+"wikidata": "Q5685370",
+"osm": "way/295201782"
+},
+{
+"naam": "Anciens Abattoirs",
+"lat": 50.44847,
+"lng": 3.95153,
+"adres": "Rue de la Trouille 17",
+"website": "",
+"wikidata": "",
+"osm": "relation/6306307"
+},
+{
+"naam": "Planetarium",
+"lat": 50.89339,
+"lng": 4.33729,
+"adres": "",
+"website": "https://www.planetarium.be",
+"wikidata": "Q3391652",
+"osm": "relation/3402615"
+},
+{
+"naam": "Plantin-Moretusmuseum",
+"lat": 51.21846,
+"lng": 4.39797,
+"adres": "Vrijdagmarkt 22, 2000 Antwerpen",
+"website": "https://www.museumplantinmoretus.be/",
+"wikidata": "Q595802",
+"osm": "relation/3428464"
+},
+{
+"naam": "Dodengang",
+"lat": 51.04674,
+"lng": 2.84377,
+"adres": "Ijzerdijk 65, 8600 Diksmuide",
+"website": "https://dodengang.be/",
+"wikidata": "Q2232109",
+"osm": "way/298214152"
+},
+{
+"naam": "Groeningemuseum",
+"lat": 51.20513,
+"lng": 3.22666,
+"adres": "Dijver 12, 8000 Brugge",
+"website": "https://www.museabrugge.be/bezoek/locaties/groeningemuseum",
+"wikidata": "",
+"osm": "way/299956629"
+},
+{
+"naam": "Het Zuivelmuseum",
+"lat": 51.30129,
+"lng": 3.14641,
+"adres": "Brugse Steenweg 68",
+"website": "https://www.zuivelmuseum.be/",
+"wikidata": "Q18088201",
+"osm": "way/300123667"
+},
+{
+"naam": "G.C. De Oude Pastorie",
+"lat": 50.9785,
+"lng": 4.35059,
+"adres": "Kerkstraat 24",
+"website": "https://www.kapelle-op-den-bos.be/gemeenschapscentrum-de-oude-pastorie",
+"wikidata": "Q2372469",
+"osm": "way/302927116"
+},
+{
+"naam": "Heemmuseum Bystervelt",
+"lat": 51.12648,
+"lng": 4.33448,
+"adres": "Peperstraat 48",
+"website": "",
+"wikidata": "",
+"osm": "way/303226845"
+},
+{
+"naam": "Musée du Coticule",
+"lat": 50.26108,
+"lng": 5.90494,
+"adres": "Rue du Coticule 12",
+"website": "",
+"wikidata": "",
+"osm": "way/307654311"
+},
+{
+"naam": "Musée de la 83rd Infantry Division",
+"lat": 50.23784,
+"lng": 5.81171,
+"adres": "Bihain",
+"website": "",
+"wikidata": "",
+"osm": "way/307959694"
+},
+{
+"naam": "Fot'oeil",
+"lat": 51.00131,
+"lng": 2.82786,
+"adres": "Ijzerdijk 22, Diksmuide",
+"website": "",
+"wikidata": "",
+"osm": "way/309222777"
+},
+{
+"naam": "Collectiepaviljoen",
+"lat": 51.18138,
+"lng": 4.41686,
+"adres": "",
+"website": "https://middelheimmuseum.be/nl/content/collectiepaviljoen",
+"wikidata": "",
+"osm": "way/309800550"
+},
+{
+"naam": "Het Huis",
+"lat": 51.18205,
+"lng": 4.40987,
+"adres": "",
+"website": "",
+"wikidata": "Q27681013",
+"osm": "way/311605500"
+},
+{
+"naam": "Le Musée « Blockhaus Pionnier 14-18 »",
+"lat": 50.76666,
+"lng": 3.00213,
+"adres": "Rue des Arts - Kunstenstraat, 7780 Comines-Warneton - Komen-Waasten",
+"website": "https://www.villedecomines-warneton.be/tourisme/a-visiter/musees/le-musee-ab-blockhaus-pionnier-14-18-bb",
+"wikidata": "",
+"osm": "way/313133092"
+},
+{
+"naam": "Barak 15",
+"lat": 51.07521,
+"lng": 5.2271,
+"adres": "Laan op Vurten 81",
+"website": "",
+"wikidata": "",
+"osm": "way/313664344"
+},
+{
+"naam": "Mineralogisch Museum",
+"lat": 51.24059,
+"lng": 4.43939,
+"adres": "Frans de l'Arbrelaan 12, 2170 Merksem",
+"website": "https://acam.be",
+"wikidata": "",
+"osm": "way/313677503"
+},
+{
+"naam": "de Bijl",
+"lat": 51.26767,
+"lng": 4.71207,
+"adres": "Dorp 1-3",
+"website": "",
+"wikidata": "",
+"osm": "way/317841270"
+},
+{
+"naam": "Géologium du Broukay",
+"lat": 50.77477,
+"lng": 5.65044,
+"adres": "",
+"website": "http://www.gmvloisirs.be/geologium.php",
+"wikidata": "",
+"osm": "way/320371721"
+},
+{
+"naam": "Ancien Hôtel de Ville d'Antoing",
+"lat": 50.56568,
+"lng": 3.44882,
+"adres": "Place Bara 19",
+"website": "",
+"wikidata": "",
+"osm": "way/321379952"
+},
+{
+"naam": "Onze-Lieve-Vrouw-van-Leliëndaalkerk",
+"lat": 51.0257,
+"lng": 4.48095,
+"adres": "Bruul 56",
+"website": "https://toerisme.mechelen.be/nl/onze-lieve-vrouw-van-leliendaalkerk",
+"wikidata": "Q2259324",
+"osm": "way/322955955"
+},
+{
+"naam": "Museum Hof van Busleyden",
+"lat": 51.03114,
+"lng": 4.4824,
+"adres": "Frederik de Merodestraat 65, 2800 Mechelen",
+"website": "https://www.hofvanbusleyden.be/",
+"wikidata": "Q55712714",
+"osm": "way/323237340"
+},
+{
+"naam": "Panorama",
+"lat": 50.67935,
+"lng": 4.40512,
+"adres": "Chemin des Vertes Bornes 90",
+"website": "",
+"wikidata": "",
+"osm": "way/326558591"
+},
+{
+"naam": "Kina: het Huis",
+"lat": 51.04134,
+"lng": 3.72705,
+"adres": "Sint-Pietersplein 14",
+"website": "https://kina.stad.gent/",
+"wikidata": "Q1967578",
+"osm": "way/329902834"
+},
+{
+"naam": "Musée des Beaux-Arts de Charleroi",
+"lat": 50.41224,
+"lng": 4.45331,
+"adres": "",
+"website": "",
+"wikidata": "Q115773939",
+"osm": "way/330912908"
+},
+{
+"naam": "Musée d'Autelbas",
+"lat": 49.64548,
+"lng": 5.86287,
+"adres": "Am-Eck 26, 6700 Arlon",
+"website": "https://www.autelbas.be",
+"wikidata": "",
+"osm": "way/332004205"
+},
+{
+"naam": "Musée du Cycle",
+"lat": 49.66011,
+"lng": 5.82679,
+"adres": "Rue de Stehnen 44, 6706 Arlon",
+"website": "",
+"wikidata": "",
+"osm": "way/332209951"
+},
+{
+"naam": "Maison des Mégalithes",
+"lat": 50.32643,
+"lng": 5.5319,
+"adres": "Place Arsène Soreil 7, 6940 Wéris",
+"website": "https://megalithes-weris.be/page.php?p=11",
+"wikidata": "",
+"osm": "way/333552962"
+},
+{
+"naam": "Maison du Souvenir",
+"lat": 50.7106,
+"lng": 5.67937,
+"adres": "Rue du Perron 1A, 4681 Hermalle-sous-Argenteau",
+"website": "https://www.maisondusouvenir.be/index.php",
+"wikidata": "",
+"osm": "way/333952609"
+},
+{
+"naam": "Art Center Hugo Voeten",
+"lat": 51.1685,
+"lng": 4.84343,
+"adres": "Vennen 22",
+"website": "https://collectionhugovoeten.com",
+"wikidata": "",
+"osm": "way/337139625"
+},
+{
+"naam": "Ligny 1815",
+"lat": 50.51412,
+"lng": 4.58004,
+"adres": "Rue Pont Piraux 23, 5140 Ligny",
+"website": "https://www.ligny1815.be/",
+"wikidata": "",
+"osm": "way/337767442"
+},
+{
+"naam": "Musée lapidaire de Montauban",
+"lat": 49.63045,
+"lng": 5.59309,
+"adres": "",
+"website": "https://museegaumais.be/le-musee/montauban-et-son-musee-lapidaire/",
+"wikidata": "Q106454751",
+"osm": "way/339015170"
+},
+{
+"naam": "L'Espace de l'Homme de Spy",
+"lat": 50.48339,
+"lng": 4.66599,
+"adres": "Route d'Eghezée 301",
+"website": "",
+"wikidata": "",
+"osm": "way/342736459"
+},
+{
+"naam": "Museum Slag Der Zilveren Helmen",
+"lat": 50.92721,
+"lng": 5.09187,
+"adres": "Rotemstraat 14, 3545 Halen",
+"website": "https://www.slagderzilverenhelmen.be/",
+"wikidata": "Q21152645",
+"osm": "way/350111037"
+},
+{
+"naam": "Les Maitres du Feu",
+"lat": 50.54517,
+"lng": 5.28403,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/355195964"
+},
+{
+"naam": "Musée du Cycle",
+"lat": 50.54503,
+"lng": 5.28389,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/355195965"
+},
+{
+"naam": "Hertboommolen Museum",
+"lat": 50.82296,
+"lng": 4.09468,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/360182466"
+},
+{
+"naam": "the old men",
+"lat": 51.31764,
+"lng": 4.93249,
+"adres": "Bevrijdingstraat 29",
+"website": "",
+"wikidata": "",
+"osm": "way/361250629"
+},
+{
+"naam": "Musée de la Ferme d'Hougoumont",
+"lat": 50.67081,
+"lng": 4.39441,
+"adres": "Chemin du Goumont",
+"website": "https://www.waterloo1815.be",
+"wikidata": "",
+"osm": "way/364357193"
+},
+{
+"naam": "Erfgoedcentrum Hoeve Van Paesschen",
+"lat": 51.31223,
+"lng": 4.42583,
+"adres": "Essenhoutstraat 59",
+"website": "https://www.heemkring-hoghescote.be/",
+"wikidata": "",
+"osm": "way/368954391"
+},
+{
+"naam": "Musée Monopoli",
+"lat": 50.38484,
+"lng": 5.15013,
+"adres": "Rue du Musée 9, 5370 Flostoy",
+"website": "https://www.musee-monopoli.be",
+"wikidata": "",
+"osm": "way/371702407"
+},
+{
+"naam": "Préhistomuseum",
+"lat": 50.57853,
+"lng": 5.42725,
+"adres": "",
+"website": "https://www.prehisto.museum",
+"wikidata": "",
+"osm": "way/375230196"
+},
+{
+"naam": "Musée de la Lavandière",
+"lat": 49.83033,
+"lng": 5.05524,
+"adres": "Rue de la Fontinelle",
+"website": "",
+"wikidata": "",
+"osm": "way/375906664"
+},
+{
+"naam": "Musée du Rail",
+"lat": 50.58425,
+"lng": 3.88233,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/378219278"
+},
+{
+"naam": "Centrum Ronde Van Vlaanderen",
+"lat": 50.84202,
+"lng": 3.60303,
+"adres": "",
+"website": "https://www.crvv.be/",
+"wikidata": "Q1812082",
+"osm": "way/379419114"
+},
+{
+"naam": "M-Museum",
+"lat": 50.8787,
+"lng": 4.7042,
+"adres": "Leopold Vanderkelenstraat 26, 3000 Leuven",
+"website": "https://www.mleuven.be/",
+"wikidata": "Q2362660",
+"osm": "way/379769432"
+},
+{
+"naam": "Lindepaviljoen",
+"lat": 51.27199,
+"lng": 4.71445,
+"adres": "Oostmallebaan 15",
+"website": "",
+"wikidata": "",
+"osm": "way/380207838"
+},
+{
+"naam": "Waterburcht Pietersheim",
+"lat": 50.89847,
+"lng": 5.66588,
+"adres": "Waterstraat 54",
+"website": "https://www.visitlanaken.be/waterburcht",
+"wikidata": "Q56642190",
+"osm": "way/384769713"
+},
+{
+"naam": "Museum De Kolonie",
+"lat": 51.25438,
+"lng": 5.37464,
+"adres": "Kolonie 77, 3920 Lommel",
+"website": "",
+"wikidata": "Q63123553",
+"osm": "way/384878703"
+},
+{
+"naam": "Bosmuseum Gerhagen",
+"lat": 51.05262,
+"lng": 5.03607,
+"adres": "Zavelberg 10, 3980 Tessenderlo",
+"website": "http://wet.gerhagen.be/",
+"wikidata": "Q106557787",
+"osm": "way/389984397"
+},
+{
+"naam": "Ons Dorp",
+"lat": 50.98591,
+"lng": 4.08268,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/392587259"
+},
+{
+"naam": "Chemin de Fer de Sprimont",
+"lat": 50.50497,
+"lng": 5.6832,
+"adres": "",
+"website": "https://www.cfs-sprimont.be",
+"wikidata": "",
+"osm": "way/393247831"
+},
+{
+"naam": "Musée de la ville de Herstal",
+"lat": 50.67069,
+"lng": 5.63889,
+"adres": "Place Licourt 25, 4040 Herstal",
+"website": "",
+"wikidata": "",
+"osm": "way/395978467"
+},
+{
+"naam": "Archeologisch Site museum",
+"lat": 51.03077,
+"lng": 2.96062,
+"adres": "Vladslostraat 9B, 8610 Kortemark",
+"website": "",
+"wikidata": "Q66005063",
+"osm": "way/405891188"
+},
+{
+"naam": "Wellington Museum",
+"lat": 50.71767,
+"lng": 4.39834,
+"adres": "Chaussée de Bruxelles 147, 1410 Waterloo",
+"website": "https://www.museewellington.be",
+"wikidata": "",
+"osm": "way/411272546"
+},
+{
+"naam": "Heem- en Radiomuseum 'Die Swane'",
+"lat": 51.07565,
+"lng": 4.72906,
+"adres": "Kerkplein 24",
+"website": "http://www.heemkringdieswane.be/",
+"wikidata": "",
+"osm": "way/420014919"
+},
+{
+"naam": "Watermolen de Beekjuffer",
+"lat": 51.18685,
+"lng": 5.12214,
+"adres": "Molenhoekstraat 12, 2400 Mol",
+"website": "https://www.molenechos.org/molen.php?AdvSearch=1454",
+"wikidata": "Q2354559",
+"osm": "way/428863242"
+},
+{
+"naam": "Infocentrum Hedwigepolder",
+"lat": 51.32833,
+"lng": 4.22775,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/430158135"
+},
+{
+"naam": "Apotheekmuseum",
+"lat": 51.0952,
+"lng": 5.79137,
+"adres": "Markt 46, 3680 Maaseik",
+"website": "https://www.museamaaseik.be/nl/musea/apotheekmuseum",
+"wikidata": "",
+"osm": "way/430204184"
+},
+{
+"naam": "Musée de la Porte",
+"lat": 50.696,
+"lng": 4.20384,
+"adres": "Rue de Bruxelles 64",
+"website": "",
+"wikidata": "",
+"osm": "way/431536960"
+},
+{
+"naam": "Museum Merghelynck",
+"lat": 50.84884,
+"lng": 2.88762,
+"adres": "Merghelynckstraat 2, 8900 Ieper",
+"website": "",
+"wikidata": "Q106556437",
+"osm": "way/437010519"
+},
+{
+"naam": "Historial du Fort de Loncin",
+"lat": 50.67386,
+"lng": 5.49327,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/439622035"
+},
+{
+"naam": "Roger Raveelmuseum",
+"lat": 50.96027,
+"lng": 3.48497,
+"adres": "Gildestraat 2-8, 9870",
+"website": "https://www.rogerraveelmuseum.be",
+"wikidata": "Q55375736",
+"osm": "way/442906542"
+},
+{
+"naam": "Musée du Souvenir",
+"lat": 50.30568,
+"lng": 4.84267,
+"adres": "Place des Français 2, 5537 Haut-le-Wastia",
+"website": "",
+"wikidata": "",
+"osm": "way/444143795"
+},
+{
+"naam": "Préhistomuséum",
+"lat": 50.57897,
+"lng": 5.42654,
+"adres": "Rue de la Grotte 128",
+"website": "https://www.prehisto.museum/",
+"wikidata": "",
+"osm": "way/447954429"
+},
+{
+"naam": "Stedelijk Museum Lokeren",
+"lat": 51.10565,
+"lng": 3.99015,
+"adres": "Markt 15A, 9160 Lokeren",
+"website": "",
+"wikidata": "",
+"osm": "way/453045196"
+},
+{
+"naam": "La Maison de Monsieur Sax",
+"lat": 50.26177,
+"lng": 4.91115,
+"adres": "Rue Adolphe Sax 37, 5500 Dinant",
+"website": "https://sax.dinant.be/sax-and-the-city/la-maison-de-mr--sax",
+"wikidata": "Q27990977",
+"osm": "way/454581233"
+},
+{
+"naam": "G.C. De Oude Pastorie",
+"lat": 50.9785,
+"lng": 4.35058,
+"adres": "Kerkstraat 24",
+"website": "https://www.kapelle-op-den-bos.be/gemeenschapscentrum-de-oude-pastorie",
+"wikidata": "Q2372469",
+"osm": "way/302927116"
+},
+{
+"naam": "Kunsthal Sint-Pietersabdij",
+"lat": 51.04209,
+"lng": 3.72697,
+"adres": "",
+"website": "https://www.sintpietersabdijgent.be/",
+"wikidata": "Q2259810",
+"osm": "relation/4621802"
+},
+{
+"naam": "Préhistomuseum",
+"lat": 50.5784,
+"lng": 5.42698,
+"adres": "",
+"website": "https://www.prehisto.museum",
+"wikidata": "",
+"osm": "way/375230196"
+},
+{
+"naam": "Hôpital Notre-Dame à la Rose — Le Couvent",
+"lat": 50.71306,
+"lng": 3.83164,
+"adres": "",
+"website": "",
+"wikidata": "Q2668179",
+"osm": "relation/6519153"
+},
+{
+"naam": "Hoge Mote",
+"lat": 50.74941,
+"lng": 3.60209,
+"adres": "",
+"website": "",
+"wikidata": "Q105367651",
+"osm": "relation/6487540"
+},
+{
+"naam": "Museum voor de Oudere Technieken (Tommenmolen)",
+"lat": 50.93771,
+"lng": 4.37983,
+"adres": "18",
+"website": "",
+"wikidata": "Q4702916",
+"osm": "way/457695950"
+},
+{
+"naam": "Klein Zwaanhof",
+"lat": 50.88909,
+"lng": 2.87717,
+"adres": "Kleine Poezelstraat 6, 8904 Ieper",
+"website": "https://www.inflandersfields.be/nl/in-flanders-fields-museum/landschapgetuige/museum-in-het-landschap/#instappunten",
+"wikidata": "",
+"osm": "way/459398375"
+},
+{
+"naam": "Train World",
+"lat": 50.87837,
+"lng": 4.37994,
+"adres": "",
+"website": "https://www.trainworld.be/",
+"wikidata": "Q14931504",
+"osm": "way/471602226"
+},
+{
+"naam": "Ensorhuis",
+"lat": 51.23332,
+"lng": 2.91607,
+"adres": "Vlaanderenstraat 27, 8400 Oostende",
+"website": "",
+"wikidata": "Q1679876",
+"osm": "way/472712445"
+},
+{
+"naam": "Museumhuis Lucien De Gheus",
+"lat": 50.84528,
+"lng": 2.72844,
+"adres": "Westouterstraat 80, 8970 Poperinge",
+"website": "",
+"wikidata": "",
+"osm": "way/473598619"
+},
+{
+"naam": "Musée de la ligne KW",
+"lat": 50.68076,
+"lng": 4.72218,
+"adres": "Rue de l'Eau 1",
+"website": "",
+"wikidata": "",
+"osm": "way/474871394"
+},
+{
+"naam": "Musée du Jouet asbl",
+"lat": 50.40065,
+"lng": 5.60808,
+"adres": "Rue de Lognoul 6",
+"website": "",
+"wikidata": "",
+"osm": "way/477512606"
+},
+{
+"naam": "AfricaMuseum",
+"lat": 50.82984,
+"lng": 4.51854,
+"adres": "Leuvensesteenweg 13",
+"website": "https://www.africamuseum.be",
+"wikidata": "Q779703",
+"osm": "way/479448458"
+},
+{
+"naam": "For Freedom Museum",
+"lat": 51.3135,
+"lng": 3.25211,
+"adres": "Ramskapellestraat 91;93, 8301 Knokke-Heist",
+"website": "",
+"wikidata": "Q13636814",
+"osm": "way/480853552"
+},
+{
+"naam": "Ruihuis",
+"lat": 51.22107,
+"lng": 4.39837,
+"adres": "Suikerrui 21",
+"website": "https://www.deruien.be",
+"wikidata": "",
+"osm": "way/496711282"
+},
+{
+"naam": "Lakenhalle",
+"lat": 51.05366,
+"lng": 3.72509,
+"adres": "Botermarkt, 9000 Gent",
+"website": "",
+"wikidata": "Q55453597",
+"osm": "way/501469592"
+},
+{
+"naam": "Belfort",
+"lat": 51.05367,
+"lng": 3.72478,
+"adres": "Botermarkt 17, 9000 Gent",
+"website": "",
+"wikidata": "Q815443",
+"osm": "way/501472628"
+},
+{
+"naam": "Maison de la Poterie",
+"lat": 50.39061,
+"lng": 4.51386,
+"adres": "Rue Général Jacques 4, 6200 Bouffioulx",
+"website": "",
+"wikidata": "",
+"osm": "way/502318712"
+},
+{
+"naam": "Industriemuseum",
+"lat": 51.05931,
+"lng": 3.72913,
+"adres": "Minnemeers 10, 9000 Gent",
+"website": "https://www.industriemuseum.be/",
+"wikidata": "Q2245203",
+"osm": "way/502977224"
+},
+{
+"naam": "Scheepvaartmuseum Baasrode",
+"lat": 51.0362,
+"lng": 4.16743,
+"adres": "Sint-Ursmarusstraat 137",
+"website": "https://scheepvaartmuseumbaasrode.be/",
+"wikidata": "Q28914800",
+"osm": "way/503552425"
+},
+{
+"naam": "Panamarenkohuis",
+"lat": 51.22735,
+"lng": 4.42258,
+"adres": "Biekorfstraat 2, 2000 Antwerpen",
+"website": "",
+"wikidata": "Q110042867",
+"osm": "way/507365210"
+},
+{
+"naam": "Musea Sculpta 3D Museum",
+"lat": 51.20582,
+"lng": 3.22289,
+"adres": "Mariastraat 10, 8000 Brugge",
+"website": "https://www.museasculpta.be/",
+"wikidata": "",
+"osm": "way/507984943"
+},
+{
+"naam": "Fort van Duffel",
+"lat": 51.07507,
+"lng": 4.49182,
+"adres": "",
+"website": "https://www.fortduffel.be",
+"wikidata": "",
+"osm": "way/514709383"
+},
+{
+"naam": "Kantcentrum",
+"lat": 51.21313,
+"lng": 3.23368,
+"adres": "Balstraat 16, 8000 Brugge",
+"website": "https://www.kantcentrum.eu/",
+"wikidata": "Q2185798",
+"osm": "way/519082003"
+},
+{
+"naam": "Museumcafé De Musette",
+"lat": 51.08276,
+"lng": 4.38149,
+"adres": "Hoek 129, 2850 Boom",
+"website": "",
+"wikidata": "",
+"osm": "way/522092501"
+},
+{
+"naam": "Les Bateliers",
+"lat": 50.46287,
+"lng": 4.86203,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/523355814"
+},
+{
+"naam": "SILEX’S Centre d’interprétation des minières néolithiques",
+"lat": 50.42002,
+"lng": 3.98247,
+"adres": "",
+"website": "https://www.minesdespiennes.org",
+"wikidata": "",
+"osm": "way/527092903"
+},
+{
+"naam": "Het Lijsternest",
+"lat": 50.81489,
+"lng": 3.43869,
+"adres": "Stijn Streuvelsstraat 25, 8570 ingooigem",
+"website": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/81586",
+"wikidata": "Q2974383",
+"osm": "way/538681072"
+},
+{
+"naam": "Centre touristique de la Laine et de la Mode",
+"lat": 50.59578,
+"lng": 5.85106,
+"adres": "Rue de la Chapelle, 4800 Verviers",
+"website": "",
+"wikidata": "",
+"osm": "way/547761190"
+},
+{
+"naam": "Ensival historical museum",
+"lat": 50.5801,
+"lng": 5.84173,
+"adres": "Rue de la Saunerie 5",
+"website": "",
+"wikidata": "",
+"osm": "way/551301021"
+},
+{
+"naam": "Musée Marthe Donas",
+"lat": 50.65136,
+"lng": 4.26811,
+"adres": "Rue de la Montagne 38",
+"website": "",
+"wikidata": "",
+"osm": "way/561068606"
+},
+{
+"naam": "Huize Ernest Claes",
+"lat": 51.01176,
+"lng": 4.99049,
+"adres": "Ernest Claesstraat 152",
+"website": "",
+"wikidata": "",
+"osm": "way/561897841"
+},
+{
+"naam": "Expo 'Vogels in het Zwin'",
+"lat": 51.35841,
+"lng": 3.34935,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/572931312"
+},
+{
+"naam": "Huis van Herman Teirlinck",
+"lat": 50.76671,
+"lng": 4.30493,
+"adres": "Uwenberg 14, 1650 Beersel",
+"website": "https://www.huisvanhermanteirlinck.be/",
+"wikidata": "Q42853753",
+"osm": "way/573653771"
+},
+{
+"naam": "Musée Provincial Félicien ROPS",
+"lat": 50.46299,
+"lng": 4.86256,
+"adres": "Rue Fumal 12, 5000 Namur",
+"website": "https://www.museerops.be/",
+"wikidata": "",
+"osm": "way/587130761"
+},
+{
+"naam": "Museum René De Clercq",
+"lat": 50.85237,
+"lng": 3.35512,
+"adres": "René De Clercqstraat 8, 8540 Deerlijk",
+"website": "",
+"wikidata": "Q2141580",
+"osm": "way/591310024"
+},
+{
+"naam": "Musée Diocésain et Trésor de la Cathédrale Saint-aubain",
+"lat": 50.46473,
+"lng": 4.85989,
+"adres": "Place du Chapître 1, 5000 Namur",
+"website": "",
+"wikidata": "",
+"osm": "way/591897983"
+},
+{
+"naam": "Musée de la Mine",
+"lat": 50.47507,
+"lng": 3.68682,
+"adres": "Rue Marquais, Harchies",
+"website": "",
+"wikidata": "",
+"osm": "way/605666203"
+},
+{
+"naam": "Musée Jules Jooris",
+"lat": 50.70373,
+"lng": 3.34222,
+"adres": "Rue Royale, Warcoing",
+"website": "",
+"wikidata": "",
+"osm": "way/606305492"
+},
+{
+"naam": "Molenmuseum",
+"lat": 51.04692,
+"lng": 4.19413,
+"adres": "Molendreef 45",
+"website": "",
+"wikidata": "",
+"osm": "way/612033554"
+},
+{
+"naam": "I16",
+"lat": 51.33626,
+"lng": 4.50728,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/619607417"
+},
+{
+"naam": "I27",
+"lat": 51.33551,
+"lng": 4.50773,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/619607500"
+},
+{
+"naam": "I19",
+"lat": 51.33466,
+"lng": 4.50645,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/619607524"
+},
+{
+"naam": "Museum van de Mijnwerkerswoning",
+"lat": 50.99214,
+"lng": 5.68631,
+"adres": "Marie Joséestraat 3",
+"website": "",
+"wikidata": "Q14644905",
+"osm": "way/622138598"
+},
+{
+"naam": "Lapidarium de Braine-le-Château",
+"lat": 50.6826,
+"lng": 4.267,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/628802381"
+},
+{
+"naam": "Ecomusée du Viroin",
+"lat": 50.09299,
+"lng": 4.6701,
+"adres": "Rue Eugène Defraire 63, 5670 Treignes",
+"website": "https://www.ecomuseeduviroin.be/eco3/index.php?page=home",
+"wikidata": "",
+"osm": "way/635584026"
+},
+{
+"naam": "Musée Armand Pellegrin",
+"lat": 50.74289,
+"lng": 4.98246,
+"adres": "Rue du Moulin 15, 1357 Helecine",
+"website": "",
+"wikidata": "",
+"osm": "way/651253021"
+},
+{
+"naam": "Musée d'Horlogerie",
+"lat": 50.70175,
+"lng": 4.73411,
+"adres": "Chemin de la Coquière 5",
+"website": "",
+"wikidata": "",
+"osm": "way/660574740"
+},
+{
+"naam": "Fransmansmuseum",
+"lat": 51.08895,
+"lng": 2.97795,
+"adres": "",
+"website": "",
+"wikidata": "Q18070499",
+"osm": "way/661849985"
+},
+{
+"naam": "Atelier 34zero Muzeum",
+"lat": 50.8799,
+"lng": 4.32233,
+"adres": "",
+"website": "https://www.atelier340muzeum.be",
+"wikidata": "",
+"osm": "way/662893683"
+},
+{
+"naam": "Dynastiemuseum",
+"lat": 50.80896,
+"lng": 5.57355,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/688149167"
+},
+{
+"naam": "Astropolis Space Science Center",
+"lat": 51.20605,
+"lng": 2.88411,
+"adres": "",
+"website": "https://astropolis.be/",
+"wikidata": "",
+"osm": "way/689887043"
+},
+{
+"naam": "Musée de la Bonneterie et du Négoce de la toile",
+"lat": 50.52607,
+"lng": 3.68951,
+"adres": "Rue Paul Pastur 62, 7972 Quevaucamps",
+"website": "https://aspb.info/content/7-musee-de-la-bonneterie-et-du-negoce-de-la-toile-a-quevaucamps",
+"wikidata": "",
+"osm": "way/696337809"
+},
+{
+"naam": "AfricaMuseum",
+"lat": 50.82982,
+"lng": 4.51849,
+"adres": "Leuvensesteenweg 13",
+"website": "https://www.africamuseum.be",
+"wikidata": "Q779703",
+"osm": "way/479448458"
+},
+{
+"naam": "Huis van Alijn",
+"lat": 51.05756,
+"lng": 3.72324,
+"adres": "Kraanlei 65",
+"website": "https://huisvanalijn.be/",
+"wikidata": "Q2358158",
+"osm": "relation/7245169"
+},
+{
+"naam": "Apotheek Sint-Janshospitaal Museum",
+"lat": 51.2043,
+"lng": 3.22382,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "relation/7398643"
+},
+{
+"naam": "Lange Max Museum",
+"lat": 51.11823,
+"lng": 2.98165,
+"adres": "Clevenstraat 2, 8680 Koekelare",
+"website": "https://www.langemaxmuseum.be",
+"wikidata": "Q18169501",
+"osm": "relation/8489246"
+},
+{
+"naam": "I27",
+"lat": 51.33549,
+"lng": 4.50763,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/619607500"
+},
+{
+"naam": "Stoomtrein Maldegem-Eeklo",
+"lat": 51.20488,
+"lng": 3.44638,
+"adres": "",
+"website": "https://www.stoomtreinmaldegem.be/",
+"wikidata": "Q1852715",
+"osm": "way/700721888"
+},
+{
+"naam": "Museum Gust De Smet",
+"lat": 51.00965,
+"lng": 3.60343,
+"adres": "Gustaaf De Smetlaan 1, 9831 Deurle",
+"website": "https://www.sint-martens-latem.be/gemeentelijk-museum-gust-de-smet",
+"wikidata": "Q41793461",
+"osm": "way/700725714"
+},
+{
+"naam": "Den Ast",
+"lat": 50.7383,
+"lng": 4.23652,
+"adres": "Meiboom 16, 1500 Halle",
+"website": "https://www.halle.be/denast",
+"wikidata": "Q27990974",
+"osm": "way/702416693"
+},
+{
+"naam": "Musée archéologique",
+"lat": 50.46309,
+"lng": 4.86167,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/710564607"
+},
+{
+"naam": "Musée d'archéologie",
+"lat": 50.608,
+"lng": 3.3834,
+"adres": "",
+"website": "https://www.tournai.be/les-musees-de-tournai/musee-darcheologie",
+"wikidata": "",
+"osm": "way/721980848"
+},
+{
+"naam": "Musée de la mine d'Aldino Soloperto",
+"lat": 50.38561,
+"lng": 4.41264,
+"adres": "Rue des Déportés 24",
+"website": "",
+"wikidata": "",
+"osm": "way/737276475"
+},
+{
+"naam": "Musée de la Hesbaye",
+"lat": 50.68171,
+"lng": 5.32801,
+"adres": "Avenue Maurice Delmotte 68, 4350 Remicourt",
+"website": "https://www.museedelahesbaye.be",
+"wikidata": "",
+"osm": "way/738656405"
+},
+{
+"naam": "Bosmuseum",
+"lat": 50.69935,
+"lng": 4.26721,
+"adres": "Vlasmarktdreef 4",
+"website": "https://www.hallerbos.be/bezoekersinfo/bosmuseum/",
+"wikidata": "",
+"osm": "way/740134060"
+},
+{
+"naam": "Musée Noël Carlier",
+"lat": 50.50965,
+"lng": 3.71913,
+"adres": "Rue Paul-Émile Janson 20, 7973 Stambruges",
+"website": "",
+"wikidata": "",
+"osm": "way/762835108"
+},
+{
+"naam": "Musée Géradin",
+"lat": 50.72041,
+"lng": 4.86954,
+"adres": "Chaussée de Charleroi 1",
+"website": "",
+"wikidata": "",
+"osm": "way/792839911"
+},
+{
+"naam": "Museum '44",
+"lat": 50.89584,
+"lng": 4.92446,
+"adres": "Binkomstraat 1, 3391 Meensel-Kiezegem",
+"website": "",
+"wikidata": "",
+"osm": "way/802491936"
+},
+{
+"naam": "Keramis",
+"lat": 50.47811,
+"lng": 4.18355,
+"adres": "Place des Fours-Bouteilles 1, 7100 La Louvière",
+"website": "https://www.keramis.be/",
+"wikidata": "",
+"osm": "way/809489457"
+},
+{
+"naam": "Limpressions",
+"lat": 51.02637,
+"lng": 5.37251,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/850650810"
+},
+{
+"naam": "Plugstreet 14-18 Interpretation Centre",
+"lat": 50.73704,
+"lng": 2.88046,
+"adres": "Rue de Messines - Mesenstraat 156, 7782 Ploegsteert",
+"website": "https://www.plugstreet1418.be",
+"wikidata": "",
+"osm": "way/858692811"
+},
+{
+"naam": "Musée de la Foire et de la Mémoire",
+"lat": 50.44692,
+"lng": 3.81637,
+"adres": "Rue Onzième 1a, 7330 Saint-Ghislain",
+"website": "http://foire-memoire.be/",
+"wikidata": "",
+"osm": "way/863266584"
+},
+{
+"naam": "FeliX Art & Eco",
+"lat": 50.78922,
+"lng": 4.31453,
+"adres": "Kuikenstraat 6",
+"website": "https://felixart.org/",
+"wikidata": "",
+"osm": "way/866042489"
+},
+{
+"naam": "Gallo-Romeins Museum",
+"lat": 50.78119,
+"lng": 5.46616,
+"adres": "Kielenstraat 15, Tongeren",
+"website": "https://www.galloromeinsmuseum.be/",
+"wikidata": "Q1492516",
+"osm": "way/875500989"
+},
+{
+"naam": "Musée 40-44 - Lieutenant Cook",
+"lat": 50.03932,
+"lng": 4.21941,
+"adres": "Rue de la Carrière 3, 6592 Monceau-Imbrechies",
+"website": "",
+"wikidata": "",
+"osm": "way/886804857"
+},
+{
+"naam": "Musée Horta - Hortamuseum",
+"lat": 50.82407,
+"lng": 4.35534,
+"adres": "",
+"website": "https://www.hortamuseum.be",
+"wikidata": "Q1995367",
+"osm": "way/893622441"
+},
+{
+"naam": "Smidse",
+"lat": 50.92784,
+"lng": 4.37218,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/908688423"
+},
+{
+"naam": "Bezoekerscentrum Westfront Nieuwpoort",
+"lat": 51.1359,
+"lng": 2.75577,
+"adres": "Kustweg 2, 8620 Nieuwpoort",
+"website": "",
+"wikidata": "Q106556977",
+"osm": "way/916586570"
+},
+{
+"naam": "Musée de la Vie Rurale Condruse",
+"lat": 50.50677,
+"lng": 5.41938,
+"adres": "Rue du Presbytère 2, 4550 Nandrin",
+"website": "",
+"wikidata": "",
+"osm": "way/927687309"
+},
+{
+"naam": "Musée de la Tapisserie et des Arts textiles",
+"lat": 50.60421,
+"lng": 3.3883,
+"adres": "Place Reine Astrid 9, 7500 Tournai",
+"website": "https://tamat.be",
+"wikidata": "",
+"osm": "way/930662392"
+},
+{
+"naam": "Museum van het Belgisch trekpaard",
+"lat": 50.76073,
+"lng": 4.02484,
+"adres": "Oudstrijdersplein 4, 1570 Vollezele",
+"website": "https://www.museumvanhetbelgischtrekpaard.be/",
+"wikidata": "Q18286329",
+"osm": "way/945764764"
+},
+{
+"naam": "Mémorial de Waterloo 1815",
+"lat": 50.67984,
+"lng": 4.40415,
+"adres": "Chemin des Vertes Bornes 91;93",
+"website": "https://www.waterloo1815.be",
+"wikidata": "",
+"osm": "way/948692728"
+},
+{
+"naam": "Openluchtmuseum Bokrijk",
+"lat": 50.96292,
+"lng": 5.40554,
+"adres": "Bokrijklaan 1, 3600 Genk",
+"website": "https://www.bokrijk.be/",
+"wikidata": "Q2336455",
+"osm": "way/956297744"
+},
+{
+"naam": "Middelheimmuseum",
+"lat": 51.1814,
+"lng": 4.41371,
+"adres": "",
+"website": "https://www.middelheimmuseum.be/",
+"wikidata": "Q2098074",
+"osm": "way/960763124"
+},
+{
+"naam": "Godshuizen Sint-Janshospitaal",
+"lat": 51.25023,
+"lng": 3.28195,
+"adres": "Kerkstraat 33;33A;33B, 8340",
+"website": "",
+"wikidata": "",
+"osm": "relation/11307919"
+},
+{
+"naam": "Streekmuseum De Zilverreiger",
+"lat": 51.10293,
+"lng": 4.19119,
+"adres": "Scheldestraat 18-20, 2880 Weert",
+"website": "https://www.zilverreiger.be",
+"wikidata": "",
+"osm": "relation/12718733"
+},
+{
+"naam": "Openluchtmuseum Bokrijk",
+"lat": 50.96293,
+"lng": 5.40535,
+"adres": "Bokrijklaan 1, 3600 Genk",
+"website": "https://www.bokrijk.be/",
+"wikidata": "Q2336455",
+"osm": "way/956297744"
+},
+{
+"naam": "Hall of Fame",
+"lat": 50.82488,
+"lng": 4.28013,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/972016649"
+},
+{
+"naam": "Paden van de Waaienberg",
+"lat": 50.80248,
+"lng": 4.53816,
+"adres": "Waaienberg 17, Tervuren",
+"website": "https://www.tomfrantzen.com/",
+"wikidata": "Q106930350",
+"osm": "way/975791569"
+},
+{
+"naam": "Plattelandscentrum Paddenbroek",
+"lat": 50.78556,
+"lng": 4.10916,
+"adres": "Paddenbroekstraat 12, 1755 Gooik",
+"website": "https://www.pajottegem.be/vrije-tijd/toerisme-en-recreatie/plattelandscentrum-paddenbroek",
+"wikidata": "Q122459905",
+"osm": "way/993686862"
+},
+{
+"naam": "Musée Mode & Dentelle - Mode & Kant Museum",
+"lat": 50.84584,
+"lng": 4.35194,
+"adres": "",
+"website": "https://www.fashionandlacemuseum.brussels/",
+"wikidata": "Q2193737",
+"osm": "way/1009171340"
+},
+{
+"naam": "Mu.ZEE",
+"lat": 51.22565,
+"lng": 2.91445,
+"adres": "Romestraat 11, 8400 Oostende",
+"website": "",
+"wikidata": "Q1928672",
+"osm": "way/1015285303"
+},
+{
+"naam": "Breendonk Memorial",
+"lat": 51.05588,
+"lng": 4.34179,
+"adres": "Brandstraat 57, 2830 Willebroek",
+"website": "https://www.fortbreendonk.be/",
+"wikidata": "Q110589679",
+"osm": "way/1021771707"
+},
+{
+"naam": "MigratieMuseumMigration",
+"lat": 50.8575,
+"lng": 4.34375,
+"adres": "",
+"website": "https://mmm.brussels/",
+"wikidata": "Q84737703",
+"osm": "way/1035986134"
+},
+{
+"naam": "Het Toreke",
+"lat": 50.80848,
+"lng": 4.93631,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1037994748"
+},
+{
+"naam": "Hidrodoe Pidpa",
+"lat": 51.19239,
+"lng": 4.81342,
+"adres": "",
+"website": "https://www.hidrodoe.be/",
+"wikidata": "",
+"osm": "way/1038990537"
+},
+{
+"naam": "La Fonderie",
+"lat": 50.85249,
+"lng": 4.33537,
+"adres": "",
+"website": "https://www.lafonderie.be/",
+"wikidata": "Q20706201",
+"osm": "way/1054279810"
+},
+{
+"naam": "Museum 3de Regiment Lansiers",
+"lat": 50.80451,
+"lng": 5.06316,
+"adres": "3e Regiment Lansiersstraat 59",
+"website": "https://www.linter.be/vrije-tijd/museum-lansiers",
+"wikidata": "",
+"osm": "way/1054521632"
+},
+{
+"naam": "Ovenmuseum",
+"lat": 50.82864,
+"lng": 3.73957,
+"adres": "",
+"website": "",
+"wikidata": "Q30126584",
+"osm": "way/1058294849"
+},
+{
+"naam": "Museum Dhondt-Dhaenens",
+"lat": 51.00961,
+"lng": 3.59814,
+"adres": "Museumlaan 14, 9831 Deurle",
+"website": "https://museumdd.be/",
+"wikidata": "Q1954425",
+"osm": "way/1059023499"
+},
+{
+"naam": "Natuurhistorisch Museum Boekenberg",
+"lat": 51.19953,
+"lng": 4.46419,
+"adres": "",
+"website": "https://museumboekenberg.be/",
+"wikidata": "Q26156699",
+"osm": "way/1059677487"
+},
+{
+"naam": "Van Buuren Museum & Gardens",
+"lat": 50.8097,
+"lng": 4.35339,
+"adres": "",
+"website": "https://www.museumvanbuuren.be/",
+"wikidata": "Q126810860",
+"osm": "way/1065461158"
+},
+{
+"naam": "Le Phare",
+"lat": 50.48959,
+"lng": 5.09982,
+"adres": "Promenade des Ours 37, 5300 Andenne",
+"website": "",
+"wikidata": "",
+"osm": "way/1067218505"
+},
+{
+"naam": "DING",
+"lat": 51.05562,
+"lng": 3.71977,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1073513470"
+},
+{
+"naam": "Malagne - Archéoparc de Rochefort",
+"lat": 50.16357,
+"lng": 5.24055,
+"adres": "Rue du Coirbois 85, 5580 Rochefort",
+"website": "",
+"wikidata": "",
+"osm": "way/1076070870"
+},
+{
+"naam": "Choco Story Brussels",
+"lat": 50.84542,
+"lng": 4.35,
+"adres": "",
+"website": "https://choco-story-brussels.be/",
+"wikidata": "Q11775274",
+"osm": "way/1078916006"
+},
+{
+"naam": "Musée du Château de Montaigle",
+"lat": 50.29246,
+"lng": 4.81656,
+"adres": "Marteau 10",
+"website": "",
+"wikidata": "",
+"osm": "way/1082582639"
+},
+{
+"naam": "Schlumberger Office & Sculpture Garden",
+"lat": 50.79597,
+"lng": 4.33016,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1087064390"
+},
+{
+"naam": "Red Star Line Museum",
+"lat": 51.23324,
+"lng": 4.40332,
+"adres": "Montevideostraat 3, 2000 Antwerpen",
+"website": "https://www.redstarline.be/",
+"wikidata": "Q23090950",
+"osm": "way/1093070549"
+},
+{
+"naam": "Maison de la Montagne Saint Pierre",
+"lat": 50.78162,
+"lng": 5.6939,
+"adres": "Place du Roi Albert 9-10",
+"website": "",
+"wikidata": "",
+"osm": "way/1095172767"
+},
+{
+"naam": "Le Grand Curtius",
+"lat": 50.64707,
+"lng": 5.58335,
+"adres": "Féronstrée 136, 4000 Liège",
+"website": "https://www.grandcurtius.be/",
+"wikidata": "Q2304164",
+"osm": "way/1107046172"
+},
+{
+"naam": "Théâtre des Marionnettes Royal Ancien Impérial Musée Tchantchès",
+"lat": 50.63922,
+"lng": 5.5814,
+"adres": "Rue Surlet 56, 4020 Liège",
+"website": "http://www.tchantches.be/",
+"wikidata": "Q2482757",
+"osm": "way/1111005107"
+},
+{
+"naam": "Design Museum Gent",
+"lat": 51.05577,
+"lng": 3.71994,
+"adres": "Jan Breydelstraat 5, 9000 Gent",
+"website": "",
+"wikidata": "Q1809071",
+"osm": "way/1111992419"
+},
+{
+"naam": "MUMASK",
+"lat": 50.40933,
+"lng": 4.16591,
+"adres": "Rue Saint-Moustier 10, 7130 Binche",
+"website": "https://mumask.be",
+"wikidata": "",
+"osm": "way/1122654457"
+},
+{
+"naam": "Stadtmuseum Eupen",
+"lat": 50.63234,
+"lng": 6.03539,
+"adres": "Gospertstraße 52, 4700 Eupen",
+"website": "https://www.stadtmuseum-eupen.be",
+"wikidata": "Q60726976",
+"osm": "way/1127805855"
+},
+{
+"naam": "Kasteel van Gaasbeek",
+"lat": 50.79653,
+"lng": 4.19707,
+"adres": "",
+"website": "https://www.kasteelvangaasbeek.be/",
+"wikidata": "Q287806",
+"osm": "way/1160005917"
+},
+{
+"naam": "World of Mind",
+"lat": 50.86568,
+"lng": 4.3477,
+"adres": "",
+"website": "https://worldofmind.be/",
+"wikidata": "",
+"osm": "way/1163010233"
+},
+{
+"naam": "Maison Hannon",
+"lat": 50.82092,
+"lng": 4.35202,
+"adres": "",
+"website": "https://maisonhannon.be/",
+"wikidata": "Q116051197",
+"osm": "way/1179659165"
+},
+{
+"naam": "Belle-époquecentrum",
+"lat": 51.31547,
+"lng": 3.13193,
+"adres": "",
+"website": "https://www.belleepoquecentrum.be/",
+"wikidata": "",
+"osm": "way/1182485517"
+},
+{
+"naam": "Peiremuzee",
+"lat": 51.34141,
+"lng": 3.29279,
+"adres": "De Judestraat 64, 8300 Knokke-Heist",
+"website": "",
+"wikidata": "",
+"osm": "way/1185410081"
+},
+{
+"naam": "Centre de la Gravure et de l'Image Imprimée",
+"lat": 50.47404,
+"lng": 4.18491,
+"adres": "Rue des Amours 10, 7100 La Louvière",
+"website": "https://www.centredelagravure.be/",
+"wikidata": "Q28466318",
+"osm": "way/1189855529"
+},
+{
+"naam": "Heemmuseum De Botermolen",
+"lat": 50.99965,
+"lng": 4.63455,
+"adres": "Haachtsebaan 85A, 3140 Keerbergen",
+"website": "https://www.debotermolen.be/wordpress/",
+"wikidata": "",
+"osm": "way/1191613398"
+},
+{
+"naam": "Musée des outils d'autrefois",
+"lat": 49.83146,
+"lng": 5.05639,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1192744458"
+},
+{
+"naam": "Musée de la Vie Wallonne",
+"lat": 50.64705,
+"lng": 5.57644,
+"adres": "Cour des Mineurs, 4000 Liège",
+"website": "",
+"wikidata": "Q2099610",
+"osm": "way/1195311933"
+},
+{
+"naam": "PAM Ename",
+"lat": 50.85495,
+"lng": 3.63272,
+"adres": "Lijnwaadmarkt 20",
+"website": "",
+"wikidata": "",
+"osm": "way/1196049944"
+},
+{
+"naam": "Écomusée du Bois-du-Luc",
+"lat": 50.47001,
+"lng": 4.14952,
+"adres": "Rue Saint-Patrice 2B, 7110 La Louvière",
+"website": "",
+"wikidata": "",
+"osm": "way/1202251984"
+},
+{
+"naam": "Hof van Peene",
+"lat": 51.03861,
+"lng": 4.16436,
+"adres": "Sint-Ursmarusstraat 67;69",
+"website": "",
+"wikidata": "",
+"osm": "way/1233307793"
+},
+{
+"naam": "Adornesdomein",
+"lat": 51.21289,
+"lng": 3.23386,
+"adres": "Peperstraat 3B, 8000 Brugge",
+"website": "https://www.adornes.org/",
+"wikidata": "Q18545068",
+"osm": "way/1273506403"
+},
+{
+"naam": "Nationaal Visserijmuseum Oostduinkerke",
+"lat": 51.11683,
+"lng": 2.68305,
+"adres": "Pastoor Schmitzstraat 5, 8670 Koksijde",
+"website": "",
+"wikidata": "Q2215257",
+"osm": "way/1276184440"
+},
+{
+"naam": "Moulin d'Aremberg",
+"lat": 50.66347,
+"lng": 4.13222,
+"adres": "Rue Docteur Colson 6",
+"website": "",
+"wikidata": "",
+"osm": "way/1282630801"
+},
+{
+"naam": "Béguinage d'Anderlecht - Begijnhof van Anderlecht",
+"lat": 50.83706,
+"lng": 4.30614,
+"adres": "",
+"website": "https://www.erasmushouse.museum/",
+"wikidata": "Q2055890",
+"osm": "way/1289033565"
+},
+{
+"naam": "Talbot House",
+"lat": 50.85634,
+"lng": 2.72314,
+"adres": "",
+"website": "https://www.talbothouse.be/",
+"wikidata": "Q11144095",
+"osm": "way/1305895201"
+},
+{
+"naam": "Streekmuseum Zuiderkempen",
+"lat": 51.13907,
+"lng": 4.90666,
+"adres": "Sint-Michielsstraat 2",
+"website": "https://streekmuseumzuiderkempen.be/",
+"wikidata": "",
+"osm": "way/1305910777"
+},
+{
+"naam": "Maison de la Métallurgie MMIL",
+"lat": 50.63067,
+"lng": 5.58006,
+"adres": "Boulevard Raymond Poincaré 17, 4020 Liège",
+"website": "https://www.mmil.uliege.be",
+"wikidata": "",
+"osm": "relation/13388606"
+},
+{
+"naam": "Suske en Wiske Museum",
+"lat": 51.36988,
+"lng": 4.48986,
+"adres": "Beauvoislaan 98, 2920 Kalmthout",
+"website": "",
+"wikidata": "Q29595799",
+"osm": "relation/13556924"
+},
+{
+"naam": "Couvent des Frères Mineurs de Huy",
+"lat": 50.51868,
+"lng": 5.24348,
+"adres": "Rue Vankeerberghen 20",
+"website": "",
+"wikidata": "Q114243218",
+"osm": "relation/15473366"
+},
+{
+"naam": "Hof ter Welle",
+"lat": 51.20787,
+"lng": 4.25046,
+"adres": "",
+"website": "",
+"wikidata": "Q63349292",
+"osm": "relation/15900193"
+},
+{
+"naam": "Heemmuseum De Botermolen",
+"lat": 50.99966,
+"lng": 4.6345,
+"adres": "Haachtsebaan 85A, 3140 Keerbergen",
+"website": "https://www.debotermolen.be/wordpress/",
+"wikidata": "",
+"osm": "way/1191613398"
+},
+{
+"naam": "Écomusée du Bois-du-Luc",
+"lat": 50.47006,
+"lng": 4.14938,
+"adres": "Rue Saint-Patrice 2B, 7110 La Louvière",
+"website": "",
+"wikidata": "",
+"osm": "way/1202251984"
+},
+{
+"naam": "Heemkundig Museum Moen",
+"lat": 50.76839,
+"lng": 3.39911,
+"adres": "Moenplaats 10, 8552 Moen",
+"website": "",
+"wikidata": "",
+"osm": "way/1308290131"
+},
+{
+"naam": "Atelier José Vermeersch",
+"lat": 50.88843,
+"lng": 3.26809,
+"adres": "Lampernisbeekstraat 3X, 8860 Lendelede",
+"website": "",
+"wikidata": "",
+"osm": "way/1323914443"
+},
+{
+"naam": "La Forge - Musée",
+"lat": 50.64914,
+"lng": 4.26378,
+"adres": "Rue Basse 11",
+"website": "",
+"wikidata": "",
+"osm": "way/1339229714"
+},
+{
+"naam": "Hypogée",
+"lat": 50.50655,
+"lng": 4.78424,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1343042641"
+},
+{
+"naam": "Squadra Abarth & Rally Collection",
+"lat": 51.14927,
+"lng": 4.56003,
+"adres": "Industriestraat 1, 2500 Lier",
+"website": "https://squadra.be/nl/",
+"wikidata": "",
+"osm": "way/1380922906"
+},
+{
+"naam": "Atelier Martin Wallaert",
+"lat": 50.95926,
+"lng": 3.48748,
+"adres": "Dorpsstraat 48",
+"website": "",
+"wikidata": "",
+"osm": "way/1394932329"
+},
+{
+"naam": "Rubenshuis",
+"lat": 51.217,
+"lng": 4.40962,
+"adres": "Hopland 13",
+"website": "https://www.rubenshuis.be/",
+"wikidata": "Q775644",
+"osm": "way/1411265135"
+},
+{
+"naam": "BPS22",
+"lat": 50.41668,
+"lng": 4.44612,
+"adres": "Boulevard Solvay 22, 6000 Charleroi",
+"website": "https://www.bps22.be",
+"wikidata": "Q2876625",
+"osm": "way/1416817983"
+},
+{
+"naam": "Musée du Folklore et des Imaginaires",
+"lat": 50.60514,
+"lng": 3.38659,
+"adres": "",
+"website": "https://mufim.tournai.be/",
+"wikidata": "",
+"osm": "way/1443370051"
+},
+{
+"naam": "Musée d'histoire naturelle et vivarium",
+"lat": 50.60355,
+"lng": 3.38736,
+"adres": "Rue Saint-Martin, 7500 Tournai",
+"website": "",
+"wikidata": "Q3329684",
+"osm": "way/1443370250"
+},
+{
+"naam": "Carré Janson",
+"lat": 50.60719,
+"lng": 3.38844,
+"adres": "Place de l'Evêché, 7500 Tournai",
+"website": "",
+"wikidata": "",
+"osm": "way/1444379978"
+},
+{
+"naam": "Kapel Rozenkrans",
+"lat": 51.13126,
+"lng": 2.67017,
+"adres": "",
+"website": "https://www.koksijde.be/nl/visit-koksijde/zien-en-doen/kunst-cultuur-erfgoed/erfgoed/kapel-rozenkrans",
+"wikidata": "",
+"osm": "way/1494949270"
+},
+{
+"naam": "Kina: de Tuin",
+"lat": 51.06431,
+"lng": 3.72442,
+"adres": "Berouw 55",
+"website": "https://kina.stad.gent/",
+"wikidata": "Q1967578",
+"osm": "way/1551840823"
+},
+{
+"naam": "Hexapoda - insectarium Jean Leclercq",
+"lat": 50.68291,
+"lng": 5.23104,
+"adres": "",
+"website": "https://www.hexapoda.uliege.be/cms/c_12770358/fr/hexapoda-insectarium-jean-leclercq",
+"wikidata": "",
+"osm": "relation/18932268"
+},
+{
+"naam": "Musée des Beaux-Arts",
+"lat": 50.60254,
+"lng": 3.38549,
+"adres": "Rue de l'Enclos Saint-Martin 3, 7500 Tournai",
+"website": "https://mba.tournai.be",
+"wikidata": "",
+"osm": "relation/21008032"
+}
+]

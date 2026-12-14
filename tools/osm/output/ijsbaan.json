@@ -1,0 +1,110 @@
+[
+{
+"naam": "Brugsche Beiren",
+"lat": 50.81682,
+"lng": 3.25282,
+"adres": "",
+"website": "https://brugschebeiren.com",
+"wikidata": "",
+"osm": "node/14409377304"
+},
+{
+"naam": "Schaatsbaan Bloso Herentals",
+"lat": 51.18969,
+"lng": 4.8186,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/88798492"
+},
+{
+"naam": "IJsbaan Kristallijn",
+"lat": 51.02466,
+"lng": 3.74407,
+"adres": "Warmoezeniersweg 20, 9000 Gent",
+"website": "https://www.kristallijn.be/",
+"wikidata": "",
+"osm": "way/97717375"
+},
+{
+"naam": "IJsbaan Die Swaene",
+"lat": 51.0678,
+"lng": 4.71661,
+"adres": "Kasteelstraat 85, 2220 Heist-op-den-Berg",
+"website": "https://www.ijsbaanheist.be/",
+"wikidata": "",
+"osm": "way/103031368"
+},
+{
+"naam": "Patinoire",
+"lat": 49.84708,
+"lng": 4.97697,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/126248712"
+},
+{
+"naam": "Schaatsbaan Liedekerke",
+"lat": 50.86525,
+"lng": 4.07905,
+"adres": "Sportlaan 1, 1770 Liedekerke",
+"website": "https://www.sport.vlaanderen/waar-sporten/onze-centra/sport-vlaanderen-liedekerke/",
+"wikidata": "",
+"osm": "way/141700423"
+},
+{
+"naam": "IJspiste",
+"lat": 51.18131,
+"lng": 3.21251,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/169271096"
+},
+{
+"naam": "Ice Skating Poseidon",
+"lat": 50.84297,
+"lng": 4.42842,
+"adres": "",
+"website": "https://www.skate-poseidon.be/",
+"wikidata": "",
+"osm": "way/226540757"
+},
+{
+"naam": "Patinoire de Charleroi",
+"lat": 50.40895,
+"lng": 4.45604,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/371950126"
+},
+{
+"naam": "Patinoire de Liège",
+"lat": 50.6326,
+"lng": 5.5793,
+"adres": "Boulevard Raymond Poincaré 7/112, 4020 Liège",
+"website": "",
+"wikidata": "Q3368787",
+"osm": "way/452554178"
+},
+{
+"naam": "Patinoire de Tournai",
+"lat": 50.62128,
+"lng": 3.38098,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/675646860"
+},
+{
+"naam": "Skateworld",
+"lat": 50.85361,
+"lng": 4.71396,
+"adres": "Ondernemingenweg 1, 3001 Heverlee",
+"website": "https://www.skateworld.be/",
+"wikidata": "",
+"osm": "way/1167390340"
+}
+]

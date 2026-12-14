@@ -1,0 +1,3647 @@
+[
+{
+"naam": "CC Blommaert",
+"lat": 51.39249,
+"lng": 4.6002,
+"adres": "Gemeentepark 22, 2990 Wuustwezel",
+"website": "https://www.wuustwezel.be/de-culturele-infrastructuur-wuustwezel",
+"wikidata": "",
+"osm": "node/289523437"
+},
+{
+"naam": "Buurthuis Sinaai",
+"lat": 51.15728,
+"lng": 4.04591,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/300234608"
+},
+{
+"naam": "Cultureel centrum De Klavers",
+"lat": 51.14762,
+"lng": 4.09601,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/300236226"
+},
+{
+"naam": "Het Paleis",
+"lat": 51.21558,
+"lng": 4.41027,
+"adres": "",
+"website": "",
+"wikidata": "Q2237610",
+"osm": "node/375916930"
+},
+{
+"naam": "Comédie Claude Volter",
+"lat": 50.82528,
+"lng": 4.41432,
+"adres": "",
+"website": "https://www.comedievolter.be/",
+"wikidata": "Q2991539",
+"osm": "node/418893951"
+},
+{
+"naam": "Kunstvrienden",
+"lat": 51.35742,
+"lng": 4.84317,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/440938621"
+},
+{
+"naam": "'t Arsenaal",
+"lat": 51.0224,
+"lng": 4.48475,
+"adres": "",
+"website": "",
+"wikidata": "Q2178128",
+"osm": "node/473438302"
+},
+{
+"naam": "Theater M",
+"lat": 51.02195,
+"lng": 4.48181,
+"adres": "",
+"website": "https://www.theaterm.be",
+"wikidata": "",
+"osm": "node/473438395"
+},
+{
+"naam": "Stalstudio",
+"lat": 50.91546,
+"lng": 4.40956,
+"adres": "",
+"website": "https://stalstudio.be/",
+"wikidata": "",
+"osm": "node/483085856"
+},
+{
+"naam": "NTGent Minnemeers",
+"lat": 51.05985,
+"lng": 3.72871,
+"adres": "",
+"website": "https://www.ntgent.be/",
+"wikidata": "",
+"osm": "node/497395798"
+},
+{
+"naam": "De Centrale",
+"lat": 51.06123,
+"lng": 3.73429,
+"adres": "",
+"website": "https://www.decentrale.be/",
+"wikidata": "",
+"osm": "node/497396025"
+},
+{
+"naam": "CC De Branding",
+"lat": 51.18713,
+"lng": 2.82094,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/529468116"
+},
+{
+"naam": "Le Kursaal",
+"lat": 50.61973,
+"lng": 5.93954,
+"adres": "Rue Guillaume Maisier 40, 4830 Limbourg",
+"website": "",
+"wikidata": "",
+"osm": "node/569996700"
+},
+{
+"naam": "Théâtre L'Autre Rive",
+"lat": 50.53872,
+"lng": 5.88203,
+"adres": "Rue Victor Brodure 63, 4910 Theux",
+"website": "https://centrecultureltheux.wixsite.com/cctheux",
+"wikidata": "",
+"osm": "node/587664669"
+},
+{
+"naam": "Théatre du Vaudeville",
+"lat": 50.84723,
+"lng": 4.35467,
+"adres": "",
+"website": "https://theatreduvaudeville.be/",
+"wikidata": "Q3527824",
+"osm": "node/601632870"
+},
+{
+"naam": "CC Nova",
+"lat": 51.0066,
+"lng": 3.88695,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/678902002"
+},
+{
+"naam": "De Zwerver",
+"lat": 51.17574,
+"lng": 2.87658,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/694401261"
+},
+{
+"naam": "CC Westrand",
+"lat": 50.84996,
+"lng": 4.26096,
+"adres": "",
+"website": "https://www.westrand.be/",
+"wikidata": "",
+"osm": "node/702892147"
+},
+{
+"naam": "Ter Zelte",
+"lat": 51.15526,
+"lng": 2.84877,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/705012808"
+},
+{
+"naam": "Oud Gemeentehuis",
+"lat": 51.1257,
+"lng": 2.81908,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/705015236"
+},
+{
+"naam": "Scora",
+"lat": 51.11022,
+"lng": 2.83957,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/705015645"
+},
+{
+"naam": "Oude School",
+"lat": 51.12657,
+"lng": 2.87733,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/705016390"
+},
+{
+"naam": "Monty",
+"lat": 51.2051,
+"lng": 4.39246,
+"adres": "Montignystraat 3, 2018 Antwerpen",
+"website": "https://www.monty.be/",
+"wikidata": "Q33100530",
+"osm": "node/845787522"
+},
+{
+"naam": "Adelberg",
+"lat": 51.23211,
+"lng": 5.30825,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/961464669"
+},
+{
+"naam": "Forum",
+"lat": 50.64084,
+"lng": 5.57027,
+"adres": "",
+"website": "",
+"wikidata": "Q3078602",
+"osm": "node/997899023"
+},
+{
+"naam": "L'Arrière-Scène",
+"lat": 50.83069,
+"lng": 4.38774,
+"adres": "",
+"website": "http://www.arriere-scene.be",
+"wikidata": "",
+"osm": "node/1014386980"
+},
+{
+"naam": "Théatre Communal",
+"lat": 50.44687,
+"lng": 4.63693,
+"adres": "Grand-Place 28",
+"website": "https://cracs.eu/",
+"wikidata": "",
+"osm": "node/1014618973"
+},
+{
+"naam": "De Kaekelaar",
+"lat": 51.25069,
+"lng": 4.49839,
+"adres": "",
+"website": "",
+"wikidata": "Q33100509",
+"osm": "node/1021999077"
+},
+{
+"naam": "Théâtre de l'Aléna",
+"lat": 50.60797,
+"lng": 5.5507,
+"adres": "Rue de Berloz 2, 4000 Liège",
+"website": "https://theatredelalena.be/",
+"wikidata": "",
+"osm": "node/1038366387"
+},
+{
+"naam": "Arenbergschouwburg",
+"lat": 51.21525,
+"lng": 4.40796,
+"adres": "Arenbergstraat 28",
+"website": "https://www.arenbergschouwburg.be/",
+"wikidata": "Q26257439",
+"osm": "node/1121941451"
+},
+{
+"naam": "Théâtre Marignan",
+"lat": 50.40876,
+"lng": 4.44039,
+"adres": "Boulevard Joseph Tirou 53, 6000 Charleroi",
+"website": "https://www.theatremarignan.be/",
+"wikidata": "",
+"osm": "node/1129264025"
+},
+{
+"naam": "Kolpinghaus",
+"lat": 50.62617,
+"lng": 6.03486,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1272518779"
+},
+{
+"naam": "Theater Klokhuis",
+"lat": 51.21996,
+"lng": 4.41139,
+"adres": "Parochiaanstraat 4, 2000 Antwerpen",
+"website": "https://www.vlaamsfruit.be",
+"wikidata": "",
+"osm": "node/1297671034"
+},
+{
+"naam": "De Reynaertghesellen",
+"lat": 50.87523,
+"lng": 4.69717,
+"adres": "Redingenstraat 4",
+"website": "https://www.reynaertghesellen.be",
+"wikidata": "",
+"osm": "node/1297681048"
+},
+{
+"naam": "Theater Zuidpool",
+"lat": 51.22442,
+"lng": 4.40603,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1310784870"
+},
+{
+"naam": "Theater Het Appeltje",
+"lat": 51.21942,
+"lng": 4.41128,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1320530214"
+},
+{
+"naam": "Het Getouw",
+"lat": 51.18708,
+"lng": 5.12091,
+"adres": "",
+"website": "https://www.getouw.be",
+"wikidata": "",
+"osm": "node/1344967888"
+},
+{
+"naam": "Het Bedrijf",
+"lat": 51.11579,
+"lng": 2.68166,
+"adres": "",
+"website": "",
+"wikidata": "Q33100328",
+"osm": "node/1446942865"
+},
+{
+"naam": "Leftbanq",
+"lat": 51.225,
+"lng": 4.37774,
+"adres": "Halewijnlaan 80",
+"website": "",
+"wikidata": "",
+"osm": "node/1467594578"
+},
+{
+"naam": "Schouwburg Rex",
+"lat": 51.18864,
+"lng": 5.11895,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1468999947"
+},
+{
+"naam": "Ruiterhal cultuurcentrum",
+"lat": 51.28462,
+"lng": 4.49131,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1503754917"
+},
+{
+"naam": "Cultureel Centrum \"De Markthallen\"",
+"lat": 50.94009,
+"lng": 5.16595,
+"adres": "Markt 2, 3540 Herk-de-Stad",
+"website": "https://www.herk-de-stad.be/vrije-tijd/de-markthallen",
+"wikidata": "",
+"osm": "node/1516596688"
+},
+{
+"naam": "Les Amis de la Paix",
+"lat": 50.39037,
+"lng": 4.82402,
+"adres": "Rue Jules Borbouse 44",
+"website": "",
+"wikidata": "",
+"osm": "node/1524922884"
+},
+{
+"naam": "ékla | art pour tous",
+"lat": 50.46718,
+"lng": 4.11356,
+"adres": "Rue des Canadiens 83, 7110 Strépy-Bracquegnies",
+"website": "http://www.eklapourtous.be",
+"wikidata": "",
+"osm": "node/1537967450"
+},
+{
+"naam": "Altena Cultuur Kapel",
+"lat": 51.13988,
+"lng": 4.45005,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1586906866"
+},
+{
+"naam": "Kursaal",
+"lat": 51.23177,
+"lng": 2.91206,
+"adres": "Kursaal-Westhelling 12, 8400 Oostende",
+"website": "",
+"wikidata": "Q45359988",
+"osm": "node/1597357628"
+},
+{
+"naam": "FROE FROE",
+"lat": 51.20787,
+"lng": 4.38581,
+"adres": "",
+"website": "https://www.froefroe.be",
+"wikidata": "Q2199839",
+"osm": "node/1618702910"
+},
+{
+"naam": "Festivalhal",
+"lat": 51.04214,
+"lng": 3.9806,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1624993277"
+},
+{
+"naam": "Stadsschouwburg",
+"lat": 51.16688,
+"lng": 4.13897,
+"adres": "",
+"website": "",
+"wikidata": "Q33100254",
+"osm": "node/1626987264"
+},
+{
+"naam": "De Wildeman",
+"lat": 50.90659,
+"lng": 4.67645,
+"adres": "",
+"website": "",
+"wikidata": "Q33100651",
+"osm": "node/1640331205"
+},
+{
+"naam": "EWT theater",
+"lat": 51.22004,
+"lng": 4.45607,
+"adres": "",
+"website": "",
+"wikidata": "Q33100313",
+"osm": "node/1678534633"
+},
+{
+"naam": "Parochiecentrum Ballaer",
+"lat": 51.11924,
+"lng": 4.66119,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1717783569"
+},
+{
+"naam": "De Foor",
+"lat": 51.11781,
+"lng": 4.65347,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1721123586"
+},
+{
+"naam": "La ferme de Martinrou",
+"lat": 50.46629,
+"lng": 4.53562,
+"adres": "",
+"website": "https://martinrou.be/",
+"wikidata": "",
+"osm": "node/1747098259"
+},
+{
+"naam": "Proscenium",
+"lat": 50.64407,
+"lng": 5.57476,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1813671045"
+},
+{
+"naam": "The spirit of 66",
+"lat": 50.5936,
+"lng": 5.86105,
+"adres": "Place du Martyr 16, 4800 Verviers",
+"website": "https://www.spiritof66.be/",
+"wikidata": "",
+"osm": "node/1890439489"
+},
+{
+"naam": "Théâtre La Ruche",
+"lat": 50.40012,
+"lng": 4.44762,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1918229858"
+},
+{
+"naam": "CC De Steiger",
+"lat": 51.08676,
+"lng": 4.3631,
+"adres": "Henri Spillemaekersstraat, 2850",
+"website": "",
+"wikidata": "Q33100592",
+"osm": "node/1924400626"
+},
+{
+"naam": "La Marlagne",
+"lat": 50.42659,
+"lng": 4.84806,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1942705718"
+},
+{
+"naam": "Den Blank",
+"lat": 50.76985,
+"lng": 4.53709,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/1945987677"
+},
+{
+"naam": "Gemeenschapscentrum \"O.C. Mandelroos\"",
+"lat": 50.92153,
+"lng": 3.33376,
+"adres": "Gemeenteplein 1, 8780 Oostrozebeke",
+"website": "",
+"wikidata": "",
+"osm": "node/1955307291"
+},
+{
+"naam": "Theater Piep",
+"lat": 51.08717,
+"lng": 4.36443,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2001184966"
+},
+{
+"naam": "Hofpoortteater Elckerlijc Turnhout",
+"lat": 51.32186,
+"lng": 4.94686,
+"adres": "",
+"website": "https://www.elckerlijc.com/",
+"wikidata": "Q33100356",
+"osm": "node/2080556170"
+},
+{
+"naam": "Société Dramatique Royale \"La Liberté\"",
+"lat": 49.97206,
+"lng": 5.63635,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2106305484"
+},
+{
+"naam": "Arrêt 59",
+"lat": 50.5132,
+"lng": 3.59117,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2281917828"
+},
+{
+"naam": "GC 't Heilaar",
+"lat": 51.32607,
+"lng": 4.85441,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2313301189"
+},
+{
+"naam": "Théâtre communal",
+"lat": 50.39603,
+"lng": 3.78017,
+"adres": "Rue du Marché, 7370 Dour",
+"website": "",
+"wikidata": "",
+"osm": "node/2318883803"
+},
+{
+"naam": "L'Os à Moelle",
+"lat": 50.8507,
+"lng": 4.39865,
+"adres": "",
+"website": "https://www.osamoelle.be/",
+"wikidata": "Q3204725",
+"osm": "node/2338172003"
+},
+{
+"naam": "Groenzaal",
+"lat": 51.05169,
+"lng": 3.732,
+"adres": "",
+"website": "https://verhuur.sintbavogent.be/rent-locations-overview-page/groenzaal",
+"wikidata": "",
+"osm": "node/2362296699"
+},
+{
+"naam": "La flûte enchantée",
+"lat": 50.81992,
+"lng": 4.38709,
+"adres": "",
+"website": "http://lafluteenchantee.be",
+"wikidata": "",
+"osm": "node/2383751858"
+},
+{
+"naam": "Poppentheater De Poesje",
+"lat": 51.22253,
+"lng": 4.39882,
+"adres": "Palingbrug 12, Antwerpen",
+"website": "",
+"wikidata": "Q2129690",
+"osm": "node/2405454345"
+},
+{
+"naam": "Le Jardin de ma Sœur",
+"lat": 50.85353,
+"lng": 4.34739,
+"adres": "",
+"website": "https://www.lejardindemasoeur.be",
+"wikidata": "",
+"osm": "node/2420204406"
+},
+{
+"naam": "Miryzaal",
+"lat": 51.05391,
+"lng": 3.72632,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2432476825"
+},
+{
+"naam": "Carthago Delenda Est",
+"lat": 50.84755,
+"lng": 4.31631,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/2468740431"
+},
+{
+"naam": "Kopergietery",
+"lat": 51.05954,
+"lng": 3.73241,
+"adres": "Blekerijstraat 50",
+"website": "http://www.kopergietery.be/",
+"wikidata": "Q4832513",
+"osm": "node/2545624182"
+},
+{
+"naam": "Kopergietery",
+"lat": 51.06332,
+"lng": 3.71187,
+"adres": "Vlotstraat 22",
+"website": "http://www.kopergietery.be/",
+"wikidata": "Q33100615",
+"osm": "node/2545639151"
+},
+{
+"naam": "bij' De Vieze Gasten",
+"lat": 51.0586,
+"lng": 3.70131,
+"adres": "Haspelstraat 31",
+"website": "https://www.deviezegasten.org/",
+"wikidata": "Q2490855",
+"osm": "node/2545647022"
+},
+{
+"naam": "Logos Foundation",
+"lat": 51.06145,
+"lng": 3.73197,
+"adres": "Bomastraat 24-28, 9000 Gent",
+"website": "https://www.logosfoundation.org/",
+"wikidata": "",
+"osm": "node/2545662298"
+},
+{
+"naam": "novonov",
+"lat": 51.17818,
+"lng": 4.35351,
+"adres": "",
+"website": "https://www.novonov.be/",
+"wikidata": "",
+"osm": "node/2611566447"
+},
+{
+"naam": "Cultuur Centrum Gildhof",
+"lat": 50.99702,
+"lng": 3.3221,
+"adres": "Sint-Michielstraat 9, 8700 Tielt",
+"website": "https://www.gildhof.be/",
+"wikidata": "",
+"osm": "node/2615178372"
+},
+{
+"naam": "Opera Vlaanderen",
+"lat": 51.04953,
+"lng": 3.72191,
+"adres": "Schouwburgstraat 3;5",
+"website": "https://operaballet.be/",
+"wikidata": "Q1881411",
+"osm": "node/2626418258"
+},
+{
+"naam": "Cultureel Centrum Oratoriënhof",
+"lat": 50.8833,
+"lng": 4.69783,
+"adres": "Mechelsestraat 111, 3000 Leuven",
+"website": "",
+"wikidata": "",
+"osm": "node/2955926521"
+},
+{
+"naam": "30CC Minnepoort",
+"lat": 50.88169,
+"lng": 4.69749,
+"adres": "Dirk Boutslaan 62, 3000 Leuven",
+"website": "",
+"wikidata": "Q33100290",
+"osm": "node/2956133982"
+},
+{
+"naam": "Cercle Musical",
+"lat": 49.60349,
+"lng": 5.48236,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3146828103"
+},
+{
+"naam": "Cercle Saint-Joseph",
+"lat": 49.6812,
+"lng": 5.51382,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3174116339"
+},
+{
+"naam": "Théâtre de la Chapelle",
+"lat": 49.80038,
+"lng": 5.46118,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3216835145"
+},
+{
+"naam": "Het Depot",
+"lat": 50.88152,
+"lng": 4.7138,
+"adres": "Martelarenplein 12, 3000 Leuven",
+"website": "https://www.hetdepot.be/",
+"wikidata": "Q15876297",
+"osm": "node/3296683073"
+},
+{
+"naam": "Heists Kamertoneel ( HKT )",
+"lat": 51.07641,
+"lng": 4.71966,
+"adres": "Kattestraat 1, Heist-op-den-Berg",
+"website": "https://www.heistskamertoneel.com/",
+"wikidata": "",
+"osm": "node/3304847413"
+},
+{
+"naam": "Theatre d'Hébronval",
+"lat": 50.25351,
+"lng": 5.81256,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3398929693"
+},
+{
+"naam": "Centre Culturel de Liège - Les Chiroux",
+"lat": 50.63906,
+"lng": 5.5739,
+"adres": "Place des Carmes 8, 4000 Liège",
+"website": "https://www.chiroux.be/",
+"wikidata": "",
+"osm": "node/3408904437"
+},
+{
+"naam": "Toneelkring Het Vierde Oor",
+"lat": 51.14283,
+"lng": 4.87154,
+"adres": "Boerenkrijglaan 51E",
+"website": "https://www.hetvierdeoor.be",
+"wikidata": "",
+"osm": "node/3419883492"
+},
+{
+"naam": "La Bonne Source",
+"lat": 50.48249,
+"lng": 4.55071,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3641215138"
+},
+{
+"naam": "30CC/Schouwburg",
+"lat": 50.87974,
+"lng": 4.70475,
+"adres": "Bondgenotenlaan 21, 3000 Leuven",
+"website": "https://www.30cc.be/nl/locatie/30ccschouwburg",
+"wikidata": "Q17492812",
+"osm": "node/3662767631"
+},
+{
+"naam": "Cultureel Centrum Steytelinck",
+"lat": 51.17059,
+"lng": 4.40334,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/3697620415"
+},
+{
+"naam": "Le Zénith",
+"lat": 50.63933,
+"lng": 5.58294,
+"adres": "Rue Jean d'Outremeuse 15, 4020 Liège",
+"website": "",
+"wikidata": "",
+"osm": "node/4156426209"
+},
+{
+"naam": "Theater Magique",
+"lat": 51.28113,
+"lng": 4.41804,
+"adres": "",
+"website": "https://theatermagique.be/",
+"wikidata": "",
+"osm": "node/4180605747"
+},
+{
+"naam": "Théâtre de La Maladrerie",
+"lat": 50.24885,
+"lng": 4.43495,
+"adres": "",
+"website": "https://theatredelamaladrerie.be/",
+"wikidata": "",
+"osm": "node/4499133642"
+},
+{
+"naam": "La troupe du 104bis",
+"lat": 50.63131,
+"lng": 4.63433,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4556769590"
+},
+{
+"naam": "centre culturel",
+"lat": 50.63928,
+"lng": 5.79395,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/4691672590"
+},
+{
+"naam": "De Nieuwe Vrede",
+"lat": 51.1947,
+"lng": 4.42102,
+"adres": "Vredestraat 18, 2600 Antwerpen",
+"website": "https://denieuwevrede.be",
+"wikidata": "Q33100574",
+"osm": "node/4719379743"
+},
+{
+"naam": "Bats English Theatre",
+"lat": 51.22487,
+"lng": 4.41357,
+"adres": "Paardenmarkt 111, 2000 Antwerpen",
+"website": "https://www.batsantwerp.be",
+"wikidata": "",
+"osm": "node/4729915983"
+},
+{
+"naam": "Theater PEG",
+"lat": 51.22544,
+"lng": 4.42143,
+"adres": "Vliegenstraat 32, 2060 Antwerpen",
+"website": "",
+"wikidata": "",
+"osm": "node/4732866328"
+},
+{
+"naam": "Le moderne",
+"lat": 50.65467,
+"lng": 5.57304,
+"adres": "Rue Sainte-Walburge 1",
+"website": "https://lemoderne.be",
+"wikidata": "",
+"osm": "node/4774264721"
+},
+{
+"naam": "DE Studio",
+"lat": 51.21332,
+"lng": 4.40425,
+"adres": "Maarschalk Gérardstraat 4, 2000",
+"website": "https://www.destudio.com/",
+"wikidata": "Q26972754",
+"osm": "node/4809730099"
+},
+{
+"naam": "Ferme du Biéreau",
+"lat": 50.6659,
+"lng": 4.61761,
+"adres": "Avenue du Jardin Botanique 1348",
+"website": "",
+"wikidata": "",
+"osm": "node/4919145653"
+},
+{
+"naam": "centre culturel de Frameries",
+"lat": 50.39031,
+"lng": 3.88851,
+"adres": "Chemin de l'Etang",
+"website": "",
+"wikidata": "",
+"osm": "node/4934259822"
+},
+{
+"naam": "Maison poème",
+"lat": 50.83251,
+"lng": 4.35237,
+"adres": "",
+"website": "https://maisonpoeme.be/",
+"wikidata": "",
+"osm": "node/5059186221"
+},
+{
+"naam": "Openlucht theater",
+"lat": 50.86855,
+"lng": 4.45108,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5103603421"
+},
+{
+"naam": "Blauwe Zaal",
+"lat": 51.19279,
+"lng": 4.40375,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5111167465"
+},
+{
+"naam": "Centre culturel Bruegel",
+"lat": 50.83691,
+"lng": 4.34714,
+"adres": "",
+"website": "https://ccbruegel.be/",
+"wikidata": "",
+"osm": "node/5214871622"
+},
+{
+"naam": "Handelsbeurs Concertzaal",
+"lat": 51.0496,
+"lng": 3.72322,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5241838274"
+},
+{
+"naam": "Concertzaal",
+"lat": 51.04463,
+"lng": 3.71895,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5241900064"
+},
+{
+"naam": "Théâtre de la Toison d’Or",
+"lat": 50.83681,
+"lng": 4.36198,
+"adres": "",
+"website": "https://www.ttotheatre.com/",
+"wikidata": "Q3527719",
+"osm": "node/5339582848"
+},
+{
+"naam": "Breughelzaal",
+"lat": 51.14104,
+"lng": 5.60039,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5443274764"
+},
+{
+"naam": "Cabaret Mademoiselle",
+"lat": 50.84626,
+"lng": 4.34863,
+"adres": "",
+"website": "https://www.cabaretmademoiselle.be/",
+"wikidata": "",
+"osm": "node/5453709025"
+},
+{
+"naam": "Théâtre de L'L",
+"lat": 50.83662,
+"lng": 4.36804,
+"adres": "",
+"website": "http://www.lirecherche.be/",
+"wikidata": "",
+"osm": "node/5624217522"
+},
+{
+"naam": "Theaterzaal Gildenzaal",
+"lat": 50.90736,
+"lng": 5.41776,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/5805278675"
+},
+{
+"naam": "Kultura",
+"lat": 50.64015,
+"lng": 5.58294,
+"adres": "Rue Roture 13, 4020 Liège",
+"website": "",
+"wikidata": "",
+"osm": "node/5839520502"
+},
+{
+"naam": "Fakkeltheater",
+"lat": 51.21946,
+"lng": 4.39858,
+"adres": "",
+"website": "https://fakkeltheater.be",
+"wikidata": "",
+"osm": "node/6237548283"
+},
+{
+"naam": "Fakkeltheater",
+"lat": 51.22041,
+"lng": 4.39879,
+"adres": "",
+"website": "https://fakkeltheater.be",
+"wikidata": "",
+"osm": "node/6274853392"
+},
+{
+"naam": "Les Tréteaux",
+"lat": 50.7369,
+"lng": 5.69395,
+"adres": "4600 Visé",
+"website": "https://www.les-treteaux.be",
+"wikidata": "",
+"osm": "node/6324920317"
+},
+{
+"naam": "Madame Fortuna",
+"lat": 51.21284,
+"lng": 4.43305,
+"adres": "",
+"website": "https://madamfortuna.be/",
+"wikidata": "",
+"osm": "node/6387315787"
+},
+{
+"naam": "Kings of Comedy Club",
+"lat": 50.81519,
+"lng": 4.39001,
+"adres": "",
+"website": "https://www.kocc.be/",
+"wikidata": "",
+"osm": "node/6415815735"
+},
+{
+"naam": "Le Bosons",
+"lat": 50.81781,
+"lng": 4.38626,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/6418496257"
+},
+{
+"naam": "Comédie Centrale",
+"lat": 50.62794,
+"lng": 5.56473,
+"adres": "Rue du Plan Incliné 87, 4000 Liège",
+"website": "",
+"wikidata": "",
+"osm": "node/6432322780"
+},
+{
+"naam": "Scala",
+"lat": 51.0536,
+"lng": 3.74433,
+"adres": "Dendermondsesteenweg Dendermondsesteenweg 163;165",
+"website": "https://www.scalaplatform.be",
+"wikidata": "Q37940479",
+"osm": "node/6613025599"
+},
+{
+"naam": "Rataplan",
+"lat": 51.21966,
+"lng": 4.4425,
+"adres": "Wijnegemstraat 27, 2140 Antwerpen",
+"website": "https://www.rataplanvzw.be",
+"wikidata": "",
+"osm": "node/6734933779"
+},
+{
+"naam": "Seeftheater",
+"lat": 51.22427,
+"lng": 4.42286,
+"adres": "",
+"website": "http://www.seeftheater.be",
+"wikidata": "",
+"osm": "node/6828645218"
+},
+{
+"naam": "L'Improviste",
+"lat": 50.82474,
+"lng": 4.33194,
+"adres": "",
+"website": "https://www.improviste.be/",
+"wikidata": "",
+"osm": "node/6970225427"
+},
+{
+"naam": "Les Doigts Sots ASBL",
+"lat": 50.71794,
+"lng": 4.69915,
+"adres": "Rue de Royenne 44",
+"website": "https://www.doigtssots.be/",
+"wikidata": "",
+"osm": "node/7009879590"
+},
+{
+"naam": "Theater de WAANzin",
+"lat": 51.068,
+"lng": 3.71691,
+"adres": "",
+"website": "",
+"wikidata": "Q33100329",
+"osm": "node/7055244658"
+},
+{
+"naam": "La Fenêtre",
+"lat": 50.60833,
+"lng": 3.39229,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7111959571"
+},
+{
+"naam": "Studio Alpha",
+"lat": 50.6089,
+"lng": 3.3957,
+"adres": "Rue de L'Athénée 13",
+"website": "",
+"wikidata": "",
+"osm": "node/7117324352"
+},
+{
+"naam": "Elckerlyc",
+"lat": 51.21434,
+"lng": 4.41288,
+"adres": "",
+"website": "https://www.elckerlyc.be",
+"wikidata": "Q33100205",
+"osm": "node/7414968424"
+},
+{
+"naam": "De Krekke",
+"lat": 51.09002,
+"lng": 4.91852,
+"adres": "Sint-Lambertusstraat 29, 2260 Westerlo",
+"website": "https://www.kunstengeest.be",
+"wikidata": "",
+"osm": "node/7501007950"
+},
+{
+"naam": "Cultuurcentrum",
+"lat": 51.0288,
+"lng": 4.47678,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/7630223991"
+},
+{
+"naam": "Auditorium Jacques Brel",
+"lat": 50.81511,
+"lng": 4.29747,
+"adres": "",
+"website": "https://auditoriumjbrel.ceria.brussels/",
+"wikidata": "Q131213489",
+"osm": "node/7960001413"
+},
+{
+"naam": "Capitole",
+"lat": 51.04811,
+"lng": 3.73214,
+"adres": "",
+"website": "https://www.capitole-gent.be/",
+"wikidata": "Q37940441",
+"osm": "node/7986803468"
+},
+{
+"naam": "Felix Sohie",
+"lat": 50.76833,
+"lng": 4.47354,
+"adres": "",
+"website": "https://www.felixsohie.be/",
+"wikidata": "",
+"osm": "node/8018582178"
+},
+{
+"naam": "Toneelploeg Mensen Van Millegem",
+"lat": 51.1874,
+"lng": 5.07847,
+"adres": "St.-Odradastraat",
+"website": "https://toneelmillegem.be",
+"wikidata": "",
+"osm": "node/8495032264"
+},
+{
+"naam": "Cie des Nouveaux Disparus",
+"lat": 50.85014,
+"lng": 4.37651,
+"adres": "",
+"website": "https://www.lesnouveauxdisparus.be",
+"wikidata": "",
+"osm": "node/8564949295"
+},
+{
+"naam": "Théâtre du Copion",
+"lat": 50.46628,
+"lng": 3.81466,
+"adres": "Rue Olivier Lhoir 8, 7333 Tertre",
+"website": "https://www.theatreducopion.be/",
+"wikidata": "",
+"osm": "node/8883593993"
+},
+{
+"naam": "Théâtre Royal du Peruchet - Koninklijk Peruchettheater",
+"lat": 50.80189,
+"lng": 4.39259,
+"adres": "",
+"website": "https://theatreperuchet.be",
+"wikidata": "",
+"osm": "node/9029944000"
+},
+{
+"naam": "Espace Cadol",
+"lat": 50.85961,
+"lng": 4.33209,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9245654067"
+},
+{
+"naam": "Théâtre royal des Forges, association sans but lucratif",
+"lat": 49.72295,
+"lng": 5.6185,
+"adres": "Rue Abraham Gilson 2, 6723 Habay-la-Vieille",
+"website": "",
+"wikidata": "",
+"osm": "node/9312174967"
+},
+{
+"naam": "Amfitheater",
+"lat": 50.86828,
+"lng": 4.68866,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/9769378079"
+},
+{
+"naam": "Het Witte Paard",
+"lat": 51.31549,
+"lng": 3.12795,
+"adres": "",
+"website": "https://www.witte-paard.be/",
+"wikidata": "",
+"osm": "node/9809155247"
+},
+{
+"naam": "Le petit chapeau rond rouge",
+"lat": 50.83408,
+"lng": 4.40832,
+"adres": "",
+"website": "https://lepetitchapeaurondrouge.be/",
+"wikidata": "",
+"osm": "node/10072910662"
+},
+{
+"naam": "Novum",
+"lat": 50.83384,
+"lng": 4.40745,
+"adres": "",
+"website": "https://www.novum.brussels/",
+"wikidata": "",
+"osm": "node/10074058456"
+},
+{
+"naam": "Théâtre de la vie",
+"lat": 50.85418,
+"lng": 4.3695,
+"adres": "",
+"website": "https://www.theatredelavie.be",
+"wikidata": "",
+"osm": "node/10128807040"
+},
+{
+"naam": "Krakeel",
+"lat": 51.01975,
+"lng": 3.76231,
+"adres": "",
+"website": "https://www.krakeel.be/",
+"wikidata": "Q33100147",
+"osm": "node/10167536773"
+},
+{
+"naam": "Cactus Club",
+"lat": 51.19658,
+"lng": 3.22574,
+"adres": "Bargeweg 10, 8000 Brugge",
+"website": "https://www.cactusmusic.be/",
+"wikidata": "",
+"osm": "node/10272712487"
+},
+{
+"naam": "Kalleke Step",
+"lat": 51.04355,
+"lng": 4.10639,
+"adres": "",
+"website": "https://www.kallekestep.be/",
+"wikidata": "",
+"osm": "node/10291082203"
+},
+{
+"naam": "Schouwburg Stadhuis",
+"lat": 50.96532,
+"lng": 5.49474,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10293012203"
+},
+{
+"naam": "Jazz Station",
+"lat": 50.85071,
+"lng": 4.3808,
+"adres": "",
+"website": "https://jazzstation.be/",
+"wikidata": "Q28546669",
+"osm": "node/10312932744"
+},
+{
+"naam": "Le Baixu",
+"lat": 50.86395,
+"lng": 4.34675,
+"adres": "",
+"website": "https://www.lebaixu.be",
+"wikidata": "Q117800514",
+"osm": "node/10564137707"
+},
+{
+"naam": "Salle Mathieu de Geer",
+"lat": 50.35254,
+"lng": 5.49283,
+"adres": "Parc de Julienas 2",
+"website": "https://ccdurbuy.be/",
+"wikidata": "",
+"osm": "node/10687933518"
+},
+{
+"naam": "Le Petit Théâtre de la Ruelle",
+"lat": 50.43097,
+"lng": 4.44761,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/10768242548"
+},
+{
+"naam": "Eden",
+"lat": 50.41088,
+"lng": 4.44114,
+"adres": "Boulevard Jacques Bertrand 1, 6000 Charleroi",
+"website": "https://www.eden-charleroi.be/",
+"wikidata": "Q31431808",
+"osm": "node/10852772286"
+},
+{
+"naam": "Théâtre de l'Étuve",
+"lat": 50.64189,
+"lng": 5.57466,
+"adres": "Rue de l'Etuve 12, 4000 Liège",
+"website": "https://www.theatre-etuve.be/",
+"wikidata": "",
+"osm": "node/10864242756"
+},
+{
+"naam": "Comédie en île",
+"lat": 50.63802,
+"lng": 5.58101,
+"adres": "Rue Méan 11, 4020 Liège",
+"website": "https://comedieenile.be/",
+"wikidata": "",
+"osm": "node/10864277869"
+},
+{
+"naam": "Théâtre Universitaire Royal de Liège",
+"lat": 50.64007,
+"lng": 5.57644,
+"adres": "Quai Roosevelt 1b, 4000 Liège",
+"website": "https://turlg.be/",
+"wikidata": "",
+"osm": "node/10873979651"
+},
+{
+"naam": "Au B'izou",
+"lat": 50.82606,
+"lng": 4.29787,
+"adres": "",
+"website": "https://www.aubizou.be/",
+"wikidata": "Q18610755",
+"osm": "node/10938904902"
+},
+{
+"naam": "Quartier Théâtre Houdeng",
+"lat": 50.48871,
+"lng": 4.16081,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11082010745"
+},
+{
+"naam": "Theater Bofland",
+"lat": 50.9361,
+"lng": 5.34008,
+"adres": "3500",
+"website": "http://bofland.weebly.com",
+"wikidata": "",
+"osm": "node/11096830305"
+},
+{
+"naam": "Théâtre Royal de Toone - Koninklijk Poppentheater Toone",
+"lat": 50.84771,
+"lng": 4.35372,
+"adres": "",
+"website": "http://www.toone.be",
+"wikidata": "Q1903553",
+"osm": "node/11123876657"
+},
+{
+"naam": "Initiatives Théâtre Ados Créations",
+"lat": 50.47426,
+"lng": 4.23729,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/11163066035"
+},
+{
+"naam": "Théâtre Royal les Cœurs de Bois",
+"lat": 50.87685,
+"lng": 4.35892,
+"adres": "",
+"website": "https://www.lescoeursdebois.be/",
+"wikidata": "Q115933618",
+"osm": "node/11194523258"
+},
+{
+"naam": "Feestzaal VTI Aalst",
+"lat": 50.94095,
+"lng": 4.02918,
+"adres": "Vakschoolstraat 41, Aalst",
+"website": "https://www.vtiaalst.be",
+"wikidata": "",
+"osm": "node/11211745310"
+},
+{
+"naam": "Coco Grill",
+"lat": 50.50185,
+"lng": 4.71234,
+"adres": "",
+"website": "http://www.cocogrill.be/",
+"wikidata": "",
+"osm": "node/11215795833"
+},
+{
+"naam": "Théatre Blocry",
+"lat": 50.67017,
+"lng": 4.60448,
+"adres": "Place de l'Hocaille 6",
+"website": "https://levilar.be",
+"wikidata": "",
+"osm": "node/11241316017"
+},
+{
+"naam": "Muziekclub 't Ey",
+"lat": 51.14617,
+"lng": 4.08348,
+"adres": "Koutermolenstraat 6B, 9111 Belsele",
+"website": "",
+"wikidata": "",
+"osm": "node/11276784255"
+},
+{
+"naam": "De Nieuwe Zaal - Nieuwstedelijk",
+"lat": 50.94022,
+"lng": 5.35802,
+"adres": "",
+"website": "https://www.denieuwezaal.be/",
+"wikidata": "",
+"osm": "node/11311416540"
+},
+{
+"naam": "De Spieghel",
+"lat": 51.04549,
+"lng": 4.10574,
+"adres": "Grootzand 89",
+"website": "",
+"wikidata": "",
+"osm": "node/11404284042"
+},
+{
+"naam": "La Plume Persée",
+"lat": 50.83386,
+"lng": 4.36981,
+"adres": "",
+"website": "https://www.plumepersee.com",
+"wikidata": "",
+"osm": "node/11407887787"
+},
+{
+"naam": "Théâtre de Joli-Bois",
+"lat": 50.82924,
+"lng": 4.45993,
+"adres": "",
+"website": "https://centrejolibois.be/salle-theatre/",
+"wikidata": "",
+"osm": "node/11472873335"
+},
+{
+"naam": "Théâtre de la Couverture Chauffante",
+"lat": 50.62217,
+"lng": 5.56866,
+"adres": "Rue Mandeville 56, 4000 Liège",
+"website": "https://theatredelacouverturechauffante.be",
+"wikidata": "",
+"osm": "node/11681637071"
+},
+{
+"naam": "Jardin Musical",
+"lat": 50.85255,
+"lng": 4.3469,
+"adres": "",
+"website": "https://www.jardinmusical.org/",
+"wikidata": "",
+"osm": "node/11699993943"
+},
+{
+"naam": "Hendrix Studios",
+"lat": 50.93717,
+"lng": 5.31304,
+"adres": "",
+"website": "https://www.hendrix-studios.com",
+"wikidata": "",
+"osm": "node/11775760398"
+},
+{
+"naam": "Studio",
+"lat": 51.18712,
+"lng": 4.36633,
+"adres": "",
+"website": "https://blikfabriek.be/home-2/ruimte/ruimte-foyer/",
+"wikidata": "",
+"osm": "node/12051652055"
+},
+{
+"naam": "Poppentheater Pedrolino",
+"lat": 51.06683,
+"lng": 3.77472,
+"adres": "Heiveldstraat 350, 9040 Sint-Amandsberg",
+"website": "https://www.pierke.be/",
+"wikidata": "",
+"osm": "node/12094157589"
+},
+{
+"naam": "Zirk",
+"lat": 50.82736,
+"lng": 4.3709,
+"adres": "",
+"website": "https://zirktheatre.be",
+"wikidata": "",
+"osm": "node/12195370296"
+},
+{
+"naam": "Salle Elisabeth - Elizabethzaal",
+"lat": 50.83984,
+"lng": 4.35068,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12251191735"
+},
+{
+"naam": "Hubertustheater",
+"lat": 51.22643,
+"lng": 5.43646,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/12365935550"
+},
+{
+"naam": "Amai Comedy Club",
+"lat": 51.05623,
+"lng": 3.717,
+"adres": "",
+"website": "https://amaicomedyclub.com/",
+"wikidata": "",
+"osm": "node/12520906243"
+},
+{
+"naam": "Theater Malpertuis",
+"lat": 50.9934,
+"lng": 3.32635,
+"adres": "",
+"website": "https://www.malpertuis.be/",
+"wikidata": "",
+"osm": "node/12644138272"
+},
+{
+"naam": "De Moedertaal",
+"lat": 51.01886,
+"lng": 4.47057,
+"adres": "",
+"website": "https://www.demoedertaal.be/",
+"wikidata": "",
+"osm": "node/12735325901"
+},
+{
+"naam": "Auditoire en plein air",
+"lat": 50.56489,
+"lng": 4.69838,
+"adres": "",
+"website": "https://www.gembloux.uliege.be/cms/c_10457289/fr/jardin-de-pluie-une-structure-fonctionnelle-et-des-cours-en-plein-air-des-le-printemps-2023",
+"wikidata": "",
+"osm": "node/12759258131"
+},
+{
+"naam": "Foxy Herentals",
+"lat": 51.17629,
+"lng": 4.83602,
+"adres": "Grote Markt 13, 2200 Herentals",
+"website": "",
+"wikidata": "",
+"osm": "node/12787768248"
+},
+{
+"naam": "Noordteater",
+"lat": 51.22032,
+"lng": 4.40577,
+"adres": "",
+"website": "https://www.noordteater.be/",
+"wikidata": "",
+"osm": "node/12914216907"
+},
+{
+"naam": "La Madeleine",
+"lat": 50.84482,
+"lng": 4.35457,
+"adres": "",
+"website": "https://www.la-madeleine.be/",
+"wikidata": "Q30239174",
+"osm": "node/13094240808"
+},
+{
+"naam": "L'Impromptu théâtre",
+"lat": 50.41215,
+"lng": 4.43992,
+"adres": "Avenue de l'Europe 68, 6000",
+"website": "https://www.derisoir.com/limpromptu-th%C3%A9%C3%A2tre",
+"wikidata": "",
+"osm": "node/13100979101"
+},
+{
+"naam": "Cabaret Velvet House",
+"lat": 50.64215,
+"lng": 5.56877,
+"adres": "Rue Saint-Jean-en-Île 3, 4000",
+"website": "https://cabaretvelvethouse.com/",
+"wikidata": "",
+"osm": "node/13195862301"
+},
+{
+"naam": "Concertzaal De Kreun",
+"lat": 50.82493,
+"lng": 3.26172,
+"adres": "Conservatoriumplein 1, 8500 Kortrijk",
+"website": "https://www.dekreun.be/",
+"wikidata": "",
+"osm": "node/13206500970"
+},
+{
+"naam": "Kerktheater",
+"lat": 51.36528,
+"lng": 4.45903,
+"adres": "Sint-Jozeflaan 4, 2920",
+"website": "",
+"wikidata": "",
+"osm": "node/13274525507"
+},
+{
+"naam": "Stadsschouwburg",
+"lat": 51.02911,
+"lng": 4.48573,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13398725113"
+},
+{
+"naam": "Vaarttheater",
+"lat": 51.25699,
+"lng": 4.5109,
+"adres": "Heikantstraat 150, 2900",
+"website": "http://vaarttheater.be",
+"wikidata": "",
+"osm": "node/13431764801"
+},
+{
+"naam": "Théâtre des Cigognes ASBL",
+"lat": 49.70334,
+"lng": 5.68173,
+"adres": "Rue Saint-Amand, 6720 Hachy",
+"website": "",
+"wikidata": "",
+"osm": "node/13440271287"
+},
+{
+"naam": "Comedy Ket",
+"lat": 50.84714,
+"lng": 4.3471,
+"adres": "",
+"website": "https://www.comedyket.be/",
+"wikidata": "",
+"osm": "node/13446663192"
+},
+{
+"naam": "Belgica BIS",
+"lat": 51.03158,
+"lng": 4.09159,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/13619138868"
+},
+{
+"naam": "Théâtre CreaNova",
+"lat": 50.8299,
+"lng": 4.34917,
+"adres": "",
+"website": "https://www.theatrecreanova.be/",
+"wikidata": "",
+"osm": "node/13665442995"
+},
+{
+"naam": "Le Fou Rire",
+"lat": 50.80976,
+"lng": 4.39171,
+"adres": "",
+"website": "https://www.fourire.be/",
+"wikidata": "",
+"osm": "node/13694161161"
+},
+{
+"naam": "Théâtre des Rues",
+"lat": 50.4391,
+"lng": 3.91643,
+"adres": "Rue du Cerisier 20, 7033 Cuesmes",
+"website": "https://theatredesrues.be",
+"wikidata": "",
+"osm": "node/13914914885"
+},
+{
+"naam": "Théâtre du Lointain",
+"lat": 50.74351,
+"lng": 3.21221,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "node/14170732149"
+},
+{
+"naam": "TheaterPACT",
+"lat": 50.92781,
+"lng": 4.05007,
+"adres": "EREMBODEGEMSTRAAT 31 A, 9300 AALST",
+"website": "https://theaterpact.be/",
+"wikidata": "",
+"osm": "node/14191166400"
+},
+{
+"naam": "Fridge Comedy Club",
+"lat": 50.8371,
+"lng": 4.3422,
+"adres": "",
+"website": "https://lefridgebruxelles.be/",
+"wikidata": "",
+"osm": "node/14201676419"
+},
+{
+"naam": "Auditorium 61",
+"lat": 51.05044,
+"lng": 3.71937,
+"adres": "Onderbergen 61",
+"website": "",
+"wikidata": "",
+"osm": "node/14252173669"
+},
+{
+"naam": "Magic-Land Théâtre",
+"lat": 50.86294,
+"lng": 4.36435,
+"adres": "Rue d'Hoogvorst - d'Hoogvorststraat 14",
+"website": "https://www.magicland-theatre.com/",
+"wikidata": "Q3276884",
+"osm": "way/228257613"
+},
+{
+"naam": "Théâtre du Ratinet",
+"lat": 50.80387,
+"lng": 4.34788,
+"adres": "",
+"website": "https://www.theatreduratinet.be/",
+"wikidata": "",
+"osm": "node/14482503301"
+},
+{
+"naam": "Théatre Royal de la Monnaie - Koninklijke Muntschouwburg",
+"lat": 50.84972,
+"lng": 4.35398,
+"adres": "",
+"website": "https://www.lamonnaiedemunt.be/",
+"wikidata": "Q551479",
+"osm": "way/21758211"
+},
+{
+"naam": "Théâtre Royal du Parc - Koninklijke Parktheater",
+"lat": 50.84577,
+"lng": 4.3655,
+"adres": "",
+"website": "",
+"wikidata": "Q3527925",
+"osm": "way/23216348"
+},
+{
+"naam": "Schouwburg Luchtbal",
+"lat": 51.2484,
+"lng": 4.42331,
+"adres": "Columbiastraat 8A",
+"website": "",
+"wikidata": "Q33100223",
+"osm": "way/23374043"
+},
+{
+"naam": "CC Ter Vesten",
+"lat": 51.21325,
+"lng": 4.26269,
+"adres": "",
+"website": "",
+"wikidata": "Q33100550",
+"osm": "way/23993076"
+},
+{
+"naam": "Atelier-Théatre Jean Villar",
+"lat": 50.66866,
+"lng": 4.61367,
+"adres": "Rue du Sablon 9",
+"website": "",
+"wikidata": "",
+"osm": "way/24691179"
+},
+{
+"naam": "Bourlaschouwburg",
+"lat": 51.21598,
+"lng": 4.40722,
+"adres": "Komedieplaats 18",
+"website": "https://www.bourlaschouwburg.nu",
+"wikidata": "Q2154112",
+"osm": "way/25047062"
+},
+{
+"naam": "Mark Liebrecht Schouwburg",
+"lat": 51.17116,
+"lng": 4.44707,
+"adres": "Heilig-Kruisstraat 16,16B",
+"website": "",
+"wikidata": "",
+"osm": "way/26319190"
+},
+{
+"naam": "Théâtre Varia - Petite Salle",
+"lat": 50.83305,
+"lng": 4.37862,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/31021860"
+},
+{
+"naam": "Théâtre Royal de Namur",
+"lat": 50.4643,
+"lng": 4.86803,
+"adres": "Place du Théâtre 2, 5000 Namur",
+"website": "https://www.theatredenamur.be/",
+"wikidata": "Q24929435",
+"osm": "way/33040241"
+},
+{
+"naam": "Stadsschouwburg Antwerpen",
+"lat": 51.21599,
+"lng": 4.40983,
+"adres": "Theaterplein 1, 2000 Antwerpen",
+"website": "https://www.stadsschouwburg-antwerpen.be",
+"wikidata": "Q2031814",
+"osm": "way/33181245"
+},
+{
+"naam": "Théâtre de Poche",
+"lat": 50.8124,
+"lng": 4.37117,
+"adres": "",
+"website": "https://www.poche.be/",
+"wikidata": "Q3527641",
+"osm": "way/36506493"
+},
+{
+"naam": "Théatre Royal",
+"lat": 50.45529,
+"lng": 3.95225,
+"adres": "Grand-Place 1, 7000 Mons",
+"website": "https://theatreroyalmons.be/",
+"wikidata": "Q3527921",
+"osm": "way/37248115"
+},
+{
+"naam": "Vlaamse Opera",
+"lat": 51.21864,
+"lng": 4.41629,
+"adres": "Frankrijklei 3, 2000 Antwerpen",
+"website": "",
+"wikidata": "Q3282616",
+"osm": "way/40101547"
+},
+{
+"naam": "Centrum De Calidris",
+"lat": 51.16411,
+"lng": 2.76235,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/42413671"
+},
+{
+"naam": "Trixxo Theater Hasselt",
+"lat": 50.93367,
+"lng": 5.36484,
+"adres": "Gouverneur Verwilghensingel 70, 8500 Hasselt",
+"website": "https://www.trixxo-theater.be",
+"wikidata": "Q1963762",
+"osm": "way/43653492"
+},
+{
+"naam": "Opéra Royal de Wallonie",
+"lat": 50.64336,
+"lng": 5.5704,
+"adres": "Place de l'Opéra, 4000 Liège",
+"website": "https://www.operaliege.be/",
+"wikidata": "Q64649",
+"osm": "way/55801871"
+},
+{
+"naam": "Theatergebouw Dommelhof",
+"lat": 51.23085,
+"lng": 5.42238,
+"adres": "Toekomstlaan 5B, 3910",
+"website": "",
+"wikidata": "",
+"osm": "way/62000827"
+},
+{
+"naam": "Amphithéâtre",
+"lat": 50.69637,
+"lng": 4.58763,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/71448222"
+},
+{
+"naam": "Stadsschouwburg Leuven",
+"lat": 50.87981,
+"lng": 4.70474,
+"adres": "Bondgenotenlaan 21, 3000 Leuven",
+"website": "",
+"wikidata": "Q17492812",
+"osm": "way/81522741"
+},
+{
+"naam": "Théâtre la Montagne Magique",
+"lat": 50.8518,
+"lng": 4.36018,
+"adres": "",
+"website": "https://lamontagnemagique.be/",
+"wikidata": "Q42416436",
+"osm": "way/87506300"
+},
+{
+"naam": "Cultuurcentrum De Grote Post",
+"lat": 51.22991,
+"lng": 2.91576,
+"adres": "Hendrik Serruyslaan 18A, 8400 Oostende",
+"website": "https://www.degrotepost.be",
+"wikidata": "Q15880892",
+"osm": "way/88522489"
+},
+{
+"naam": "Concertgebouw",
+"lat": 51.204,
+"lng": 3.21826,
+"adres": "'t Zand 34, 8000 Brugge",
+"website": "",
+"wikidata": "Q1867854",
+"osm": "way/92039703"
+},
+{
+"naam": "Stadsschouwburg",
+"lat": 51.21055,
+"lng": 3.22368,
+"adres": "Vlamingstraat 29",
+"website": "",
+"wikidata": "Q2090920",
+"osm": "way/93386780"
+},
+{
+"naam": "De Leest",
+"lat": 50.91271,
+"lng": 3.20474,
+"adres": "Sint-Jorisstraat 62, 8870 Izegem",
+"website": "",
+"wikidata": "Q33100382",
+"osm": "way/96861539"
+},
+{
+"naam": "Théâtre Communal",
+"lat": 50.29951,
+"lng": 5.09949,
+"adres": "",
+"website": "https://centreculturel.ciney.be/index.php?page=tout-le-programme",
+"wikidata": "",
+"osm": "way/102198980"
+},
+{
+"naam": "Théâtre le Varia",
+"lat": 50.83495,
+"lng": 4.37855,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/104994690"
+},
+{
+"naam": "Théâtre du Moulin",
+"lat": 50.49471,
+"lng": 4.02013,
+"adres": "Rue de la Filature 37, 7034 Saint-Denis",
+"website": "http://www.moulindesaintdenis.be/",
+"wikidata": "",
+"osm": "way/109797347"
+},
+{
+"naam": "Margin Halle",
+"lat": 50.45548,
+"lng": 3.95948,
+"adres": "Rue des Arbalestriers 8, 7000 Mons",
+"website": "",
+"wikidata": "",
+"osm": "way/110466933"
+},
+{
+"naam": "Espace des Possibles",
+"lat": 50.456,
+"lng": 3.95957,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/110466942"
+},
+{
+"naam": "Salle des Arbalestriers",
+"lat": 50.45556,
+"lng": 3.95987,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/110466943"
+},
+{
+"naam": "Théâtre de Verdure - Groentheater",
+"lat": 50.89457,
+"lng": 4.34416,
+"adres": "",
+"website": "",
+"wikidata": "Q118762359",
+"osm": "way/112357493"
+},
+{
+"naam": "Ancienne Belgique",
+"lat": 50.84711,
+"lng": 4.34932,
+"adres": "",
+"website": "https://www.abconcerts.be/",
+"wikidata": "Q1973948",
+"osm": "way/115117027"
+},
+{
+"naam": "De Kuub",
+"lat": 51.32509,
+"lng": 4.94345,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/116448088"
+},
+{
+"naam": "Théâtre Royal du Parc - Koninklijke Parktheater",
+"lat": 50.84577,
+"lng": 4.3655,
+"adres": "",
+"website": "",
+"wikidata": "Q3527925",
+"osm": "way/23216348"
+},
+{
+"naam": "OC Kleine Beer",
+"lat": 51.14065,
+"lng": 3.33272,
+"adres": "Camiel Marichalstraat 5",
+"website": "",
+"wikidata": "",
+"osm": "way/124553564"
+},
+{
+"naam": "Théâtre Les Tanneurs",
+"lat": 50.83933,
+"lng": 4.34539,
+"adres": "",
+"website": "https://lestanneurs.be/",
+"wikidata": "Q3235700",
+"osm": "way/126631049"
+},
+{
+"naam": "Maison de la Culture",
+"lat": 49.67958,
+"lng": 5.80141,
+"adres": "Parc des Expositions 1, 6700 Arlon",
+"website": "https://www.maison-culture-arlon.be/",
+"wikidata": "",
+"osm": "way/128639702"
+},
+{
+"naam": "Espace Lumen",
+"lat": 50.82685,
+"lng": 4.37545,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/132723550"
+},
+{
+"naam": "Théâtre Marni",
+"lat": 50.82876,
+"lng": 4.37125,
+"adres": "",
+"website": "https://www.theatremarni.com/",
+"wikidata": "Q3224323",
+"osm": "way/137839626"
+},
+{
+"naam": "Stadsschouwburg",
+"lat": 51.13186,
+"lng": 4.57238,
+"adres": "Vredebergstraat 12",
+"website": "",
+"wikidata": "",
+"osm": "way/140282210"
+},
+{
+"naam": "Centre culturel de Soignies",
+"lat": 50.57841,
+"lng": 4.0695,
+"adres": "Place Van Zeeland 31",
+"website": "https://centreculturelsoignies.be/",
+"wikidata": "",
+"osm": "way/148882248"
+},
+{
+"naam": "Centre culturel René Delbrouck",
+"lat": 50.59975,
+"lng": 5.53378,
+"adres": "Rue René Delbrouck 40, 4102 Ougrée",
+"website": "",
+"wikidata": "",
+"osm": "way/151285014"
+},
+{
+"naam": "Le Trianon",
+"lat": 50.64022,
+"lng": 5.58137,
+"adres": "Rue Surlet 20, 4020 Liège",
+"website": "https://www.theatretrianon.be/",
+"wikidata": "",
+"osm": "way/155148268"
+},
+{
+"naam": "Théâtre Mercelis - Mercelistheater",
+"lat": 50.83268,
+"lng": 4.36528,
+"adres": "",
+"website": "",
+"wikidata": "Q3527511",
+"osm": "way/158659287"
+},
+{
+"naam": "La Valette",
+"lat": 50.64909,
+"lng": 4.26395,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/168650568"
+},
+{
+"naam": "Le Théâtre à Denis",
+"lat": 50.64783,
+"lng": 5.55309,
+"adres": "Rue Sainte-Marguerite 302, 4000 Liège",
+"website": "https://tchantches.com/",
+"wikidata": "",
+"osm": "way/176885423"
+},
+{
+"naam": "CC Achterolmen",
+"lat": 51.10012,
+"lng": 5.78871,
+"adres": "Van Eycklaan 72, 3680 Maaseik",
+"website": "",
+"wikidata": "Q33100518",
+"osm": "way/183349483"
+},
+{
+"naam": "CC Belgica",
+"lat": 51.03196,
+"lng": 4.09752,
+"adres": "Kerkstraat 24;26, 9200",
+"website": "https://www.ccbelgica.be/",
+"wikidata": "Q33100249",
+"osm": "way/186632877"
+},
+{
+"naam": "Théatre de Liège",
+"lat": 50.64074,
+"lng": 5.57481,
+"adres": "Place du Vingt Août 16, 4000 Liège",
+"website": "https://theatredeliege.be/",
+"wikidata": "",
+"osm": "way/188445269"
+},
+{
+"naam": "Le Trocadero",
+"lat": 50.64228,
+"lng": 5.57184,
+"adres": "Rue Lulay des Fèbvres 6A, 4000 Liège",
+"website": "",
+"wikidata": "",
+"osm": "way/190583673"
+},
+{
+"naam": "Aleydis",
+"lat": 50.98855,
+"lng": 4.8399,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/191575677"
+},
+{
+"naam": "Aleydistheater",
+"lat": 50.98854,
+"lng": 4.83913,
+"adres": "Elisabethlaan 103C, 3200 Aarschot",
+"website": "",
+"wikidata": "Q33100161",
+"osm": "way/191575832"
+},
+{
+"naam": "Theater Stap",
+"lat": 51.32655,
+"lng": 4.92579,
+"adres": "Brugstraat 55",
+"website": "",
+"wikidata": "Q33100483",
+"osm": "way/196560545"
+},
+{
+"naam": "Studio M",
+"lat": 51.00017,
+"lng": 3.78428,
+"adres": "Molenweg 10",
+"website": "",
+"wikidata": "",
+"osm": "way/198038889"
+},
+{
+"naam": "Cercle wallon de Couillet",
+"lat": 50.39161,
+"lng": 4.46791,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/199100942"
+},
+{
+"naam": "De Kluize",
+"lat": 50.94159,
+"lng": 3.79359,
+"adres": "Sportstraat 3",
+"website": "https://gcdekluize.be/",
+"wikidata": "Q33100325",
+"osm": "way/199790177"
+},
+{
+"naam": "Cultureel Centrum",
+"lat": 50.9259,
+"lng": 5.34648,
+"adres": "",
+"website": "https://www.ccha.be/",
+"wikidata": "Q33100344",
+"osm": "relation/2124677"
+},
+{
+"naam": "Salle Philharmonique de Liège",
+"lat": 50.63521,
+"lng": 5.57066,
+"adres": "Boulevard Piercot 25-29, 4000 Liège",
+"website": "",
+"wikidata": "Q3469939",
+"osm": "way/207629478"
+},
+{
+"naam": "Openluchttheater Klappoel",
+"lat": 50.80217,
+"lng": 5.34315,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/217618110"
+},
+{
+"naam": "Studio 100 Theater",
+"lat": 51.08195,
+"lng": 2.6006,
+"adres": "",
+"website": "",
+"wikidata": "Q16508659",
+"osm": "way/219830726"
+},
+{
+"naam": "Gemeentelijke cultuurzaal Sanderus",
+"lat": 50.89685,
+"lng": 4.11129,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/222183513"
+},
+{
+"naam": "Cirque Royal - Koninklijk Circus",
+"lat": 50.84884,
+"lng": 4.36599,
+"adres": "",
+"website": "https://www.koninklijk-circus-brussel.be/",
+"wikidata": "Q2870444",
+"osm": "way/225176615"
+},
+{
+"naam": "Le 140",
+"lat": 50.85201,
+"lng": 4.39605,
+"adres": "",
+"website": "https://www.le140.be",
+"wikidata": "Q3527415",
+"osm": "way/227046739"
+},
+{
+"naam": "Théâtre de la Balsamine",
+"lat": 50.85197,
+"lng": 4.38932,
+"adres": "",
+"website": "https://www.balsamine.be",
+"wikidata": "Q3527630",
+"osm": "way/227192122"
+},
+{
+"naam": "Centre culturel de Schaerbeek",
+"lat": 50.86365,
+"lng": 4.37184,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/227946612"
+},
+{
+"naam": "Studio",
+"lat": 50.43292,
+"lng": 4.75983,
+"adres": "",
+"website": "https://www.centreculturelfloreffe.be",
+"wikidata": "",
+"osm": "way/227958571"
+},
+{
+"naam": "Kiosque - Kiosk",
+"lat": 50.86179,
+"lng": 4.38402,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/229248436"
+},
+{
+"naam": "CultuurCentrum 't Schaliken",
+"lat": 51.17723,
+"lng": 4.83538,
+"adres": "Grote Markt 33-35",
+"website": "",
+"wikidata": "",
+"osm": "way/233448644"
+},
+{
+"naam": "Théâtre Le Public",
+"lat": 50.85127,
+"lng": 4.37696,
+"adres": "",
+"website": "https://theatrelepublic.be/",
+"wikidata": "Q3527500",
+"osm": "way/239891233"
+},
+{
+"naam": "Boxtalino",
+"lat": 51.08711,
+"lng": 4.37767,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/240491984"
+},
+{
+"naam": "BRONKS",
+"lat": 50.85307,
+"lng": 4.34632,
+"adres": "",
+"website": "https://www.bronks.be/",
+"wikidata": "Q33100437",
+"osm": "way/244497394"
+},
+{
+"naam": "Beursschouwburg",
+"lat": 50.84852,
+"lng": 4.34812,
+"adres": "",
+"website": "https://www.beursschouwburg.be",
+"wikidata": "Q1854756",
+"osm": "way/244955711"
+},
+{
+"naam": "La Bodega",
+"lat": 50.84822,
+"lng": 4.32797,
+"adres": "",
+"website": "http://www.la-bodega.be",
+"wikidata": "",
+"osm": "way/246307748"
+},
+{
+"naam": "Théâtre Al Botroûle",
+"lat": 50.64587,
+"lng": 5.56566,
+"adres": "Rue Hocheporte 3, 4000 Liège",
+"website": "",
+"wikidata": "",
+"osm": "way/247013096"
+},
+{
+"naam": "Casino Modern",
+"lat": 50.99755,
+"lng": 5.52815,
+"adres": "André Dumontlaan 2, 3600 Genk",
+"website": "",
+"wikidata": "",
+"osm": "way/254079384"
+},
+{
+"naam": "Théâtre National Wallonie-Bruxelles",
+"lat": 50.85484,
+"lng": 4.35507,
+"adres": "",
+"website": "https://www.theatrenational.be/",
+"wikidata": "Q3527882",
+"osm": "way/256394182"
+},
+{
+"naam": "Théâtre de la Cave",
+"lat": 50.52611,
+"lng": 5.60676,
+"adres": "Betgné 43",
+"website": "https://www.theatredelacave.be",
+"wikidata": "",
+"osm": "way/261912470"
+},
+{
+"naam": "La Fabrique de Théatre",
+"lat": 50.40975,
+"lng": 3.87707,
+"adres": "Rue de l'Industrie 128",
+"website": "https://www.lafabrique.be/",
+"wikidata": "",
+"osm": "way/263617393"
+},
+{
+"naam": "Théatre de Verdure",
+"lat": 50.45601,
+"lng": 4.85631,
+"adres": "",
+"website": "",
+"wikidata": "Q3527729",
+"osm": "way/277462895"
+},
+{
+"naam": "Colisee",
+"lat": 51.3153,
+"lng": 3.12867,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/287712686"
+},
+{
+"naam": "Casino Koksijde",
+"lat": 51.11841,
+"lng": 2.63341,
+"adres": "Casinoplein 11, 8670 Koksijde",
+"website": "",
+"wikidata": "Q1888658",
+"osm": "way/295156090"
+},
+{
+"naam": "Koninklijke Vlaamse Schouwburg",
+"lat": 50.85517,
+"lng": 4.35146,
+"adres": "",
+"website": "https://www.kvs.be/",
+"wikidata": "Q1950513",
+"osm": "relation/15487788"
+},
+{
+"naam": "La Templerie des Hiboux",
+"lat": 50.48343,
+"lng": 4.74628,
+"adres": "Rue Sainte-Wivinne 8, 5020 Temploux",
+"website": "",
+"wikidata": "",
+"osm": "way/298217112"
+},
+{
+"naam": "De Dijk",
+"lat": 51.22888,
+"lng": 3.20489,
+"adres": "",
+"website": "",
+"wikidata": "Q33100277",
+"osm": "way/303031521"
+},
+{
+"naam": "C-Mine",
+"lat": 50.9829,
+"lng": 5.4899,
+"adres": "",
+"website": "",
+"wikidata": "Q33100443",
+"osm": "way/303706238"
+},
+{
+"naam": "L'amphithéâtre",
+"lat": 50.58604,
+"lng": 3.8869,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/310140386"
+},
+{
+"naam": "VIERNULVIER",
+"lat": 51.04762,
+"lng": 3.72787,
+"adres": "Sint-Pietersnieuwstraat 23, 9000 Gent",
+"website": "https://www.viernulvier.gent/",
+"wikidata": "Q907677",
+"osm": "way/313299804"
+},
+{
+"naam": "Scène à ciel ouvert",
+"lat": 50.56996,
+"lng": 4.17179,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/313858481"
+},
+{
+"naam": "Amphithéatre",
+"lat": 50.15582,
+"lng": 4.85248,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/320180531"
+},
+{
+"naam": "CC de Feniks",
+"lat": 51.06111,
+"lng": 3.27576,
+"adres": "Beernemstraat 25, 8750 Wingene",
+"website": "https://www.wingene.be",
+"wikidata": "",
+"osm": "way/326053677"
+},
+{
+"naam": "Tinnenpot",
+"lat": 51.0582,
+"lng": 3.71797,
+"adres": "",
+"website": "https://www.tinnenpot.be/",
+"wikidata": "Q108562288",
+"osm": "way/332205837"
+},
+{
+"naam": "Stalteater",
+"lat": 51.21946,
+"lng": 4.61372,
+"adres": "Knodbaan 149",
+"website": "https://www.stalteater.be/home.html",
+"wikidata": "",
+"osm": "way/337625438"
+},
+{
+"naam": "Academiezaal",
+"lat": 50.81638,
+"lng": 5.18787,
+"adres": "Plankstraat 18",
+"website": "",
+"wikidata": "",
+"osm": "way/342394090"
+},
+{
+"naam": "Théâtre des Martyrs",
+"lat": 50.85209,
+"lng": 4.35617,
+"adres": "",
+"website": "https://theatre-martyrs.be/",
+"wikidata": "Q671418",
+"osm": "way/343869895"
+},
+{
+"naam": "Casino Tongeren Koninklijke Muziekmaatschappij",
+"lat": 50.78015,
+"lng": 5.45939,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/354235285"
+},
+{
+"naam": "De Zoerla",
+"lat": 51.08749,
+"lng": 4.87091,
+"adres": "Gevaertlaan 1, 2260",
+"website": "https://www.westerlo.be",
+"wikidata": "",
+"osm": "way/355296417"
+},
+{
+"naam": "’t Geels Volkstoneel",
+"lat": 51.16884,
+"lng": 4.9688,
+"adres": "Rauwelkoven 59",
+"website": "",
+"wikidata": "",
+"osm": "way/357557544"
+},
+{
+"naam": "Openluchttheater",
+"lat": 51.04021,
+"lng": 3.72027,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/358235351"
+},
+{
+"naam": "Cultuurfabriek",
+"lat": 51.20303,
+"lng": 3.31963,
+"adres": "Stationsstraat 22, 8340 Damme",
+"website": "",
+"wikidata": "Q33100647",
+"osm": "way/360683091"
+},
+{
+"naam": "Openluchttheater Warande",
+"lat": 50.98593,
+"lng": 5.05934,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/373705902"
+},
+{
+"naam": "Multatulitheater",
+"lat": 51.21461,
+"lng": 4.39701,
+"adres": "Lange Vlierstraat 5-7, 2000 Antwerpen",
+"website": "https://multatulitheater.be",
+"wikidata": "",
+"osm": "way/379728786"
+},
+{
+"naam": "Echt Antwaarps teater",
+"lat": 51.21509,
+"lng": 4.40621,
+"adres": "Arenbergstraat 10, 2000 Antwerpen",
+"website": "https://www.echtantwaarpsteater.be",
+"wikidata": "",
+"osm": "way/379729751"
+},
+{
+"naam": "Théatre de Faurœulx",
+"lat": 50.36961,
+"lng": 4.11024,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/381727113"
+},
+{
+"naam": "CC De Wissel",
+"lat": 51.03817,
+"lng": 3.21406,
+"adres": "Tramstraat 8, 8750 Zwevezele",
+"website": "",
+"wikidata": "",
+"osm": "way/386356166"
+},
+{
+"naam": "La Bouffonnerie",
+"lat": 50.64485,
+"lng": 5.57,
+"adres": "Rue Haute Sauvenière 17, 4000 Liège",
+"website": "https://www.labouffonnerie.be",
+"wikidata": "",
+"osm": "way/389370567"
+},
+{
+"naam": "BOABOP Théâtre",
+"lat": 50.67505,
+"lng": 4.63908,
+"adres": "Rue du Fraignat 18",
+"website": "",
+"wikidata": "",
+"osm": "way/390911152"
+},
+{
+"naam": "GC De Wiek",
+"lat": 51.06792,
+"lng": 4.0446,
+"adres": "Dendermondebaan 8;8A",
+"website": "https://dewiek.be",
+"wikidata": "",
+"osm": "way/391279373"
+},
+{
+"naam": "Théâtre Les Waroux - Cercle Sainte Marguerite",
+"lat": 50.64349,
+"lng": 5.55591,
+"adres": "Rue de Waroux 27, 4000 Liège",
+"website": "",
+"wikidata": "",
+"osm": "way/399224880"
+},
+{
+"naam": "À la Courte Échelle",
+"lat": 50.63002,
+"lng": 5.56681,
+"adres": "Rue de Rotterdam 29, 4000 Liège",
+"website": "",
+"wikidata": "",
+"osm": "way/402148445"
+},
+{
+"naam": "Cultureel Centrum De Beuk",
+"lat": 51.03001,
+"lng": 3.04338,
+"adres": "Torhoutstraat 9, 8610 Kortemark",
+"website": "",
+"wikidata": "Q33100365",
+"osm": "way/405373605"
+},
+{
+"naam": "OC Hemelsdaele",
+"lat": 51.03065,
+"lng": 2.96038,
+"adres": "Vladslostraat 9A, 8610 Kortemark",
+"website": "",
+"wikidata": "",
+"osm": "way/405891187"
+},
+{
+"naam": "CC De Balluchon",
+"lat": 51.09142,
+"lng": 2.97868,
+"adres": "Moerestraat 19, 8680 Koekelare",
+"website": "",
+"wikidata": "",
+"osm": "way/436775880"
+},
+{
+"naam": "Amphitheatre",
+"lat": 50.82199,
+"lng": 4.3948,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/444130260"
+},
+{
+"naam": "Koningin Elisabethzaal",
+"lat": 51.21818,
+"lng": 4.42236,
+"adres": "",
+"website": "",
+"wikidata": "Q2473106",
+"osm": "way/446429544"
+},
+{
+"naam": "Zaal Cecilia",
+"lat": 51.40149,
+"lng": 4.76238,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/449905772"
+},
+{
+"naam": "Muziekclub De Singer",
+"lat": 51.35185,
+"lng": 4.76214,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/449977632"
+},
+{
+"naam": "Circusplaneet",
+"lat": 51.05654,
+"lng": 3.69619,
+"adres": "Drongensesteenweg 146A, 9000 Gent",
+"website": "",
+"wikidata": "",
+"osm": "way/451557514"
+},
+{
+"naam": "De Zoerla",
+"lat": 51.0875,
+"lng": 4.87089,
+"adres": "Gevaertlaan 1, 2260",
+"website": "https://www.westerlo.be",
+"wikidata": "",
+"osm": "way/355296417"
+},
+{
+"naam": "Théâtre Les Waroux - Cercle Sainte Marguerite",
+"lat": 50.6435,
+"lng": 5.55587,
+"adres": "Rue de Waroux 27, 4000 Liège",
+"website": "",
+"wikidata": "",
+"osm": "way/399224880"
+},
+{
+"naam": "Centre Culturel",
+"lat": 50.29345,
+"lng": 4.32883,
+"adres": "Place de Thuillies, 6536 Thuillies",
+"website": "",
+"wikidata": "",
+"osm": "way/456922032"
+},
+{
+"naam": "Le cabaret des oiseaux",
+"lat": 50.71407,
+"lng": 3.83278,
+"adres": "Chemin du Hallage 3, 7860 Lessines",
+"website": "",
+"wikidata": "",
+"osm": "way/468906458"
+},
+{
+"naam": "CC Kadans",
+"lat": 51.38911,
+"lng": 4.59714,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/482374376"
+},
+{
+"naam": "NTGent Arca",
+"lat": 51.05742,
+"lng": 3.71973,
+"adres": "Sint-Widostraat 4, 9000",
+"website": "",
+"wikidata": "",
+"osm": "way/493777006"
+},
+{
+"naam": "Théâtre de l'Ancre",
+"lat": 50.4066,
+"lng": 4.44891,
+"adres": "Rue de Montigny 122, 6000 Charleroi",
+"website": "",
+"wikidata": "",
+"osm": "way/497649133"
+},
+{
+"naam": "La Barraca",
+"lat": 51.04596,
+"lng": 3.72897,
+"adres": "Muinkkaai 16",
+"website": "",
+"wikidata": "",
+"osm": "way/498306777"
+},
+{
+"naam": "Minardschouwburg",
+"lat": 51.04902,
+"lng": 3.72768,
+"adres": "Korianderstraat 13",
+"website": "https://minard.be/",
+"wikidata": "Q2003846",
+"osm": "way/500790440"
+},
+{
+"naam": "Koninklijke Nederlandse Schouwburg",
+"lat": 51.0537,
+"lng": 3.7259,
+"adres": "Sint-Baafsplein 17, 9000 Gent",
+"website": "https://www.ntgent.be/",
+"wikidata": "Q2071468",
+"osm": "way/501469575"
+},
+{
+"naam": "Ell Circo D'ell Fuego - Het Pakhuis",
+"lat": 51.23263,
+"lng": 4.42264,
+"adres": "Joossensgang 14, 2060 Antwerpen",
+"website": "https://www.ecdf.be",
+"wikidata": "",
+"osm": "way/504415360"
+},
+{
+"naam": "OLT Rivierenhof",
+"lat": 51.21519,
+"lng": 4.47086,
+"adres": "Turnhoutsebaan 246, 2100 Deurne",
+"website": "https://www.oltrivierenhof.be",
+"wikidata": "",
+"osm": "way/506024240"
+},
+{
+"naam": "Theaterzaal Biekorf",
+"lat": 51.20981,
+"lng": 3.22213,
+"adres": "Sint-Jakobsstraat 30, Brugge",
+"website": "https://www.ccbrugge.be/praktisch/biekorf/",
+"wikidata": "",
+"osm": "way/507780196"
+},
+{
+"naam": "De Werf",
+"lat": 51.21934,
+"lng": 3.22056,
+"adres": "Werfstraat 108, 8000 Brugge",
+"website": "",
+"wikidata": "Q2124507",
+"osm": "way/509680172"
+},
+{
+"naam": "Theatergarage",
+"lat": 51.20249,
+"lng": 4.44632,
+"adres": "Bouwhandelstraat 72",
+"website": "https://www.theatergarage.be/",
+"wikidata": "",
+"osm": "way/510802889"
+},
+{
+"naam": "Salle de spectacle",
+"lat": 50.6967,
+"lng": 5.40673,
+"adres": "Rue Vincent Bonnechère 14",
+"website": "",
+"wikidata": "",
+"osm": "way/520494613"
+},
+{
+"naam": "Uilenspiegeltheater",
+"lat": 50.98259,
+"lng": 5.05564,
+"adres": "Peetersstraat 30-32, 3290 Diest",
+"website": "https://www.uilenspiegel.nu/",
+"wikidata": "",
+"osm": "way/550264143"
+},
+{
+"naam": "Theater Zwevegem",
+"lat": 50.8123,
+"lng": 3.33506,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/556291297"
+},
+{
+"naam": "De Kortrijkse Schouwburg",
+"lat": 50.82626,
+"lng": 3.26583,
+"adres": "Schouwburgplein 14;16, 8500 Kortrijk",
+"website": "https://www.schouwburgkortrijk.be/",
+"wikidata": "Q2265126",
+"osm": "way/561811503"
+},
+{
+"naam": "Palais des Beaux-Arts",
+"lat": 50.41371,
+"lng": 4.44266,
+"adres": "Place du Manège 1, 6000 Charleroi",
+"website": "https://www.pba.be/",
+"wikidata": "Q18350783",
+"osm": "way/574910733"
+},
+{
+"naam": "Le Poche",
+"lat": 50.41718,
+"lng": 4.44344,
+"adres": "Rue du Fort 70, 6000 Charleroi",
+"website": "https://lepoche.be/contact/",
+"wikidata": "",
+"osm": "way/575761965"
+},
+{
+"naam": "Pôl’Arts",
+"lat": 50.69263,
+"lng": 4.04067,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/578539904"
+},
+{
+"naam": "Ringtheater",
+"lat": 51.09623,
+"lng": 4.13532,
+"adres": "De Ring 1a, 9220 Hamme",
+"website": "https://www.ringtheater.be/",
+"wikidata": "",
+"osm": "way/583465992"
+},
+{
+"naam": "Cabaret Magiq",
+"lat": 51.09525,
+"lng": 4.13101,
+"adres": "Koning Albertplein 13A, 9220",
+"website": "https://www.cabaretmagiq.be/",
+"wikidata": "",
+"osm": "way/583513877"
+},
+{
+"naam": "KVT-Theater",
+"lat": 50.98913,
+"lng": 5.0418,
+"adres": "Nijverheidslaan 16, 3290 Diest",
+"website": "https://www.kvt.be/",
+"wikidata": "",
+"osm": "way/592132586"
+},
+{
+"naam": "Amfiteatr",
+"lat": 50.87831,
+"lng": 4.57126,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/606325000"
+},
+{
+"naam": "CC Kruispunt",
+"lat": 51.03142,
+"lng": 2.86506,
+"adres": "Maria Doolaeghestraat 2B, Diksmuide",
+"website": "",
+"wikidata": "Q33100366",
+"osm": "way/615351950"
+},
+{
+"naam": "Studio 100 Pop-up Theater",
+"lat": 51.06709,
+"lng": 4.33798,
+"adres": "Schoonmansveld 18",
+"website": "",
+"wikidata": "Q85313478",
+"osm": "way/630286602"
+},
+{
+"naam": "Théatre de verdure de Wauthier-Braine",
+"lat": 50.68076,
+"lng": 4.29886,
+"adres": "Grand'Place de Wauthier-Braine 16, 1440 Wauthier-Braine",
+"website": "https://www.braine-le-chateau.be/ma-commune/services-communaux/service-environnement/pcdr/projets-realises/theatre-de-verdure-web.jpg/view",
+"wikidata": "",
+"osm": "way/631654007"
+},
+{
+"naam": "De Moelie",
+"lat": 50.7732,
+"lng": 4.33481,
+"adres": "Sint Sebastiaanstraat 14",
+"website": "",
+"wikidata": "",
+"osm": "way/687864966"
+},
+{
+"naam": "Toneel Atelier Aalst",
+"lat": 50.94107,
+"lng": 4.02973,
+"adres": "Meuleschettestraat 32A-32C, 9300 Aalst",
+"website": "",
+"wikidata": "Q33100568",
+"osm": "way/693872643"
+},
+{
+"naam": "LUX",
+"lat": 51.31173,
+"lng": 4.4257,
+"adres": "Marktplein 1, 2950",
+"website": "https://www.kapellen.be/lux",
+"wikidata": "",
+"osm": "way/748969126"
+},
+{
+"naam": "Quai de Scène",
+"lat": 50.44855,
+"lng": 4.63152,
+"adres": "Place de la Gare 7",
+"website": "",
+"wikidata": "",
+"osm": "way/751414300"
+},
+{
+"naam": "Salle de la Vecquée",
+"lat": 50.58941,
+"lng": 5.51759,
+"adres": "Rue de la Vecquée 353",
+"website": "",
+"wikidata": "",
+"osm": "way/754102900"
+},
+{
+"naam": "Amphitheater",
+"lat": 50.72655,
+"lng": 4.31961,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/808730835"
+},
+{
+"naam": "Théâtre Jardin Passion",
+"lat": 50.47108,
+"lng": 4.85766,
+"adres": "Rue Marie Henriette 39;39A",
+"website": "",
+"wikidata": "",
+"osm": "way/862182421"
+},
+{
+"naam": "City Theaterzaal",
+"lat": 51.13258,
+"lng": 2.75131,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/868866478"
+},
+{
+"naam": "Theatercentrum",
+"lat": 50.84492,
+"lng": 3.20347,
+"adres": "Poststraat 15, 8560 Gullegem",
+"website": "https://delustigeslijters.be",
+"wikidata": "",
+"osm": "way/871667725"
+},
+{
+"naam": "Compagnie les nouveaux disparus",
+"lat": 50.86169,
+"lng": 4.39373,
+"adres": "",
+"website": "https://www.lesnouveauxdisparus.be/",
+"wikidata": "",
+"osm": "way/887914802"
+},
+{
+"naam": "Arjaan Theater",
+"lat": 50.77668,
+"lng": 3.88641,
+"adres": "Zonnebloemstraat 7",
+"website": "",
+"wikidata": "Q37943028",
+"osm": "way/901088418"
+},
+{
+"naam": "Luisterplaats beiaardconcerten",
+"lat": 50.93316,
+"lng": 4.37131,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/909168444"
+},
+{
+"naam": "Theater Hemelhoeve (Cultuurcentrum",
+"lat": 51.28547,
+"lng": 4.49173,
+"adres": "Azalealaan 1",
+"website": "",
+"wikidata": "",
+"osm": "way/909211901"
+},
+{
+"naam": "Théâtre de la Renaissance",
+"lat": 50.59419,
+"lng": 5.49654,
+"adres": "Rue Aristide Briand 12",
+"website": "https://www.theatredelarenaissance.be/",
+"wikidata": "",
+"osm": "way/914470498"
+},
+{
+"naam": "Theater De Roxy",
+"lat": 50.81698,
+"lng": 5.18013,
+"adres": "Rijschoolstraat 51",
+"website": "",
+"wikidata": "",
+"osm": "way/928973998"
+},
+{
+"naam": "Amfitheater",
+"lat": 50.75091,
+"lng": 4.33604,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/946622342"
+},
+{
+"naam": "Heliand",
+"lat": 50.85898,
+"lng": 4.68732,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/958213192"
+},
+{
+"naam": "De Maan",
+"lat": 51.02884,
+"lng": 4.47746,
+"adres": "Minderbroedersgang 3, 2800 Mechelen",
+"website": "https://www.demaan.be/",
+"wikidata": "Q33100341",
+"osm": "way/983838939"
+},
+{
+"naam": "Serre du Théâtre - Theaterserre",
+"lat": 50.88777,
+"lng": 4.36058,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1012275561"
+},
+{
+"naam": "Grande Salle",
+"lat": 50.49164,
+"lng": 5.86533,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1038145499"
+},
+{
+"naam": "Salle Bleue",
+"lat": 50.49154,
+"lng": 5.86605,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1038145500"
+},
+{
+"naam": "VIA Theater",
+"lat": 50.80591,
+"lng": 4.93517,
+"adres": "Broekstraat 46, 3300 Tienen",
+"website": "",
+"wikidata": "",
+"osm": "way/1038251282"
+},
+{
+"naam": "Studio 4",
+"lat": 50.82694,
+"lng": 4.37308,
+"adres": "",
+"website": "",
+"wikidata": "Q126727496",
+"osm": "way/1059808746"
+},
+{
+"naam": "Salle Henry Le Bœuf - Henry Le Bœufzaal",
+"lat": 50.84361,
+"lng": 4.35969,
+"adres": "",
+"website": "",
+"wikidata": "Q112075664",
+"osm": "way/1061892186"
+},
+{
+"naam": "Théâtre Royal des Galeries",
+"lat": 50.84848,
+"lng": 4.35513,
+"adres": "",
+"website": "https://www.trg.be",
+"wikidata": "Q3527923",
+"osm": "way/1070060454"
+},
+{
+"naam": "Forest Pavilion",
+"lat": 51.00666,
+"lng": 5.67971,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1070615981"
+},
+{
+"naam": "Théâtre Océan Nord",
+"lat": 50.86327,
+"lng": 4.36951,
+"adres": "",
+"website": "https://www.oceannord.org/",
+"wikidata": "Q3527528",
+"osm": "way/1078796847"
+},
+{
+"naam": "Foyer socioculturel d'Antoing",
+"lat": 50.56613,
+"lng": 3.44846,
+"adres": "Rue du Burg 23, 7640 Antoing",
+"website": "",
+"wikidata": "",
+"osm": "way/1093450661"
+},
+{
+"naam": "Théâtre des Marionnettes Royal Ancien Impérial Musée Tchantchès",
+"lat": 50.63922,
+"lng": 5.5814,
+"adres": "Rue Surlet 56, 4020 Liège",
+"website": "http://www.tchantches.be/",
+"wikidata": "Q2482757",
+"osm": "way/1111005107"
+},
+{
+"naam": "Théâtre Molière",
+"lat": 50.83806,
+"lng": 4.36321,
+"adres": "",
+"website": "",
+"wikidata": "Q30742243",
+"osm": "way/1111787235"
+},
+{
+"naam": "De Posthoorn",
+"lat": 51.24876,
+"lng": 5.54447,
+"adres": "Groenstraat 6",
+"website": "",
+"wikidata": "",
+"osm": "way/1118867935"
+},
+{
+"naam": "Théâtre communal de Binche",
+"lat": 50.41077,
+"lng": 4.1658,
+"adres": "Grand Place 7, 7130 Binche",
+"website": "",
+"wikidata": "",
+"osm": "way/1122624986"
+},
+{
+"naam": "Centre Culturel de Huy",
+"lat": 50.52279,
+"lng": 5.24151,
+"adres": "Avenue Delchambre 7A",
+"website": "https://www.acte2.be/",
+"wikidata": "Q16536898",
+"osm": "way/1157860554"
+},
+{
+"naam": "Amfitheater",
+"lat": 50.89875,
+"lng": 5.30239,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1174556619"
+},
+{
+"naam": "THE L! NK",
+"lat": 50.87595,
+"lng": 3.17731,
+"adres": "Dorpsplein 17, 8880 Ledegem",
+"website": "",
+"wikidata": "",
+"osm": "way/1182341792"
+},
+{
+"naam": "Le Rideau de Bruxelles",
+"lat": 50.83525,
+"lng": 4.36971,
+"adres": "",
+"website": "https://lerideau.brussels/",
+"wikidata": "Q3431714",
+"osm": "way/1185040376"
+},
+{
+"naam": "Central - Le Théâtre",
+"lat": 50.47881,
+"lng": 4.18542,
+"adres": "Place Communale 22;23, 7100 La Louvière",
+"website": "https://www.cestcentral.be",
+"wikidata": "",
+"osm": "way/1192622650"
+},
+{
+"naam": "Grand Manège",
+"lat": 50.46663,
+"lng": 4.86996,
+"adres": "Rue Rogier 80;82, 5000 Namur",
+"website": "https://grandmanege.be/",
+"wikidata": "",
+"osm": "way/1195626131"
+},
+{
+"naam": "OM",
+"lat": 50.6075,
+"lng": 5.53639,
+"adres": "Quai Louva 1, 4102 Seeraing",
+"website": "https://omconcerts.be/",
+"wikidata": "",
+"osm": "way/1227107850"
+},
+{
+"naam": "The Warehouse Studio Theatre",
+"lat": 50.87028,
+"lng": 4.37968,
+"adres": "",
+"website": "",
+"wikidata": "Q124395850",
+"osm": "way/1245098030"
+},
+{
+"naam": "Théâtre le Manège",
+"lat": 50.45788,
+"lng": 3.95691,
+"adres": "Rue des Passages 1, 7000 Mons",
+"website": "https://surmars.be/lieu/theatre-le-manege",
+"wikidata": "Q3527798",
+"osm": "way/1290723456"
+},
+{
+"naam": "ING Arena",
+"lat": 50.90118,
+"lng": 4.34184,
+"adres": "",
+"website": "https://ing.arena.brussels/",
+"wikidata": "Q16668670",
+"osm": "relation/13731331"
+},
+{
+"naam": "OM",
+"lat": 50.6075,
+"lng": 5.53638,
+"adres": "Quai Louva 1, 4102 Seeraing",
+"website": "https://omconcerts.be/",
+"wikidata": "",
+"osm": "way/1227107850"
+},
+{
+"naam": "Amfitheater",
+"lat": 51.23136,
+"lng": 4.01914,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1311894645"
+},
+{
+"naam": "CC Het Bolwerk",
+"lat": 50.92935,
+"lng": 4.43276,
+"adres": "",
+"website": "https://www.hetbolwerk.be/",
+"wikidata": "",
+"osm": "way/1358408819"
+},
+{
+"naam": "On Stage",
+"lat": 51.20794,
+"lng": 4.47398,
+"adres": "",
+"website": "https://onstage.be/",
+"wikidata": "",
+"osm": "way/1390483587"
+},
+{
+"naam": "AttrAktiefterras",
+"lat": 50.87401,
+"lng": 4.67446,
+"adres": "Tervuursesteenweg 293, 3001 Heverlee",
+"website": "",
+"wikidata": "",
+"osm": "way/1422056106"
+},
+{
+"naam": "De Cirkel",
+"lat": 50.87346,
+"lng": 4.67468,
+"adres": "",
+"website": "",
+"wikidata": "",
+"osm": "way/1425285701"
+},
+{
+"naam": "'t Katrientje",
+"lat": 50.94105,
+"lng": 4.02609,
+"adres": "",
+"website": "https://www.catharinisten.be/",
+"wikidata": "",
+"osm": "way/1450926334"
+},
+{
+"naam": "La Tricoterie",
+"lat": 50.83003,
+"lng": 4.33653,
+"adres": "",
+"website": "https://www.tricoterie.be",
+"wikidata": "Q130739475",
+"osm": "way/1455110479"
+}
+]
