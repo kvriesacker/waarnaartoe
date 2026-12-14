@@ -63,3 +63,15 @@ De site is een progressive web app: je kan ze op gsm of computer installeren ("Z
 - `sw.js` (service worker) bewaart de site, de lijst met plekken en Leaflet. Volgende bezoeken laden meteen uit die cache; nieuwe versies worden op de achtergrond opgehaald en zijn er bij het bezoek daarna.
 - Kaarttegels die je al bekeken hebt (max. 2000) blijven offline beschikbaar. Evenementen komen live van UiTdatabank; offline zie je de laatst opgehaalde resultaten.
 - Voeg je een nieuw vast bestand toe (bv. een extra script), zet het dan in de lijst `SCHIL` in `sw.js` en verhoog `VERSIE`.
+
+## Vindbaarheid (SEO, GEO en AEO)
+
+`tools/seo/bouw.py` maakt uit `data/plekken.json` gewone HTML-pagina's die zoekmachines en AI-assistenten zonder JavaScript kunnen lezen:
+
+- `plek/<slug>/` – één pagina per activiteit: adres, kaart, website, route, veelgestelde vragen en plekken in de buurt.
+- `categorie/<cat>/` en `categorie/<cat>/<gemeente>/` – bv. "Minigolf in Antwerpen".
+- `gemeente/<gemeente>/` – "Wat te doen in ...".
+- `sitemap.xml`, `robots.txt` en `llms.txt` (overzicht voor AI-zoekmachines), plus meta-tags en links op de startpagina (tussen de `<!-- seo:... -->`-markeringen in `index.html`).
+- Gestructureerde data (schema.org JSON-LD): type plek met adres en coördinaten, kruimelpad, lijsten en FAQ.
+
+Elke plek krijgt een vaste `slug` in `plekken.json`, zodat webadressen niet veranderen. De workflow `.github/workflows/seo.yml` draait het script automatisch bij elke wijziging van de data op master. Het hoofdadres van de site staat in `tools/seo/site.json`; pas dat aan als de site op een eigen domein komt.

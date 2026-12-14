@@ -1,0 +1,5 @@
+# Iedereen welkom, ook AI-zoekmachines (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, ...)
+User-agent: *
+Allow: /
+
+Sitemap: https://kvriesacker.github.io/waarnaartoe/sitemap.xml

@@ -171,3 +171,35 @@ a { color: var(--primair); }
   .kaartzoek { order: 3; flex-basis: 100%; max-width: none; margin-left: 0; }
   .kop .knop span { display: none; }
 }
+
+/* Startpagina: vaste links (ook voor zoekmachines) */
+.ontdek { padding-bottom: 2.5rem; }
+.ontdek h2 { font-size: 1.15rem; margin: 2rem 0 .75rem; }
+.kolommen { list-style: none; padding: 0; margin: 0; columns: 4 200px; column-gap: 1.5rem; }
+.kolommen li { break-inside: avoid; padding: .2rem 0; }
+.kolommen a, .plekkenlijst a, .artikel a:not(.knop) { color: var(--primair); text-decoration: none; }
+.kolommen a:hover, .plekkenlijst a:hover, .artikel a:not(.knop):hover { text-decoration: underline; }
+.zacht { color: var(--zacht); font-size: .875rem; }
+.inhoud h2 a { color: inherit; text-decoration: none; }
+.inhoud h2 a:hover { color: var(--primair); text-decoration: underline; }
+
+/* Detail- en overzichtspagina's */
+.artikel { padding-top: 1rem; padding-bottom: 3rem; max-width: 900px; }
+.artikel h1 { font-size: clamp(1.6rem, 4vw, 2.3rem); letter-spacing: -.02em; margin: .4rem 0 .5rem; }
+.artikel h2 { font-size: 1.2rem; margin: 2rem 0 .6rem; }
+.artikel .knop, .pagina .kop .knop { text-decoration: none; }
+.kruimels { font-size: .85rem; color: var(--zacht); }
+.detail-kop .badge { position: static; display: inline-block; background: #eef6f6; color: var(--primair); }
+.lead { font-size: 1.1rem; line-height: 1.55; color: #334155; }
+.artikel .acties { flex-wrap: wrap; margin: 1rem 0 1.5rem; }
+.detail-raster { display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.25rem; align-items: start; }
+.feiten { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1rem; margin: 0; background: #fff; border: 1px solid var(--lijn); border-radius: var(--radius); padding: 1rem 1.25rem; }
+.feiten dt { font-weight: 600; color: var(--zacht); }
+.feiten dd { margin: 0; overflow-wrap: anywhere; }
+.minikaart { width: 100%; height: 280px; border: 1px solid var(--lijn); border-radius: var(--radius); background: #eef2f5; }
+.plekkenlijst { padding-left: 1.1rem; margin: 0; }
+.plekkenlijst li { padding: .2rem 0; }
+.faq details { background: #fff; border: 1px solid var(--lijn); border-radius: 10px; padding: .6rem 1rem; margin-bottom: .5rem; }
+.faq summary { font-weight: 600; cursor: pointer; }
+.faq p { margin: .5rem 0 .1rem; }
+@media (max-width: 720px) { .detail-raster { grid-template-columns: 1fr; } }

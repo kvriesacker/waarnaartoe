@@ -111,7 +111,7 @@ function kaartjeHtml(p, i) {
       ${p.beeld ? "" : `<span aria-hidden="true">${k.icoon}</span>`}
     </div>
     <div class="inhoud">
-      <h2>${escape(p.naam)}</h2>
+      <h2>${p.slug ? `<a href="plek/${escape(p.slug)}/">${escape(p.naam)}</a>` : escape(p.naam)}</h2>
       ${p.wanneer ? `<div class="wanneer">🗓️ ${escape(p.wanneer)}${p.geannuleerd ? " · <b>geannuleerd</b>" : ""}</div>` : ""}
       <div class="plaats">📍 ${escape(adresTekst(p))}</div>
       <p>${escape(p.beschrijving || "")}</p>
@@ -357,7 +357,14 @@ async function start() {
   el("sluit").addEventListener("click", sluitKaart);
   el("kaartvenster").addEventListener("click", (e) => { if (e.target === el("kaartvenster")) sluitKaart(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") sluitKaart(); });
+  // Links van de detail- en overzichtspagina's: ?q=gemeente, ?cat=minigolf,bowling, ?plek=slug
+  const param = new URLSearchParams(location.search);
+  if (param.get("q")) el("zoek").value = param.get("q");
+  (param.get("cat") || "").split(",").filter((c) => CATEGORIEEN[c]).forEach((c) => gekozenCats.add(c));
   toon();
+  const plek = param.get("plek") && plekken.find((p) => p.slug === param.get("plek"));
+  if (plek) openKaart(plek);
+  else if (param.get("cat") || param.get("q")) openKaart();
 }
 
 // Klik op een categorie: aan/uit zetten. "Alles" wist de keuze; evenementen staan altijd alleen.

@@ -1,6 +1,6 @@
 // Service worker van waar.naartoe.be: maakt de site sneller en offline bruikbaar.
 // Verhoog VERSIE als je de lijst met vaste bestanden (SCHIL) wijzigt.
-const VERSIE = "v1";
+const VERSIE = "v2";
 const SCHIL_CACHE = `schil-${VERSIE}`;
 const TEGEL_CACHE = "kaarttegels";
 const API_CACHE = "evenementen";
@@ -41,7 +41,10 @@ self.addEventListener("fetch", (e) => {
 
   if (url.origin === location.origin) {
     // Eigen bestanden: meteen uit de cache (snel), op de achtergrond bijwerken voor de volgende keer.
-    const sleutel = req.mode === "navigate" ? "./" : req;
+    // De startpagina (ook met ?q=... of ?plek=...) delen één cache-item; detailpagina's hebben elk hun eigen.
+    const scope = new URL(self.registration.scope);
+    const isStart = req.mode === "navigate" && (url.pathname === scope.pathname || url.pathname === scope.pathname + "index.html");
+    const sleutel = isStart ? "./" : req;
     e.respondWith(uitCacheEnBijwerken(SCHIL_CACHE, req, sleutel));
   } else if (url.hostname === "unpkg.com") {
     e.respondWith(cacheEerst(SCHIL_CACHE, req));
