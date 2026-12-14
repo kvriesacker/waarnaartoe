@@ -1,6 +1,6 @@
 # waar.naartoe.be
 
-> Gids voor vrije tijd in België en omgeving: 2034 plekken (pretparken, musea, dierentuinen, minigolf, escape rooms, zwembaden, speelterreinen en meer), met adres, coördinaten, website en een korte beschrijving. Evenementen komen live uit de UiTdatabank.
+> Gids voor vrije tijd in België en omgeving: 2108 plekken (pretparken, musea, dierentuinen, minigolf, escape rooms, zwembaden, speelterreinen en meer), met adres, coördinaten, website en een korte beschrijving. Evenementen komen live uit de UiTdatabank.
 
 Elke plek heeft een eigen pagina onder /plek/<naam>/ met adres, coördinaten, website en plekken in de buurt. Per categorie en per gemeente zijn er overzichtspagina's. De volledige lijst staat als JSON in /data/plekken.json (velden: naam, categorie, plaats, land, lat, lng, adres, website, beschrijving, bezoekers of populariteit). Bronnen: OpenStreetMap, websites van gemeenten, open data van de stad Antwerpen en eigen opzoekwerk.
 
@@ -8,7 +8,7 @@ Elke plek heeft een eigen pagina onder /plek/<naam>/ met adres, coördinaten, we
 
 - [Pretparken](https://kvriesacker.github.io/waarnaartoe/categorie/pretpark/): 43 adressen
 - [Vakantieparken](https://kvriesacker.github.io/waarnaartoe/categorie/vakantiepark/): 15 adressen
-- [Musea](https://kvriesacker.github.io/waarnaartoe/categorie/museum/): 307 adressen
+- [Musea](https://kvriesacker.github.io/waarnaartoe/categorie/museum/): 308 adressen
 - [Dierentuinen](https://kvriesacker.github.io/waarnaartoe/categorie/dierentuin/): 20 adressen
 - [Zwemparadijzen](https://kvriesacker.github.io/waarnaartoe/categorie/zwemparadijs/): 26 adressen
 - [Indoor skiën](https://kvriesacker.github.io/waarnaartoe/categorie/indoorski/): 4 adressen
@@ -24,27 +24,29 @@ Elke plek heeft een eigen pagina onder /plek/<naam>/ met adres, coördinaten, we
 - [Golf](https://kvriesacker.github.io/waarnaartoe/categorie/golf/): 96 adressen
 - [Sauna & wellness](https://kvriesacker.github.io/waarnaartoe/categorie/sauna/): 107 adressen
 - [Schaatsbanen](https://kvriesacker.github.io/waarnaartoe/categorie/ijsbaan/): 12 adressen
-- [Kastelen](https://kvriesacker.github.io/waarnaartoe/categorie/kasteel/): 70 adressen
-- [Theaters](https://kvriesacker.github.io/waarnaartoe/categorie/theater/): 182 adressen
-- [Natuur](https://kvriesacker.github.io/waarnaartoe/categorie/natuur/): 23 adressen
+- [Kastelen](https://kvriesacker.github.io/waarnaartoe/categorie/kasteel/): 72 adressen
+- [Theaters](https://kvriesacker.github.io/waarnaartoe/categorie/theater/): 183 adressen
+- [Natuur](https://kvriesacker.github.io/waarnaartoe/categorie/natuur/): 26 adressen
 - [Overdekte speeltuinen](https://kvriesacker.github.io/waarnaartoe/categorie/speeltuin/): 93 adressen
 - [Kinderboerderijen](https://kvriesacker.github.io/waarnaartoe/categorie/kinderboerderij/): 61 adressen
 - [Avonturenparken](https://kvriesacker.github.io/waarnaartoe/categorie/avonturenpark/): 6 adressen
 - [Paintball](https://kvriesacker.github.io/waarnaartoe/categorie/paintball/): 21 adressen
 - [Zwembaden](https://kvriesacker.github.io/waarnaartoe/categorie/zwembad/): 16 adressen
-- [Speeltuinen & speelbossen](https://kvriesacker.github.io/waarnaartoe/categorie/speelbos/): 439 adressen
-- [Erfgoed](https://kvriesacker.github.io/waarnaartoe/categorie/erfgoed/): 6 adressen
-- [Uitstappen & routes](https://kvriesacker.github.io/waarnaartoe/categorie/uitstap/): 7 adressen
-- [Recreatiedomeinen](https://kvriesacker.github.io/waarnaartoe/categorie/domein/): 81 adressen
+- [Speeltuinen & speelbossen](https://kvriesacker.github.io/waarnaartoe/categorie/speelbos/): 500 adressen
+- [Erfgoed](https://kvriesacker.github.io/waarnaartoe/categorie/erfgoed/): 7 adressen
+- [Uitstappen & routes](https://kvriesacker.github.io/waarnaartoe/categorie/uitstap/): 10 adressen
+- [Recreatiedomeinen](https://kvriesacker.github.io/waarnaartoe/categorie/domein/): 83 adressen
 
 ## Gemeenten
 
-- [Wat te doen in Antwerpen](https://kvriesacker.github.io/waarnaartoe/gemeente/antwerpen/): 542 plekken
+- [Wat te doen in Antwerpen](https://kvriesacker.github.io/waarnaartoe/gemeente/antwerpen/): 539 plekken
 - [Wat te doen in Brussel](https://kvriesacker.github.io/waarnaartoe/gemeente/brussel/): 73 plekken
 - [Wat te doen in Gent](https://kvriesacker.github.io/waarnaartoe/gemeente/gent/): 61 plekken
 - [Wat te doen in Dendermonde](https://kvriesacker.github.io/waarnaartoe/gemeente/dendermonde/): 59 plekken
+- [Wat te doen in Wuustwezel](https://kvriesacker.github.io/waarnaartoe/gemeente/wuustwezel/): 52 plekken
 - [Wat te doen in Brasschaat](https://kvriesacker.github.io/waarnaartoe/gemeente/brasschaat/): 37 plekken
 - [Wat te doen in Brugge](https://kvriesacker.github.io/waarnaartoe/gemeente/brugge/): 26 plekken
+- [Wat te doen in Schoten](https://kvriesacker.github.io/waarnaartoe/gemeente/schoten/): 22 plekken
 - [Wat te doen in Elsene](https://kvriesacker.github.io/waarnaartoe/gemeente/elsene/): 19 plekken
 - [Wat te doen in Liège](https://kvriesacker.github.io/waarnaartoe/gemeente/liege/): 19 plekken
 - [Wat te doen in Hasselt](https://kvriesacker.github.io/waarnaartoe/gemeente/hasselt/): 18 plekken
@@ -84,6 +86,7 @@ Elke plek heeft een eigen pagina onder /plek/<naam>/ met adres, coördinaten, we
 - [Wat te doen in Sint-Niklaas](https://kvriesacker.github.io/waarnaartoe/gemeente/sint-niklaas/): 7 plekken
 - [Wat te doen in Vorst](https://kvriesacker.github.io/waarnaartoe/gemeente/vorst/): 7 plekken
 - [Wat te doen in Waver](https://kvriesacker.github.io/waarnaartoe/gemeente/waver/): 7 plekken
+- [Wat te doen in Essen](https://kvriesacker.github.io/waarnaartoe/gemeente/essen/): 6 plekken
 - [Wat te doen in Eupen](https://kvriesacker.github.io/waarnaartoe/gemeente/eupen/): 6 plekken
 - [Wat te doen in Middelkerke](https://kvriesacker.github.io/waarnaartoe/gemeente/middelkerke/): 6 plekken
 - [Wat te doen in Mons](https://kvriesacker.github.io/waarnaartoe/gemeente/mons/): 6 plekken
@@ -96,9 +99,6 @@ Elke plek heeft een eigen pagina onder /plek/<naam>/ met adres, coördinaten, we
 - [Wat te doen in De Panne](https://kvriesacker.github.io/waarnaartoe/gemeente/de-panne/): 5 plekken
 - [Wat te doen in Dinant](https://kvriesacker.github.io/waarnaartoe/gemeente/dinant/): 5 plekken
 - [Wat te doen in Oudenaarde](https://kvriesacker.github.io/waarnaartoe/gemeente/oudenaarde/): 5 plekken
-- [Wat te doen in Sint-Lambrechts-Woluwe](https://kvriesacker.github.io/waarnaartoe/gemeente/sint-lambrechts-woluwe/): 5 plekken
-- [Wat te doen in Sint-Truiden](https://kvriesacker.github.io/waarnaartoe/gemeente/sint-truiden/): 5 plekken
-- [Wat te doen in Tervuren](https://kvriesacker.github.io/waarnaartoe/gemeente/tervuren/): 5 plekken
 
 ## Data
 

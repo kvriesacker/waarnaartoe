@@ -1,0 +1,17 @@
+# Doorzochte gemeentesites
+
+Gemeenten waarvan de website (en eventuele toerisme- of open-datasite) al overlopen is voor waar.naartoe.be.
+Plekken uit deze bronnen hebben in `data/plekken.json` het veld `bron` = `gemeentesite` (of `open data stad Antwerpen`).
+
+| # | Gemeente | Datum | Bronnen | Opmerkingen |
+|---|----------|-------|---------|-------------|
+| 1 | Brasschaat | 2026-12-14 | brasschaat.be, Google My Maps buitenspeelkaart | site blokkeert bots; gelezen met browser-identificatie (goedgekeurd) |
+| 2 | Kapellen | 2026-12-14 | kapellen.be | |
+| 3 | Kalmthout | 2026-12-14 | kalmthout.be | |
+| 4 | Dendermonde | 2026-12-14 | dendermonde.be, visit.dendermonde.be | |
+| 5 | Antwerpen (alle districten, incl. Deurne) | 2026-12-14 | open data geodata.antwerpen.be | antwerpen.be zelf is niet bereikbaar vanuit de cloud |
+| 6 | Schoten | 2026-12-14 | schoten.be | speeltuinen op straatniveau gelokaliseerd |
+| 7 | Wuustwezel | 2026-12-14 | wuustwezel.be, Google My Maps "Spelen en sporten in Wuustwezel" | |
+| 8 | Essen | 2026-12-14 | essen.be, vvvessen.be | |
+
+Volgende kandidaten (buurgemeenten): Brecht, Schilde, Wijnegem, Zoersel, Malle, Stabroek, Zandhoven, Ranst.
