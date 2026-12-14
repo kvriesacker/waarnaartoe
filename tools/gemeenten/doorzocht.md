@@ -13,5 +13,8 @@ Plekken uit deze bronnen hebben in `data/plekken.json` het veld `bron` = `gemeen
 | 6 | Schoten | 2026-12-14 | schoten.be | speeltuinen op straatniveau gelokaliseerd |
 | 7 | Wuustwezel | 2026-12-14 | wuustwezel.be, Google My Maps "Spelen en sporten in Wuustwezel" | |
 | 8 | Essen | 2026-12-14 | essen.be, vvvessen.be | |
+| 9 | Brecht | 2026-12-14 | brecht.be, visit.brecht.be | speelterreintjes op straatniveau gelokaliseerd |
+| 10 | Schilde | 2026-12-14 | schilde.be | museum Albert Van Dyck tijdelijk dicht (verbouwing) |
+| 11 | Wijnegem | 2026-12-14 | wijnegem.be | speelpleintjes deels al uit open data Antwerpen |
 
-Volgende kandidaten (buurgemeenten): Brecht, Schilde, Wijnegem, Zoersel, Malle, Stabroek, Zandhoven, Ranst.
+Volgende kandidaten (buurgemeenten): Zoersel, Malle, Stabroek, Zandhoven, Ranst, Wommelgem, Borsbeek, Mortsel.
