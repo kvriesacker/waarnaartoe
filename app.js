@@ -6,6 +6,12 @@ const CATEGORIEEN = {
   pretpark: { label: "Pretparken", icoon: "🎢" },
   vakantiepark: { label: "Vakantieparken", icoon: "🏡" },
   museum: { label: "Musea", icoon: "🏛️" },
+  dierentuin: { label: "Dierentuinen", icoon: "🦁" },
+  zwemparadijs: { label: "Zwemparadijzen", icoon: "🏊" },
+  indoorski: { label: "Indoor skiën", icoon: "⛷️" },
+  karting: { label: "Karting", icoon: "🏎️" },
+  cinema: { label: "Cinema's", icoon: "🎬" },
+  indoorfun: { label: "Indoor fun & bowling", icoon: "🎳" },
 };
 
 function kaartIcoon(categorie) {
@@ -55,8 +61,7 @@ function popupHtml(p) {
   return `<h3>${cat ? cat.icoon + " " : ""}${escape(p.naam)}</h3>
     <p>${escape(p.plaats)}, ${escape(p.land)}</p>
     <p>${escape(p.beschrijving || "")}</p>
-    ${p.website ? `<p><a href="${escape(p.website)}" target="_blank" rel="noopener">Website</a> ·
-    <a href="https://www.openstreetmap.org/directions?to=${p.lat}%2C${p.lng}" target="_blank" rel="noopener">Route</a></p>` : ""}`;
+    <p>${p.website ? `<a href="${escape(p.website)}" target="_blank" rel="noopener">Website</a> · ` : ""}<a href="https://www.openstreetmap.org/directions?to=${p.lat}%2C${p.lng}" target="_blank" rel="noopener">Route</a></p>`;
 }
 
 function gefilterd() {
