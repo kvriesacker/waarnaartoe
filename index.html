@@ -26,10 +26,6 @@
           <span>Wat zoek je?</span>
           <input id="zoek" type="search" placeholder="Naam of gemeente…" autocomplete="off">
         </label>
-        <label class="veld">
-          <span>Categorie</span>
-          <select id="categorie"></select>
-        </label>
         <label class="veld" id="veld-land">
           <span>Land</span>
           <select id="land"></select>
@@ -70,8 +66,12 @@
   <div id="kaartvenster" class="kaartvenster" hidden role="dialog" aria-modal="true" aria-label="Kaart">
     <div class="kaartvenster-kader">
       <div class="kaartvenster-kop">
-        <strong id="kaarttitel">Kaart</strong>
-        <button id="sluit" class="sluit" type="button" aria-label="Sluit kaart">✕</button>
+        <div class="kaartkop-rij">
+          <strong id="kaarttitel">Kaart</strong>
+          <input id="kaartzoek" class="kaartzoek" type="search" placeholder="Naam of gemeente…" autocomplete="off" aria-label="Zoek op naam of gemeente">
+          <button id="sluit" class="sluit" type="button" aria-label="Sluit kaart">✕</button>
+        </div>
+        <nav id="kaartchips" class="chips kaartchips" aria-label="Categorieën op de kaart"></nav>
       </div>
       <div class="kaartvak">
         <div id="kaart"></div>
