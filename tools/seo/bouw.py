@@ -460,7 +460,7 @@ for g in gemeenten:
         groepen[p["categorie"]].append(p)
     soorten = sorted(groepen, key=lambda c: -len(groepen[c]))
     intro = (f"In {g} zijn er {len(lijst)} leuke plekken om naartoe te gaan, waaronder "
-             f"{opsomming(f'{len(groepen[c])} {label(c).lower()}' for c in soorten[:4])}. "
+             f"{opsomming(f'{len(groepen[c])} {label(c).lower() if len(groepen[c]) > 1 else enkelvoud(c)}' for c in soorten[:4])}. "
              f"Populair zijn {opsomming(p['naam'] for p in lijst[:3])}.")
     vragen = [
         (f"Wat te doen in {g}?", e(intro)),
