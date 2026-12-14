@@ -1,6 +1,6 @@
 # waar.naartoe.be
 
-Een eenvoudige site om te zien waar je leuke dingen kan gaan doen: een lijst met filters en een OpenStreetMap-kaart (Leaflet).
+Een eenvoudige site om te zien waar je leuke dingen kan gaan doen: zoeken en filteren op categorie en land, resultaten als kaartjes, en een OpenStreetMap-kaart (Leaflet) als pop-up.
 
 ## Lokaal bekijken
 

@@ -1,43 +1,36 @@
-// waar.naartoe.be – lijst + kaart van leuke plekken.
-// Nieuwe plekken of categorieën toevoegen? Pas enkel data/plekken.json aan
-// en eventueel CATEGORIEEN hieronder (label + icoon).
+// waar.naartoe.be – zoek leuke plekken, met de kaart als pop-up.
+// Nieuwe plekken of categorieën toevoegen? Pas data/plekken.json aan
+// en voeg de categorie (label, icoon, kleur) toe aan CATEGORIEEN.
 
 const CATEGORIEEN = {
-  pretpark: { label: "Pretparken", icoon: "🎢" },
-  vakantiepark: { label: "Vakantieparken", icoon: "🏡" },
-  museum: { label: "Musea", icoon: "🏛️" },
-  dierentuin: { label: "Dierentuinen", icoon: "🦁" },
-  zwemparadijs: { label: "Zwemparadijzen", icoon: "🏊" },
-  indoorski: { label: "Indoor skiën", icoon: "⛷️" },
-  karting: { label: "Karting", icoon: "🏎️" },
-  cinema: { label: "Cinema's", icoon: "🎬" },
-  indoorfun: { label: "Indoor fun & bowling", icoon: "🎳" },
+  pretpark: { label: "Pretparken", icoon: "🎢", kleur: ["#ffb347", "#ff6b4a"] },
+  vakantiepark: { label: "Vakantieparken", icoon: "🏡", kleur: ["#a8e063", "#56ab2f"] },
+  museum: { label: "Musea", icoon: "🏛️", kleur: ["#c3b1e1", "#7f6bb3"] },
+  dierentuin: { label: "Dierentuinen", icoon: "🦁", kleur: ["#f9d976", "#e8a33d"] },
+  zwemparadijs: { label: "Zwemparadijzen", icoon: "🏊", kleur: ["#89f7fe", "#3a9bdc"] },
+  indoorski: { label: "Indoor skiën", icoon: "⛷️", kleur: ["#e0f2fe", "#93c5fd"] },
+  karting: { label: "Karting", icoon: "🏎️", kleur: ["#fca5a5", "#dc2626"] },
+  cinema: { label: "Cinema's", icoon: "🎬", kleur: ["#94a3b8", "#334155"] },
+  indoorfun: { label: "Indoor fun & bowling", icoon: "🎳", kleur: ["#f0abfc", "#c026d3"] },
 };
+const STANDAARD = { label: "Andere", icoon: "📍", kleur: ["#cbd5e1", "#64748b"] };
+const cat = (c) => CATEGORIEEN[c] || STANDAARD;
 
-function kaartIcoon(categorie) {
-  const icoon = CATEGORIEEN[categorie]?.icoon || "📍";
-  return L.divIcon({ className: "pin", html: `<span><i>${icoon}</i></span>`, iconSize: [34, 34], iconAnchor: [17, 34], popupAnchor: [0, -30] });
-}
-
-const el = (id) => document.getElementById(id);
-const kaart = L.map("kaart", { zoomSnap: 0.5 }).setView([50.8, 4.5], 7);
-L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-  maxZoom: 19,
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers',
-}).addTo(kaart);
-
-let plekken = [];
-let huidigeLijst = [];
-let gekozen = null; // aangeklikte plek blijft altijd zichtbaar
-
-// Maximaal aantal punten op de kaart hangt af van de kaartgrootte:
-// ongeveer één punt per 120x120 pixels, met een onder- en bovengrens.
+// Kaart: maximaal aantal punten hangt af van de kaartgrootte (± één punt per 120x120 px),
+// populairste plekken in het zichtbare gebied eerst, zonder overlappende punten.
 const PIXELS_PER_PUNT = 120 * 120;
 const MIN_PUNTEN = 8;
 const MAX_PUNTEN = 60;
-// Punten die op het scherm dichter dan dit bij een belangrijker punt liggen, worden verborgen.
 const MIN_AFSTAND_PX = 36;
+const PER_PAGINA = 24;
+
+const el = (id) => document.getElementById(id);
+let plekken = [];
+let huidigeLijst = [];
+let aantalGetoond = PER_PAGINA;
 let mijnPositie = null;
+let gekozen = null;
+let kaart = null;
 const markers = new Map();
 
 function escape(s) {
@@ -51,62 +44,91 @@ function afstandKm(a, b) {
   return 12742 * Math.asin(Math.sqrt(h));
 }
 
-function vulKeuze(select, alleLabel, waarden, labelVan = (w) => w) {
-  select.innerHTML = `<option value="">${alleLabel}</option>` +
-    waarden.map((w) => `<option value="${escape(w)}">${escape(labelVan(w))}</option>`).join("");
+function bezoekersTekst(n) {
+  if (!n) return "";
+  if (n >= 1e6) return `± ${(n / 1e6).toLocaleString("nl-BE", { maximumFractionDigits: 1 })} mln bezoekers per jaar`;
+  return `± ${Math.round(n / 1000).toLocaleString("nl-BE")}.000 bezoekers per jaar`;
+}
+
+// ---------- Filters en lijst ----------
+
+function gefilterd() {
+  const q = el("zoek").value.trim().toLowerCase();
+  const c = el("categorie").value;
+  const land = el("land").value;
+  const lijst = plekken.filter((p) =>
+    (!c || p.categorie === c) &&
+    (!land || p.land === land) &&
+    (!q || `${p.naam} ${p.plaats}`.toLowerCase().includes(q))
+  );
+  const sorteer = el("sorteer").value;
+  if (sorteer === "afstand" && mijnPositie) lijst.sort((a, b) => afstandKm(mijnPositie, a) - afstandKm(mijnPositie, b));
+  else if (sorteer === "naam") lijst.sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
+  else lijst.sort((a, b) => (b.bezoekers || 0) - (a.bezoekers || 0));
+  return lijst;
+}
+
+function kaartjeHtml(p, i) {
+  const k = cat(p.categorie);
+  const afstand = mijnPositie ? `<span class="afstand">${Math.round(afstandKm(mijnPositie, p))} km</span>` : "";
+  return `<article class="kaartje">
+    <div class="beeld" style="background:linear-gradient(135deg,${k.kleur[0]},${k.kleur[1]})">
+      <span class="badge">${k.icoon} ${escape(k.label)}</span>${afstand}
+      <span aria-hidden="true">${k.icoon}</span>
+    </div>
+    <div class="inhoud">
+      <h2>${escape(p.naam)}</h2>
+      <div class="plaats">📍 ${escape(p.plaats)}, ${escape(p.land)}</div>
+      <p>${escape(p.beschrijving || "")}</p>
+      <div class="populair">${bezoekersTekst(p.bezoekers)}</div>
+      <div class="acties">
+        <button class="knop knop-licht knop-klein" data-kaart="${i}" type="button">🗺️ Op kaart</button>
+        ${p.website ? `<a class="knop knop-omlijnd knop-klein" href="${escape(p.website)}" target="_blank" rel="noopener">Website ↗</a>` : ""}
+      </div>
+    </div>
+  </article>`;
+}
+
+function toon(reset = true) {
+  if (reset) { huidigeLijst = gefilterd(); aantalGetoond = PER_PAGINA; }
+  const n = huidigeLijst.length;
+  el("aantal").textContent = `${n} ${n === 1 ? "plek" : "plekken"} gevonden`;
+  el("raster").innerHTML = n
+    ? huidigeLijst.slice(0, aantalGetoond).map(kaartjeHtml).join("")
+    : `<div class="leeg">Niets gevonden. Probeer een andere zoekterm of categorie.</div>`;
+  el("meer").hidden = aantalGetoond >= n;
+  document.querySelectorAll(".chip").forEach((ch) => ch.classList.toggle("actief", ch.dataset.cat === el("categorie").value));
+  if (kaart && !el("kaartvenster").hidden) { pasKaartAan(); toonPunten(); }
+}
+
+// ---------- Kaart (pop-up) ----------
+
+function kaartIcoon(c) {
+  return L.divIcon({ className: "pin", html: `<span><i>${cat(c).icoon}</i></span>`, iconSize: [34, 34], iconAnchor: [17, 34], popupAnchor: [0, -30] });
 }
 
 function popupHtml(p) {
-  const cat = CATEGORIEEN[p.categorie];
-  return `<h3>${cat ? cat.icoon + " " : ""}${escape(p.naam)}</h3>
+  return `<h3>${cat(p.categorie).icoon} ${escape(p.naam)}</h3>
     <p>${escape(p.plaats)}, ${escape(p.land)}</p>
     <p>${escape(p.beschrijving || "")}</p>
     <p>${p.website ? `<a href="${escape(p.website)}" target="_blank" rel="noopener">Website</a> · ` : ""}<a href="https://www.openstreetmap.org/directions?to=${p.lat}%2C${p.lng}" target="_blank" rel="noopener">Route</a></p>`;
 }
 
-function gefilterd() {
-  const q = el("zoek").value.trim().toLowerCase();
-  const cat = el("categorie").value;
-  const land = el("land").value;
-  let lijst = plekken.filter((p) =>
-    (!cat || p.categorie === cat) &&
-    (!land || p.land === land) &&
-    (!q || `${p.naam} ${p.plaats}`.toLowerCase().includes(q))
-  );
-  if (mijnPositie) lijst.sort((a, b) => afstandKm(mijnPositie, a) - afstandKm(mijnPositie, b));
-  else lijst.sort((a, b) => (b.bezoekers || 0) - (a.bezoekers || 0));
-  return lijst;
+function maakKaart() {
+  kaart = L.map("kaart", { zoomSnap: 0.5 }).setView([50.8, 4.5], 7);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers',
+  }).addTo(kaart);
+  for (const p of plekken) markers.set(p, L.marker([p.lat, p.lng], { title: p.naam, icon: kaartIcoon(p.categorie) }).bindPopup(popupHtml(p)));
+  if (mijnPositie) toonMijnPositie();
+  kaart.on("moveend zoomend resize", toonPunten);
 }
 
-function toon() {
-  const lijst = gefilterd();
-  el("aantal").textContent = `${lijst.length} ${lijst.length === 1 ? "plek" : "plekken"} gevonden`;
-  el("lijst").innerHTML = "";
-  huidigeLijst = lijst;
-
-  for (const p of lijst) {
-    const li = document.createElement("li");
-    const afstand = mijnPositie ? `<span class="afstand">${Math.round(afstandKm(mijnPositie, p))} km</span>` : "";
-    li.innerHTML = `${afstand}<h2>${escape(p.naam)}</h2>
-      <div class="meta">${CATEGORIEEN[p.categorie]?.icoon || ""} ${escape(p.plaats)}, ${escape(p.land)}</div>
-      <p>${escape(p.beschrijving || "")}</p>`;
-    li.addEventListener("click", () => {
-      document.querySelectorAll(".lijst li.actief").forEach((x) => x.classList.remove("actief"));
-      li.classList.add("actief");
-      gekozen = p;
-      kaart.flyTo([p.lat, p.lng], 12);
-      kaart.once("moveend", () => markers.get(p).openPopup());
-    });
-    el("lijst").appendChild(li);
-  }
-
-  if (lijst.length) kaart.fitBounds(L.latLngBounds(lijst.map((p) => [p.lat, p.lng])), { padding: [30, 30], maxZoom: 12 });
-  toonPunten();
+function pasKaartAan() {
+  if (huidigeLijst.length) kaart.fitBounds(L.latLngBounds(huidigeLijst.map((p) => [p.lat, p.lng])), { padding: [30, 30], maxZoom: 12 });
 }
 
-// Kies welke punten op de kaart komen: enkel plekken in het zichtbare gebied,
-// de populairste (meeste bezoekers) eerst, tot het maximum voor deze kaartgrootte,
-// en zonder punten die over een belangrijker punt heen zouden vallen.
 function toonPunten() {
   const grootte = kaart.getSize();
   const max = Math.max(MIN_PUNTEN, Math.min(MAX_PUNTEN, Math.round((grootte.x * grootte.y) / PIXELS_PER_PUNT)));
@@ -116,51 +138,101 @@ function toonPunten() {
     .sort((a, b) => (b.bezoekers || 0) - (a.bezoekers || 0));
   if (gekozen && kandidaten.includes(gekozen)) kandidaten.unshift(kandidaten.splice(kandidaten.indexOf(gekozen), 1)[0]);
 
-  const gekozenPunten = [];
-  const posities = [];
+  const getoond = [], posities = [];
   for (const p of kandidaten) {
-    if (gekozenPunten.length >= max) break;
+    if (getoond.length >= max) break;
     const pt = kaart.latLngToContainerPoint([p.lat, p.lng]);
     if (posities.some((q) => q.distanceTo(pt) < MIN_AFSTAND_PX)) continue;
-    gekozenPunten.push(p);
-    posities.push(pt);
+    getoond.push(p); posities.push(pt);
   }
-
-  const zichtbaar = new Set(gekozenPunten);
+  const zichtbaar = new Set(getoond);
   for (const [p, m] of markers) {
     if (zichtbaar.has(p)) { if (!kaart.hasLayer(m)) m.addTo(kaart); }
     else if (kaart.hasLayer(m)) m.remove();
   }
-  const verborgen = kandidaten.length - gekozenPunten.length;
-  el("kaartinfo").textContent = verborgen > 0
-    ? `${gekozenPunten.length} populairste plekken getoond, zoom in voor ${verborgen} meer`
-    : "";
+  const verborgen = kandidaten.length - getoond.length;
+  el("kaartinfo").textContent = verborgen > 0 ? `${getoond.length} populairste plekken getoond, zoom in voor ${verborgen} meer` : "";
   el("kaartinfo").hidden = verborgen <= 0;
+}
+
+function openKaart(plek = null) {
+  el("kaartvenster").hidden = false;
+  document.body.style.overflow = "hidden";
+  el("kaarttitel").textContent = plek ? plek.naam : `${huidigeLijst.length} plekken op de kaart`;
+  if (!kaart) maakKaart();
+  kaart.invalidateSize();
+  gekozen = plek;
+  if (plek) {
+    kaart.setView([plek.lat, plek.lng], 13);
+    toonPunten();
+    markers.get(plek).openPopup();
+  } else {
+    kaart.closePopup();
+    pasKaartAan();
+    toonPunten();
+  }
+}
+
+function sluitKaart() {
+  el("kaartvenster").hidden = true;
+  document.body.style.overflow = "";
+}
+
+function toonMijnPositie() {
+  L.circleMarker([mijnPositie.lat, mijnPositie.lng], { radius: 8, color: "#1f7aec" }).addTo(kaart).bindPopup("Jij bent hier");
+}
+
+// ---------- Start ----------
+
+function vulKeuze(select, alleLabel, waarden, labelVan = (w) => w) {
+  select.innerHTML = `<option value="">${alleLabel}</option>` +
+    waarden.map((w) => `<option value="${escape(w)}">${escape(labelVan(w))}</option>`).join("");
 }
 
 async function start() {
   plekken = await (await fetch("data/plekken.json")).json();
-  for (const p of plekken) {
-    markers.set(p, L.marker([p.lat, p.lng], { title: p.naam, icon: kaartIcoon(p.categorie) }).bindPopup(popupHtml(p)));
-  }
-  const cats = [...new Set(plekken.map((p) => p.categorie))];
-  vulKeuze(el("categorie"), "Alle categorieën", cats, (c) => CATEGORIEEN[c]?.label || c);
+  const cats = Object.keys(CATEGORIEEN).filter((c) => plekken.some((p) => p.categorie === c));
+  vulKeuze(el("categorie"), "Alles", cats, (c) => cat(c).label);
   vulKeuze(el("land"), "Alle landen", [...new Set(plekken.map((p) => p.land))].sort((a, b) => a.localeCompare(b, "nl")));
+  el("chips").innerHTML = [`<button class="chip" data-cat="" type="button">✨ Alles</button>`]
+    .concat(cats.map((c) => `<button class="chip" data-cat="${c}" type="button">${cat(c).icoon} ${escape(cat(c).label)}</button>`))
+    .join("");
 
-  ["zoek", "categorie", "land"].forEach((id) => el(id).addEventListener("input", () => { gekozen = null; toon(); }));
-  kaart.on("moveend zoomend resize", toonPunten);
-  el("dichtbij").addEventListener("click", () => {
-    if (!navigator.geolocation) return alert("Je browser kan je locatie niet bepalen.");
-    navigator.geolocation.getCurrentPosition(
-      (pos) => {
-        mijnPositie = { lat: pos.coords.latitude, lng: pos.coords.longitude };
-        L.circleMarker([mijnPositie.lat, mijnPositie.lng], { radius: 8, color: "#1f7aec" }).addTo(kaart).bindPopup("Jij bent hier");
-        toon();
-      },
-      () => alert("Je locatie kon niet bepaald worden.")
-    );
+  el("chips").addEventListener("click", (e) => {
+    const chip = e.target.closest(".chip");
+    if (!chip) return;
+    el("categorie").value = chip.dataset.cat;
+    toon();
   });
+  ["zoek", "categorie", "land"].forEach((id) => el(id).addEventListener("input", () => toon()));
+  el("sorteer").addEventListener("change", () => {
+    if (el("sorteer").value === "afstand" && !mijnPositie) return vraagPositie();
+    toon();
+  });
+  el("meer").addEventListener("click", () => { aantalGetoond += PER_PAGINA; toon(false); });
+  el("raster").addEventListener("click", (e) => {
+    const knop = e.target.closest("[data-kaart]");
+    if (knop) openKaart(huidigeLijst[+knop.dataset.kaart]);
+  });
+  el("kaartknop").addEventListener("click", () => openKaart());
+  el("kaartknop-kop").addEventListener("click", () => openKaart());
+  el("sluit").addEventListener("click", sluitKaart);
+  el("kaartvenster").addEventListener("click", (e) => { if (e.target === el("kaartvenster")) sluitKaart(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") sluitKaart(); });
   toon();
+}
+
+function vraagPositie() {
+  const terug = () => { el("sorteer").value = "populair"; toon(); };
+  if (!navigator.geolocation) { alert("Je browser kan je locatie niet bepalen."); return terug(); }
+  navigator.geolocation.getCurrentPosition(
+    (pos) => {
+      mijnPositie = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+      if (kaart) toonMijnPositie();
+      toon();
+    },
+    () => { alert("Je locatie kon niet bepaald worden."); terug(); }
+  );
 }
 
 start();

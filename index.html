@@ -4,35 +4,75 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>waar.naartoe.be – leuke dingen om te doen</title>
-  <meta name="description" content="Zoek eenvoudig waar je leuke dingen kan gaan doen, op een lijst en op de kaart.">
+  <meta name="description" content="Zoek eenvoudig waar je leuke dingen kan gaan doen: pretparken, musea, dierentuinen en meer.">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>waar<span>.naartoe</span>.be</h1>
-    <p>Ontdek waar je leuke dingen kan gaan doen.</p>
+  <header class="kop">
+    <div class="wrap kop-inhoud">
+      <a class="logo" href="./"><span class="logo-pin">📍</span>waar<b>.naartoe</b>.be</a>
+      <button id="kaartknop-kop" class="knop knop-licht" type="button">🗺️ <span>Kaart</span></button>
+    </div>
   </header>
 
-  <main>
-    <section class="zijbalk" aria-label="Lijst">
-      <div class="filters">
-        <input id="zoek" type="search" placeholder="Zoek op naam of plaats…" aria-label="Zoeken">
-        <div class="rij">
-          <select id="categorie" aria-label="Categorie"></select>
-          <select id="land" aria-label="Land"></select>
-        </div>
-        <button id="dichtbij" type="button">📍 Sorteer op afstand tot mij</button>
-      </div>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Waar gaan we naartoe?</h1>
+      <p class="hero-sub">Ontdek pretparken, musea, dierentuinen en nog veel meer in de buurt.</p>
+      <form class="zoekbalk" onsubmit="return false">
+        <label class="veld veld-zoek">
+          <span>Wat zoek je?</span>
+          <input id="zoek" type="search" placeholder="Naam of gemeente…" autocomplete="off">
+        </label>
+        <label class="veld">
+          <span>Categorie</span>
+          <select id="categorie"></select>
+        </label>
+        <label class="veld">
+          <span>Land</span>
+          <select id="land"></select>
+        </label>
+        <button id="kaartknop" class="knop knop-primair" type="button">🗺️ Toon op kaart</button>
+      </form>
+    </div>
+  </section>
+
+  <nav class="chips wrap" id="chips" aria-label="Categorieën"></nav>
+
+  <main class="wrap">
+    <div class="resultaatbalk">
       <p id="aantal" class="aantal"></p>
-      <ul id="lijst" class="lijst"></ul>
-    </section>
-    <section class="kaartvak">
-      <div id="kaart" aria-label="Kaart"></div>
-      <div id="kaartinfo" class="kaartinfo" hidden></div>
-    </section>
+      <div class="sorteer">
+        <label for="sorteer">Sorteer:</label>
+        <select id="sorteer">
+          <option value="populair">Populairst</option>
+          <option value="naam">Naam</option>
+          <option value="afstand">Dichtst bij mij</option>
+        </select>
+      </div>
+    </div>
+    <div id="raster" class="raster"></div>
+    <div class="meer"><button id="meer" class="knop knop-omlijnd" type="button" hidden>Toon meer</button></div>
   </main>
+
+  <footer class="voet">
+    <div class="wrap">waar.naartoe.be · kaartgegevens © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers</div>
+  </footer>
+
+  <div id="kaartvenster" class="kaartvenster" hidden role="dialog" aria-modal="true" aria-label="Kaart">
+    <div class="kaartvenster-kader">
+      <div class="kaartvenster-kop">
+        <strong id="kaarttitel">Kaart</strong>
+        <button id="sluit" class="sluit" type="button" aria-label="Sluit kaart">✕</button>
+      </div>
+      <div class="kaartvak">
+        <div id="kaart"></div>
+        <div id="kaartinfo" class="kaartinfo" hidden></div>
+      </div>
+    </div>
+  </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
