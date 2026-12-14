@@ -215,8 +215,9 @@ function popupHtml(p) {
 
 function maakKaart() {
   kaart = L.map("kaart", { zoomSnap: 0.5 }).setView([50.8, 4.5], 7);
-  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
+    crossOrigin: true, // zodat de service worker kaarttegels netjes kan bewaren voor offline gebruik
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers',
   }).addTo(kaart);
   if (mijnPositie) toonMijnPositie();

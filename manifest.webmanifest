@@ -1,0 +1,18 @@
+{
+  "name": "waar.naartoe.be – leuke dingen om te doen",
+  "short_name": "Waar naartoe",
+  "description": "Zoek waar je leuke dingen kan gaan doen: pretparken, musea, dierentuinen, evenementen en meer.",
+  "lang": "nl-BE",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f9",
+  "theme_color": "#0b6e6e",
+  "icons": [
+    { "src": "icons/icoon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icoon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icoon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icoon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

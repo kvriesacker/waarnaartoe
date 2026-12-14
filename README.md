@@ -54,3 +54,12 @@ Tijdsgebonden dingen zoals kerstmarkten, festivals en concerten komen live uit d
 - Zolang `clientId` leeg is, verschijnt de categorie "Evenementen" niet op de site.
 
 Bij evenementen filter je op periode (vandaag, morgen, dit weekend, 7 of 30 dagen, of een gekozen datum), zoek je op tekst (met snelknoppen zoals "Kerstmarkt") en kan je sorteren op "binnenkort" of afstand.
+
+## App (PWA) en offline gebruik
+
+De site is een progressive web app: je kan ze op gsm of computer installeren ("Zet op beginscherm" / installeer-icoon in de adresbalk).
+
+- `manifest.webmanifest` en `icons/` bevatten naam, kleuren en app-iconen.
+- `sw.js` (service worker) bewaart de site, de lijst met plekken en Leaflet. Volgende bezoeken laden meteen uit die cache; nieuwe versies worden op de achtergrond opgehaald en zijn er bij het bezoek daarna.
+- Kaarttegels die je al bekeken hebt (max. 2000) blijven offline beschikbaar. Evenementen komen live van UiTdatabank; offline zie je de laatst opgehaalde resultaten.
+- Voeg je een nieuw vast bestand toe (bv. een extra script), zet het dan in de lijst `SCHIL` in `sw.js` en verhoog `VERSIE`.
