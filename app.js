@@ -28,6 +28,10 @@ const CATEGORIEEN = {
   kinderboerderij: { label: "Kinderboerderijen", icoon: "🐐", kleur: ["#fef3c7", "#a16207"] },
   avonturenpark: { label: "Avonturenparken", icoon: "🌲", kleur: ["#d9f99d", "#4d7c0f"] },
   paintball: { label: "Paintball", icoon: "🎨", kleur: ["#c7d2fe", "#7c3aed"] },
+  zwembad: { label: "Zwembaden", icoon: "🏊‍♀️", kleur: ["#bae6fd", "#0369a1"] },
+  speelbos: { label: "Speeltuinen & speelbossen", icoon: "🛝", kleur: ["#fef08a", "#ca8a04"] },
+  erfgoed: { label: "Erfgoed", icoon: "🗿", kleur: ["#e7e5e4", "#57534e"] },
+  uitstap: { label: "Uitstappen & routes", icoon: "🚲", kleur: ["#bfdbfe", "#1d4ed8"] },
   domein: { label: "Recreatiedomeinen", icoon: "🏞️", kleur: ["#a7f3d0", "#0f766e"] },
   // Evenementen komen niet uit plekken.json maar live uit de UiTdatabank (zie evenementen.js).
   evenement: { label: "Evenementen", icoon: "📅", kleur: ["#fde047", "#f97316"] },
