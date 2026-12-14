@@ -39,4 +39,8 @@ De kaart toont alleen plekken in het zichtbare gebied, de populairste eerst (vel
 
 ## Bronnen
 
-Coördinaten zijn nagekeken met [Nominatim](https://nominatim.openstreetmap.org). Bowlings, sauna's, klimhallen, escape rooms, lasergames, schaatsbanen, minigolf, golf en theaters in België komen uit OpenStreetMap (© OpenStreetMap-bijdragers, ODbL).
+Pretparken, vakantieparken, musea, dierentuinen, kastelen en natuur zijn met de hand gekozen, met een geschat bezoekersaantal. Coördinaten zijn nagekeken met [Nominatim](https://nominatim.openstreetmap.org).
+
+De overige plekken in België (minigolf, bowling, sauna's, escape rooms, klimhallen, theaters, …) komen uit OpenStreetMap (© OpenStreetMap-bijdragers, ODbL). De workflow `.github/workflows/osm.yml` downloadt de Belgische extract van Geofabrik, filtert die met osmium en schrijft per categorie een bestand in `tools/osm/output/`. Start hem opnieuw (Actions › OSM-gegevens ophalen › Run workflow) om de lijsten bij te werken.
+
+Ontbreekt er een plek? Voeg ze toe op [openstreetmap.org](https://www.openstreetmap.org), dan komt ze bij de volgende run mee.

@@ -24,6 +24,10 @@ const CATEGORIEEN = {
   kasteel: { label: "Kastelen", icoon: "🏰", kleur: ["#e7e5e4", "#78716c"] },
   theater: { label: "Theaters", icoon: "🎭", kleur: ["#fecaca", "#991b1b"] },
   natuur: { label: "Natuur", icoon: "🌳", kleur: ["#bbf7d0", "#166534"] },
+  speeltuin: { label: "Overdekte speeltuinen", icoon: "🧸", kleur: ["#fde68a", "#f59e0b"] },
+  kinderboerderij: { label: "Kinderboerderijen", icoon: "🐐", kleur: ["#fef3c7", "#a16207"] },
+  avonturenpark: { label: "Avonturenparken", icoon: "🌲", kleur: ["#d9f99d", "#4d7c0f"] },
+  paintball: { label: "Paintball", icoon: "🎨", kleur: ["#c7d2fe", "#7c3aed"] },
   domein: { label: "Recreatiedomeinen", icoon: "🏞️", kleur: ["#a7f3d0", "#0f766e"] },
 };
 const STANDAARD = { label: "Andere", icoon: "📍", kleur: ["#cbd5e1", "#64748b"] };
@@ -93,7 +97,7 @@ function kaartjeHtml(p, i) {
     </div>
     <div class="inhoud">
       <h2>${escape(p.naam)}</h2>
-      <div class="plaats">📍 ${escape(p.plaats)}, ${escape(p.land)}</div>
+      <div class="plaats">📍 ${escape(p.adres && /\d/.test(p.adres) ? p.adres : [p.plaats, p.land].filter(Boolean).join(", "))}</div>
       <p>${escape(p.beschrijving || "")}</p>
       <div class="populair">${bezoekersTekst(p.bezoekers)}</div>
       <div class="acties">
@@ -124,7 +128,7 @@ function kaartIcoon(c) {
 
 function popupHtml(p) {
   return `<h3>${cat(p.categorie).icoon} ${escape(p.naam)}</h3>
-    <p>${escape(p.plaats)}, ${escape(p.land)}</p>
+    <p>${escape(p.adres && /\d/.test(p.adres) ? p.adres : [p.plaats, p.land].filter(Boolean).join(", "))}</p>
     <p>${escape(p.beschrijving || "")}</p>
     <p>${p.website ? `<a href="${escape(p.website)}" target="_blank" rel="noopener">Website</a> · ` : ""}<a href="https://www.openstreetmap.org/directions?to=${p.lat}%2C${p.lng}" target="_blank" rel="noopener">Route</a></p>`;
 }
