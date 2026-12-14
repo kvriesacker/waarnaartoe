@@ -54,7 +54,7 @@ self.addEventListener("fetch", (e) => {
   } else if (url.hostname.endsWith("tile.openstreetmap.org")) {
     // Kaarttegels die je al bekeken hebt, blijven offline beschikbaar.
     e.respondWith(cacheEerst(TEGEL_CACHE, req, MAX_TEGELS));
-  } else if (url.hostname === "upload.wikimedia.org") {
+  } else if (url.hostname === "upload.wikimedia.org" || url.hostname === "thumb.wikimedia.org") {
     // Foto's van Wikimedia Commons: bekeken foto's blijven offline beschikbaar.
     e.respondWith(cacheEerst(FOTO_CACHE, req, MAX_FOTOS));
   } else if (url.hostname.endsWith("uitdatabank.be")) {

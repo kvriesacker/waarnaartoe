@@ -119,7 +119,7 @@ function kaartjeHtml(p, i) {
   return `<article class="kaartje">
     <div class="beeld" style="background:${achtergrond}">
       <span class="beeld-icoon" aria-hidden="true">${k.icoon}</span>
-      ${f ? `<img src="${escape(f.src)}" alt="" loading="lazy" decoding="async" crossorigin="anonymous" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+      ${f ? `<img src="${escape(f.src)}" alt="" loading="lazy" decoding="async" crossorigin="anonymous" referrerpolicy="no-referrer" onerror="this.parentNode.querySelector('.fotobron')?.remove();this.remove()">` : ""}
       <span class="badge">${k.icoon} ${escape(k.label)}</span>${afstand}
       ${fotobronHtml(f)}
     </div>

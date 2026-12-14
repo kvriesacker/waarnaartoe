@@ -91,7 +91,7 @@ def foto(p):
         return f, f.get("groot") or f["src"]
     f = FOTOS.get("categorieen", {}).get(p.get("categorie"))
     if f:
-        return f, f"{SITE}/{f['src']}"
+        return f, f.get("groot") or (f["src"] if f["src"].startswith("http") else f"{SITE}/{f['src']}")
     return None, None
 
 

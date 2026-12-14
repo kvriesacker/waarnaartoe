@@ -41,7 +41,9 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-UA = "WaarNaartoeFotos/1.1 (bouwstap van een statische site; max 1 verzoek per seconde)"
+import os
+# Wikimedia vraagt een User-Agent met contactgegevens (https://w.wiki/4wJS); zet die in WIKIMEDIA_CONTACT.
+UA = f"WaarNaartoeFotos/1.1 ({os.environ.get('WIKIMEDIA_CONTACT', 'bouwstap van een statische site')})"
 WD_API = "https://www.wikidata.org/w/api.php"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 KLEIN = 500    # standaard thumbnailbreedtes van Wikimedia
@@ -162,8 +164,8 @@ def foto_info(titels, breedte=KLEIN):
             licentie = schoon(meta.get("LicenseShortName"), 40)
             if not VRIJ.match(licentie) or re.search(r"\b(nc|nd)\b", licentie, re.I):
                 continue
-            klein = info.get("thumburl") or info["url"]
-            groot = info["url"]
+            klein = (info.get("thumburl") or info["url"]).split("?")[0]
+            groot = info["url"].split("?")[0]
             if info.get("width", 0) > GROOT and f"/{breedte}px-" in klein:
                 groot = klein.replace(f"/{breedte}px-", f"/{GROOT}px-")
             if info.get("mime") == "image/tiff":
@@ -234,7 +236,7 @@ def plekfotos(plekken):
               and not (kandidaat.get(p["slug"]) or {}).get("bestand") and norm(p["naam"]) not in ALGEMEEN]
     nieuw = [p for p in zoeken if p["slug"] not in koppelingen]
     print(f"{len(zoeken)} plekken zonder OSM-koppeling, waarvan {len(nieuw)} nog niet opgezocht")
-    # Tijdslimiet per run: wat niet lukt, blijft over voor de volgende run (zie tools/fotos/nog-te-doen.md).
+    # Tijdslimiet per run: wat niet lukt, blijft over voor de volgende run (zie tools/fotos/nog-op-te-zoeken.md).
     budget = time.time() + 60 * float(next((a.split("=")[1] for a in sys.argv if a.startswith("--minuten=")), 40))
     buren, mislukt = {}, set()
     for n, p in enumerate(nieuw):
@@ -260,7 +262,7 @@ def plekfotos(plekken):
                 break
     koppel_pad.write_text(json.dumps(dict(sorted(koppelingen.items())), indent=0) + "\n")
     open_ = [p for p in zoeken if p["slug"] not in koppelingen]
-    (ROOT / "tools/fotos/nog-te-doen.md").write_text(
+    (ROOT / "tools/fotos/nog-op-te-zoeken.md").write_text(
         "# Foto's: nog op te zoeken\n\nPlekken waarvoor nog niet op Wikidata gezocht is (tijdslimiet of fout). "
         "De workflow `fotos.yml` gaat er bij de volgende run mee verder.\n\n"
         f"Aantal: {len(open_)}\n\n" + "".join(f"- {p['slug']}\n" for p in open_))
@@ -289,31 +291,25 @@ def plekfotos(plekken):
 
 
 def categoriefotos():
+    """Sfeerbeeld per categorie, rechtstreeks van Wikimedia Commons (zoals de plekfoto's).
+    Later eventueel zelf hosten in img/categorie/ (Wikimedia weigert downloads van bots zonder contactadres)."""
     keuze = json.loads((ROOT / "tools/fotos/categorieen.json").read_text())
     keuze = {c: f for c, f in keuze.items() if not c.startswith("_") and f}
-    info = foto_info(list(keuze.values()), breedte=CAT_BREEDTE)
+    info = foto_info(list(keuze.values()))
     uit = {}
-    map_ = ROOT / "img/categorie"
-    map_.mkdir(parents=True, exist_ok=True)
     for cat, bestand in sorted(keuze.items()):
         f = info.get(bestand)
         if not f:
             print("  geen vrije foto:", cat, bestand, file=sys.stderr)
             continue
-        doel = map_ / f"{cat}.jpg"
-        bron_url = f["src"]
-        if not doel.exists() or json.loads((map_ / ".bronnen.json").read_text() if (map_ / ".bronnen.json").exists() else "{}").get(cat) != bron_url:
-            data = get(bron_url, ruw=True)
-            if not data:
-                continue
-            doel.write_bytes(verklein(data))
-        uit[cat] = {"src": f"img/categorie/{cat}.jpg", "maker": f["maker"], "licentie": f["licentie"],
-                    "licentieUrl": f["licentieUrl"], "bron": f["bron"], "commons": bron_url}
-    (map_ / ".bronnen.json").write_text(json.dumps({c: f["commons"] for c, f in uit.items()}, indent=1))
-    for f in uit.values():
-        f.pop("commons")
+        uit[cat] = {k: f[k] for k in ("src", "groot", "maker", "licentie", "licentieUrl", "bron")}
     print(f"{len(uit)} categoriebeelden")
     return uit
+
+
+def download_url(url):
+    """Thumbnails staan ook op upload.wikimedia.org (zelfde pad als thumb.wikimedia.org)."""
+    return url.replace("://thumb.wikimedia.org/", "://upload.wikimedia.org/")
 
 
 def verklein(data):
@@ -365,7 +361,7 @@ def kandidaten():
         goed = [t for t in titels if t in info and (info[t]["breedte"] or 0) > (info[t]["hoogte"] or 1)][:8]
         overzicht[cat] = []
         for i, t in enumerate(goed):
-            data = get(info[t]["src"], ruw=True)
+            data = get(download_url(info[t]["src"]), ruw=True)
             if data:
                 (map_ / f"{cat}-{i}.jpg").write_bytes(data)
                 overzicht[cat].append({"nr": i, "bestand": t, "licentie": info[t]["licentie"], "maker": info[t]["maker"]})
@@ -380,11 +376,12 @@ def main():
     plekken = json.loads((ROOT / "data/plekken.json").read_text())
     pad = ROOT / "data/fotos.json"
     oud = json.loads(pad.read_text()) if pad.exists() else {}
-    nieuw = {"plekken": plekfotos(plekken), "categorieen": categoriefotos()}
+    nieuw = {"categorieen": categoriefotos()}
+    nieuw["plekken"] = {} if "--enkel-categorieen" in sys.argv else plekfotos(plekken)
     # Als Wikimedia (tijdelijk) onbereikbaar is, de vorige resultaten niet weggooien.
-    if len(nieuw["plekken"]) < 0.5 * len(oud.get("plekken", {})):
+    if "--enkel-categorieen" in sys.argv or len(nieuw["plekken"]) < 0.5 * len(oud.get("plekken", {})):
         print("Veel minder foto's dan vorige keer; vorige plekfoto's behouden.", file=sys.stderr)
-        nieuw["plekken"] = oud["plekken"]
+        nieuw["plekken"] = oud.get("plekken", {})
     if not nieuw["categorieen"] and oud.get("categorieen"):
         nieuw["categorieen"] = oud["categorieen"]
     for f in nieuw["plekken"].values():
