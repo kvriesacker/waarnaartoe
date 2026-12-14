@@ -377,12 +377,13 @@ for p in plekken:
     foto_html = ""
     if f:
         src = f["src"] if f["src"].startswith("http") else terug + f["src"]
+        srcset = f'srcset="{e(src)} 500w, {e(f["groot"])} 1280w" ' if f.get("groot") and f["groot"] != f["src"] else ""
         licentie = e(f["licentie"])
         if f.get("licentieUrl"):
             licentie = f'<a href="{e(f["licentieUrl"])}" target="_blank" rel="noopener license">{licentie}</a>'
         bron = f'<figcaption><a href="{e(f["bron"])}" target="_blank" rel="noopener">📷 {e(f["maker"])}</a> · {licentie} · Wikimedia Commons</figcaption>'
         foto_html = (f'<figure class="detail-foto"><img src="{e(src)}" alt="{e(p["naam"]) if f is FOTOS.get("plekken", {}).get(p["slug"]) else ""}" '
-                     f'referrerpolicy="no-referrer">{bron}</figure>')
+                     f'{srcset}sizes="(max-width: 900px) 100vw, 900px" referrerpolicy="no-referrer">{bron}</figure>')
 
     inhoud = f"""    <article class="detail">
       <div class="detail-kop">

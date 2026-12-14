@@ -21,7 +21,8 @@ Resultaat: data/fotos.json
   foto = {"src": klein beeld, "groot": groot beeld, "maker", "licentie", "licentieUrl", "bron": Commons-pagina}
 
 Gebruik:
-  python3 tools/fotos/haal_fotos.py               # alles
+  python3 tools/fotos/haal_fotos.py               # alles (Wikidata-koppelingen uit de cache)
+  python3 tools/fotos/haal_fotos.py --vernieuw    # ook de Wikidata-koppelingen opnieuw zoeken
   python3 tools/fotos/haal_fotos.py --kandidaten  # per categorie zoekresultaten van Commons
                                                   # downloaden naar tools/fotos/kandidaten/ om te kiezen
 """
@@ -40,7 +41,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-UA = "waarnaartoe-fotos/1.0 (statische site; bouwstap in GitHub Actions) python-urllib"
+UA = "WaarNaartoeFotos/1.1 (bouwstap van een statische site; max 1 verzoek per seconde)"
 WD_API = "https://www.wikidata.org/w/api.php"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 KLEIN = 500    # standaard thumbnailbreedtes van Wikimedia
@@ -53,25 +54,43 @@ ALGEMEEN = {"speeltuin", "speelterrein", "speelbos", "speelplein", "park", "muse
             "speelzone", "speelplaats", "playground", "speeltuintje", "hondenweide", "skatepark", "sportpark"}
 
 
-def get(url, params=None, pogingen=4, ruw=False):
+_vorige = [0.0]
+PAUZE = 1.0  # seconden tussen verzoeken: Wikimedia beperkt anonieme bots streng
+
+
+def get(url, params=None, pogingen=6, ruw=False):
     if params:
         url += "?" + urllib.parse.urlencode(params)
     for i in range(pogingen):
+        wacht = _vorige[0] + PAUZE - time.time()
+        if wacht > 0:
+            time.sleep(wacht)
+        _vorige[0] = time.time()
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 data = r.read()
-            return data if ruw else json.loads(data)
+            if not ruw:
+                data = json.loads(data)
+                if isinstance(data, dict) and data.get("error", {}).get("code") == "maxlag":
+                    raise RuntimeError("maxlag")
+            return data
         except Exception as fout:  # noqa: BLE001
             if i == pogingen - 1:
                 print("  mislukt:", url[:150], fout, file=sys.stderr)
                 return None
-            time.sleep(2 * (i + 1))
+            na = 5 * (i + 1)
+            if getattr(fout, "code", None) == 429:
+                try:
+                    na = max(na, int(fout.headers.get("Retry-After", 0)))
+                except (TypeError, ValueError):
+                    pass
+                na = min(max(na, 30), 300)
+            time.sleep(na)
 
 
 def api(basis, **params):
     params.update(format="json", formatversion=2, maxlag=5)
-    time.sleep(0.05)
     return get(basis, params)
 
 
@@ -166,7 +185,7 @@ def wikidata_entiteiten(qids):
     uit = {}
     qids = sorted(set(qids))
     for i in range(0, len(qids), 50):
-        r = api(WD_API, action="wbgetentities", ids="|".join(qids[i:i + 50]), props="labels|aliases|claims")
+        r = api(WD_API, action="wbgetentities", ids="|".join(qids[i:i + 50]), props="labels|aliases|claims", languages="nl|fr|en|de")
         for qid, ent in ((r or {}).get("entities") or {}).items():
             if "missing" in ent:
                 continue
@@ -207,27 +226,42 @@ def plekfotos(plekken):
     print(f"{len(kandidaat)} plekken gekoppeld via OSM")
 
     # Plekken zonder Wikidata-item: zoek items in de buurt met dezelfde naam.
+    # Het resultaat (ook "niets gevonden") wordt bewaard in tools/fotos/koppelingen.json,
+    # zodat volgende runs enkel nieuwe plekken opzoeken. --vernieuw zoekt alles opnieuw.
+    koppel_pad = ROOT / "tools/fotos/koppelingen.json"
+    koppelingen = {} if "--vernieuw" in sys.argv or not koppel_pad.exists() else json.loads(koppel_pad.read_text())
     zoeken = [p for p in plekken if p.get("lat") and not (kandidaat.get(p["slug"]) or {}).get("qid")
               and not (kandidaat.get(p["slug"]) or {}).get("bestand") and norm(p["naam"]) not in ALGEMEEN]
-    buren = {}
-    for n, p in enumerate(zoeken):
-        r = api(WD_API, action="query", list="geosearch", gscoord=f"{p['lat']}|{p['lng']}", gsradius=1000, gslimit=50)
+    nieuw = [p for p in zoeken if p["slug"] not in koppelingen]
+    print(f"{len(zoeken)} plekken zonder OSM-koppeling, waarvan {len(nieuw)} nog niet opgezocht")
+    buren, mislukt = {}, set()
+    for n, p in enumerate(nieuw):
+        r = api(WD_API, action="query", list="geosearch", gscoord=f"{p['lat']}|{p['lng']}", gsradius=500, gslimit=25)
+        if r is None:
+            mislukt.add(p["slug"])
         buren[p["slug"]] = [(g["title"], g["dist"]) for g in ((r or {}).get("query") or {}).get("geosearch", [])]
-        if n % 200 == 0:
-            print(f"  geosearch {n}/{len(zoeken)}")
+        if n % 100 == 0:
+            print(f"  geosearch {n}/{len(nieuw)}", flush=True)
     ents = wikidata_entiteiten({q for lijst in buren.values() for q, _ in lijst})
-    erbij = 0
-    for p in zoeken:
+    for p in nieuw:
+        if p["slug"] in mislukt:
+            continue
+        koppelingen[p["slug"]] = ""
         for qid, dist in sorted(buren.get(p["slug"], []), key=lambda x: x[1]):
             ent = ents.get(qid)
             if ent and ent["beelden"] and any(lijkt(p["naam"], naam, p.get("plaats")) for naam in ent["namen"]):
-                kandidaat[p["slug"]] = {"qid": qid, "bestand": None}
-                erbij += 1
+                koppelingen[p["slug"]] = qid
                 break
+    koppel_pad.write_text(json.dumps(dict(sorted(koppelingen.items())), indent=0) + "\n")
+    erbij = 0
+    for p in zoeken:
+        if koppelingen.get(p["slug"]):
+            kandidaat[p["slug"]] = {"qid": koppelingen[p["slug"]], "bestand": None}
+            erbij += 1
     print(f"{erbij} plekken gekoppeld via Wikidata-geosearch")
 
     # Afbeelding van het Wikidata-item als OSM er geen gaf.
-    nodig = {k["qid"] for k in kandidaat.values() if k["qid"] and not k["bestand"]} - set(ents)
+    nodig = {k["qid"] for k in kandidaat.values() if k["qid"] and not k["bestand"]} - {q for q, e in ents.items() if e["beelden"]}
     ents.update(wikidata_entiteiten(nodig))
     for k in kandidaat.values():
         if not k["bestand"] and k["qid"] and ents.get(k["qid"], {}).get("beelden"):
