@@ -33,6 +33,7 @@
 "adres": "",
 "website": "https://www.nova-cinema.org/",
 "wikidata": "Q2364244",
+"wikimedia_commons": "Category:Cinéma Nova",
 "osm": "node/350654302"
 },
 {
@@ -321,6 +322,7 @@
 "adres": "",
 "website": "https://cinematek.be",
 "wikidata": "Q2419294",
+"wikimedia_commons": "Category:CINEMATEK",
 "osm": "node/3860518453"
 },
 {
@@ -663,6 +665,7 @@
 "adres": "Rue du Mouton Blanc 20, 4000 Liège",
 "website": "",
 "wikidata": "Q37938939",
+"image": "https://en.wikipedia.org/wiki/File:LIEGE_rue_du_Mouton_Blanc_20_(1-2013).JPG",
 "osm": "way/37607246"
 },
 {
@@ -690,6 +693,7 @@
 "adres": "President Kennedylaan 100, 8500 Kortrijk",
 "website": "https://kinepolis.be/nl/bioscopen/kinepolis-kortrijk/info/",
 "wikidata": "Q37938660",
+"image": "50°48'15.6\"N 3°16'31.1\"E",
 "osm": "way/88351246"
 },
 {
@@ -780,6 +784,7 @@
 "adres": "Ter Platen 12, 9000 Gent",
 "website": "https://www.kinepolis.be/nl/bioscopen/kinepolis-gent/info/",
 "wikidata": "Q37940529",
+"image": "https://images.mapillary.com/VOGXoETXVXN03AecQCdc4q/thumb-2048.jpg",
 "osm": "way/210985926"
 },
 {
@@ -789,6 +794,7 @@
 "adres": "",
 "website": "https://www.ugc.be/cinema.html?id=2",
 "wikidata": "Q3547186",
+"wikimedia_commons": "Category:UGC De Brouckère",
 "osm": "way/243559712"
 },
 {
@@ -888,6 +894,8 @@
 "adres": "Vennestraat 114, 3600 Genk",
 "website": "",
 "wikidata": "",
+"wikimedia_commons": "Category:Cinema Victoria",
+"image": "File:Genk Vennestraat 114 - 183095 - onroerenderfgoed.jpg",
 "osm": "way/854991504"
 },
 {
@@ -924,6 +932,7 @@
 "adres": "Lavendelstraat 25, 9400 Ninove",
 "website": "https://cinemacentral.be/",
 "wikidata": "Q37951688",
+"image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cinema_Central_-_Ninove.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
 "osm": "way/1037220761"
 },
 {
@@ -987,6 +996,7 @@
 "adres": "",
 "website": "https://cinema-palace.be",
 "wikidata": "Q3225153",
+"wikimedia_commons": "Category:Pathé Palace",
 "osm": "way/1334658369"
 },
 {
