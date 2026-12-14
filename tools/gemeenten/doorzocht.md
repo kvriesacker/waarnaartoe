@@ -22,5 +22,8 @@ Plekken uit deze bronnen hebben in `data/plekken.json` het veld `bron` = `gemeen
 | 15 | Zandhoven | 2026-12-14 | zandhoven.be | 6 speelpleinen per deelgemeente; Den Blijk enkel op straatniveau |
 | 16 | Ranst | 2026-12-14 | ranst.be | Allierse kapel niet gelokaliseerd; geen speelpleinoverzicht op de site |
 | 17 | Wommelgem | 2026-12-14 | wommelgem.be | Volkaertslei = speelterrein Roosekapellaan (open data); Ternesselei/Hoevestraat niet gelokaliseerd |
+| 18 | Borsbeek | 2026-12-14 | open data geodata.antwerpen.be | sinds 2025 een district van Antwerpen; borsbeek.be stuurt door naar antwerpen.be |
+| 19 | Mortsel | 2026-12-14 | mortsel.be | 20 speelterreinen met adres; 5 stonden al in de open data |
+| 20 | Edegem | 2026-12-14 | edegem.be | speelterreinen staan enkel in een geo-it stratenplan (niet bereikbaar); speelbos Fort 5 van Antwerpen naar Edegem gezet |
 
-Volgende kandidaten (buurgemeenten): Borsbeek, Mortsel, Edegem, Boechout, Lier, Lint, Kontich, Hove.
+Volgende kandidaten (buurgemeenten): Boechout, Hove, Kontich, Lier, Lint, Hemiksem, Aartselaar, Zwijndrecht.
