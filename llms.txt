@@ -1,6 +1,6 @@
 # waar.naartoe.be
 
-> Gids voor vrije tijd in België en omgeving: 2184 plekken (pretparken, musea, dierentuinen, minigolf, escape rooms, zwembaden, speelterreinen en meer), met adres, coördinaten, website en een korte beschrijving. Evenementen komen live uit de UiTdatabank.
+> Gids voor vrije tijd in België en omgeving: 2186 plekken (pretparken, musea, dierentuinen, minigolf, escape rooms, zwembaden, speelterreinen en meer), met adres, coördinaten, website en een korte beschrijving. Evenementen komen live uit de UiTdatabank.
 
 Elke plek heeft een eigen pagina onder /plek/<naam>/ met adres, coördinaten, website en plekken in de buurt. Per categorie en per gemeente zijn er overzichtspagina's. De volledige lijst staat als JSON in /data/plekken.json (velden: naam, categorie, plaats, land, lat, lng, adres, website, beschrijving, bezoekers of populariteit). Bronnen: OpenStreetMap, websites van gemeenten, open data van de stad Antwerpen en eigen opzoekwerk.
 
@@ -32,7 +32,7 @@ Elke plek heeft een eigen pagina onder /plek/<naam>/ met adres, coördinaten, we
 - [Avonturenparken](https://kvriesacker.github.io/waarnaartoe/categorie/avonturenpark/): 6 adressen
 - [Paintball](https://kvriesacker.github.io/waarnaartoe/categorie/paintball/): 21 adressen
 - [Zwembaden](https://kvriesacker.github.io/waarnaartoe/categorie/zwembad/): 16 adressen
-- [Speeltuinen & speelbossen](https://kvriesacker.github.io/waarnaartoe/categorie/speelbos/): 552 adressen
+- [Speeltuinen & speelbossen](https://kvriesacker.github.io/waarnaartoe/categorie/speelbos/): 554 adressen
 - [Erfgoed](https://kvriesacker.github.io/waarnaartoe/categorie/erfgoed/): 13 adressen
 - [Uitstappen & routes](https://kvriesacker.github.io/waarnaartoe/categorie/uitstap/): 11 adressen
 - [Recreatiedomeinen](https://kvriesacker.github.io/waarnaartoe/categorie/domein/): 86 adressen
@@ -55,9 +55,9 @@ Elke plek heeft een eigen pagina onder /plek/<naam>/ met adres, coördinaten, we
 - [Wat te doen in Charleroi](https://kvriesacker.github.io/waarnaartoe/gemeente/charleroi/): 17 plekken
 - [Wat te doen in Leuven](https://kvriesacker.github.io/waarnaartoe/gemeente/leuven/): 17 plekken
 - [Wat te doen in Wijnegem](https://kvriesacker.github.io/waarnaartoe/gemeente/wijnegem/): 17 plekken
+- [Wat te doen in Zoersel](https://kvriesacker.github.io/waarnaartoe/gemeente/zoersel/): 17 plekken
 - [Wat te doen in Oostende](https://kvriesacker.github.io/waarnaartoe/gemeente/oostende/): 16 plekken
 - [Wat te doen in Stabroek](https://kvriesacker.github.io/waarnaartoe/gemeente/stabroek/): 15 plekken
-- [Wat te doen in Zoersel](https://kvriesacker.github.io/waarnaartoe/gemeente/zoersel/): 15 plekken
 - [Wat te doen in Genk](https://kvriesacker.github.io/waarnaartoe/gemeente/genk/): 14 plekken
 - [Wat te doen in Mechelen](https://kvriesacker.github.io/waarnaartoe/gemeente/mechelen/): 14 plekken
 - [Wat te doen in Schaarbeek](https://kvriesacker.github.io/waarnaartoe/gemeente/schaarbeek/): 14 plekken
