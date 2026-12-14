@@ -89,7 +89,7 @@ function gefilterd() {
   const lijst = plekken.filter((p) =>
     (!c || p.categorie === c) &&
     (!land || p.land === land) &&
-    (!q || `${p.naam} ${p.plaats}`.toLowerCase().includes(q))
+    (!q || `${p.naam} ${p.plaats} ${p.adres || ""}`.toLowerCase().includes(q))
   );
   const sorteer = el("sorteer").value;
   if (sorteer === "afstand" && mijnPositie) lijst.sort((a, b) => afstandKm(mijnPositie, a) - afstandKm(mijnPositie, b));
