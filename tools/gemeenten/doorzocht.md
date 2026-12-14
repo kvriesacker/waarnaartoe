@@ -16,5 +16,8 @@ Plekken uit deze bronnen hebben in `data/plekken.json` het veld `bron` = `gemeen
 | 9 | Brecht | 2026-12-14 | brecht.be, visit.brecht.be | speelterreintjes op straatniveau gelokaliseerd |
 | 10 | Schilde | 2026-12-14 | schilde.be | museum Albert Van Dyck tijdelijk dicht (verbouwing) |
 | 11 | Wijnegem | 2026-12-14 | wijnegem.be | speelpleintjes deels al uit open data Antwerpen |
+| 12 | Zoersel | 2026-12-14 | zoersel.be | cultuurhuis De Bijl niet gelokaliseerd |
+| 13 | Malle | 2026-12-14 | malle.be, toerisme-malle.be | 20 buurtspeelpleintjes staan enkel in pdf's, niet opgenomen |
+| 14 | Stabroek | 2026-12-14 | stabroek.be | speelterreinen kwamen al uit open data Antwerpen |
 
-Volgende kandidaten (buurgemeenten): Zoersel, Malle, Stabroek, Zandhoven, Ranst, Wommelgem, Borsbeek, Mortsel.
+Volgende kandidaten (buurgemeenten): Zandhoven, Ranst, Wommelgem, Borsbeek, Mortsel, Edegem, Boechout, Lier.
