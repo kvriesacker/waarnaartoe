@@ -234,8 +234,14 @@ def plekfotos(plekken):
               and not (kandidaat.get(p["slug"]) or {}).get("bestand") and norm(p["naam"]) not in ALGEMEEN]
     nieuw = [p for p in zoeken if p["slug"] not in koppelingen]
     print(f"{len(zoeken)} plekken zonder OSM-koppeling, waarvan {len(nieuw)} nog niet opgezocht")
+    # Tijdslimiet per run: wat niet lukt, blijft over voor de volgende run (zie tools/fotos/nog-te-doen.md).
+    budget = time.time() + 60 * float(next((a.split("=")[1] for a in sys.argv if a.startswith("--minuten=")), 40))
     buren, mislukt = {}, set()
     for n, p in enumerate(nieuw):
+        if time.time() > budget:
+            mislukt.update(q["slug"] for q in nieuw[n:])
+            print(f"  tijdslimiet: {len(nieuw) - n} plekken voor een volgende run")
+            break
         r = api(WD_API, action="query", list="geosearch", gscoord=f"{p['lat']}|{p['lng']}", gsradius=500, gslimit=25)
         if r is None:
             mislukt.add(p["slug"])
@@ -253,6 +259,11 @@ def plekfotos(plekken):
                 koppelingen[p["slug"]] = qid
                 break
     koppel_pad.write_text(json.dumps(dict(sorted(koppelingen.items())), indent=0) + "\n")
+    open_ = [p for p in zoeken if p["slug"] not in koppelingen]
+    (ROOT / "tools/fotos/nog-te-doen.md").write_text(
+        "# Foto's: nog op te zoeken\n\nPlekken waarvoor nog niet op Wikidata gezocht is (tijdslimiet of fout). "
+        "De workflow `fotos.yml` gaat er bij de volgende run mee verder.\n\n"
+        f"Aantal: {len(open_)}\n\n" + "".join(f"- {p['slug']}\n" for p in open_))
     erbij = 0
     for p in zoeken:
         if koppelingen.get(p["slug"]):
