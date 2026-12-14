@@ -19,5 +19,8 @@ Plekken uit deze bronnen hebben in `data/plekken.json` het veld `bron` = `gemeen
 | 12 | Zoersel | 2026-12-14 | zoersel.be | cultuurhuis De Bijl niet gelokaliseerd |
 | 13 | Malle | 2026-12-14 | malle.be, toerisme-malle.be | 20 buurtspeelpleintjes staan enkel in pdf's, niet opgenomen |
 | 14 | Stabroek | 2026-12-14 | stabroek.be | speelterreinen kwamen al uit open data Antwerpen |
+| 15 | Zandhoven | 2026-12-14 | zandhoven.be | 6 speelpleinen per deelgemeente; Den Blijk enkel op straatniveau |
+| 16 | Ranst | 2026-12-14 | ranst.be | Allierse kapel niet gelokaliseerd; geen speelpleinoverzicht op de site |
+| 17 | Wommelgem | 2026-12-14 | wommelgem.be | Volkaertslei = speelterrein Roosekapellaan (open data); Ternesselei/Hoevestraat niet gelokaliseerd |
 
-Volgende kandidaten (buurgemeenten): Zandhoven, Ranst, Wommelgem, Borsbeek, Mortsel, Edegem, Boechout, Lier.
+Volgende kandidaten (buurgemeenten): Borsbeek, Mortsel, Edegem, Boechout, Lier, Lint, Kontich, Hove.
